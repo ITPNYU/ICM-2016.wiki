@@ -1,5 +1,6 @@
 # Topics for discussion
 
+### 10:15am Wed August 10
 * overall syllabus, topics week to week
 * state of library
 * WEBGL
