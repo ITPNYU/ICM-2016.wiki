@@ -18,4 +18,5 @@
 * 13 weeks + extra synthesis?
 * readings?
 * state of video tutorials, to flip or not to flip.
+* Quizes
  
