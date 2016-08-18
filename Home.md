@@ -12,6 +12,3 @@
 * [[Homework-Shiffman-Thursday-2]]
 * [[Homework-Dano-Thursday]]
 * [[Homework-Shawn-Thursday]]
-
-### Final Project Samples:
-* [[Final-Project-Samples]]
