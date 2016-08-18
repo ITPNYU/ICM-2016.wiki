@@ -11,7 +11,7 @@ An exercise inspired by the [Conditional Design group](http://conditionaldesign.
 2. Try adding some of the lines of code from the list below into the places where it says `setup()` and `draw()`. Press the play button to run your code.
 3. Can you figure out what each of the lines does? What is the difference between `setup()` and `draw()`?
 
-```
+```javascript
 createCanvas(w, h);
 
 ellipse(x, y, w, h);
