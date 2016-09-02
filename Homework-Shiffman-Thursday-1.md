@@ -7,17 +7,18 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 1
 * SET UP:
-   - [Sign up a p5.js web editor account] -- LINK TBA
+   - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
    - Sign up for our [ICM Section's Announcement List] -- LINK TBA
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO:
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use createCanvas() to specify the dimensions of your window.
-   - Sample examples -- To come!
+   - Sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 * READ AND WATCH:
-   - Coming soon!
+   - [Videos 1.1 - 1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were recorded last year and reference the desktop editor which we are no longer using this semester.
+   - After you do your homework, watch 2.1 - 2.3 to preview next week's discussion.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
@@ -25,4 +26,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Daniel Shiffman -- [documentation](), [sketch]() -- any other comments
+* Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
