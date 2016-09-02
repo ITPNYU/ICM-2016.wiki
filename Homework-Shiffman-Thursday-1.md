@@ -19,11 +19,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ AND WATCH:
    - [Videos 1.1 - 1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were recorded last year and reference the desktop editor which we are no longer using this semester.
    - After you do your homework, watch 2.1 - 2.3 to preview next week's discussion.
+   - If the YouTube ads / format bother you, please contact daniel.shiffman@nyu.edu for a link to a shared google drive folder.
+   - If you prefer books, I suggest Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* question
+* your question here
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
