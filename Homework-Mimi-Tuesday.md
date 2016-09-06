@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 1
 * LINKS FROM CLASS:
-   - [Quizzes Folder](http://bit.ly/2bYGOi7)
+   - [Week 1 Quiz](http://bit.ly/2bYGOi7)
    - [Albers Example](http://alpha.editor.p5js.org/projects/H1vt4-oi)
    - [Precision: 1 Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/)
    - [Scale: 108](http://nilsvoelker.com/content/onehundredandeight/index.html)
