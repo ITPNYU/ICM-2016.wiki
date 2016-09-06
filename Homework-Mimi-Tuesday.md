@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* question
+* Kemi: Why is it .....
 
 ### Add Your Homework
 * Your Name -- [documentation](), [sketch]() -- any other comments
