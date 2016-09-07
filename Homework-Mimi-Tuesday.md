@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* Kemi: Why is it .....
+* Name: Question...
 
 ### Add Your Homework
-* Your Name -- [Title](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+* Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
