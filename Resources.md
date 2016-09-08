@@ -6,6 +6,7 @@
 * [p5.js CDN](http://cdnjs.com/libraries/p5.js)
 * [Getting Started with p5.js](http://www.amazon.com/Make-Interactive-Graphics-JavaScript-Processing/dp/1457186772) - O'Reilly book
 * [Intro to Visual Programming with p5.js](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js) - online video tutorials (free with signup)
+* [Allison's notes for Creative Coding](http://creative-coding.decontextualize.com/) from 2015 ("Creative Coding" is ICM's equivalent class at [IDM](http://engineering.nyu.edu/academics/programs/integrated-digital-media-ms))
 
 ### JS Resources
 * [Codecademy: JavaScript](http://www.codecademy.com/tracks/javascript)
