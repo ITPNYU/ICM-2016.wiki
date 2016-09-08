@@ -9,8 +9,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
-   - Sign up for our [ICM Section's Announcement List] -- LINK TBA
+   - Sign up for our [ICM Section's Announcement List](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm-shiffman-morning-fall2016)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - If you would like to be a member of my Coding Rainbow slack channel, where there is a #help channel for questions, let me know.
 
 * DO:
    - Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/).  We'll be releasing one of these each week for self-study.  We'll discuss answers next week in class.  
