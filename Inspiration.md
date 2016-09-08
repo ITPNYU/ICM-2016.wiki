@@ -129,6 +129,7 @@
 * [A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
 * [Image Atlas](http://www.imageatlas.org/)
 * [Islands of Glass / Rob Clouth] (https://vimeo.com/119439725)
+* [Jerome Herr/p5art] (http://p5art.tumblr.com/)
 
 ### Early artists working with computers
 * [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
