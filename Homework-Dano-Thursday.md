@@ -33,4 +33,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel O'Sullivan -- [documentation](), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
-*  Jina Jung -- [This is my rendition of my mothers love of pot](https://alpha.editor.p5js.org/full/Syl_11Ri) I hope you all like my mom.
+*  Jina Jung -- [This is my rendition of my mothers love of pot](https://alpha.editor.p5js.org/full/Syl_11Ri) I hope you all like my mom.   [This is what I am hopeful about for computational media](https://myblog)
