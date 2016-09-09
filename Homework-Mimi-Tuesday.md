@@ -44,3 +44,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+* Alex Zimmer -- Quiz, Coding and Bears. http://www.alexzimmer.com/itp/icm -- sketch and blog located on that page. 
