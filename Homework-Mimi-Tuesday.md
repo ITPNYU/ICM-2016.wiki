@@ -26,10 +26,15 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2016/wiki/Inspiration). In the same post (or a new one), document the process of creating your sketches.  What pitfalls did you run into?  What could you not figure out how to do?  How was the experience of using the web editor?  Did you post any issues to github?
 
 * READ AND WATCH:
-   - [Videos 1.1 - 1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were recorded last year and reference the desktop editor which we are no longer using this semester.
+   - [Videos 1.1 - 1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were recorded last year and reference the desktop editor which we are no longer using this semester. 
    - After you do your homework, watch [2.1 - 2.3]((https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA).
    - If the YouTube ads / format bother you, please contact daniel.shiffman@nyu.edu for a link to a shared google drive folder.
-   - If you prefer books, I suggest Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
+   - If you prefer books, I suggest Chapters 1-4 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
+
+* TRY RUNNING CODE:
+   - Try running the example code for Shiffman's videos. [Chapters 1-4](https://github.com/shiffman/LearningProcessing-p5.js)
+   - Try running example code for Getting Started with p5.js book. [Chapters 2-4](https://github.com/lmccart/gswp5.js-code)
+   - To run examples. Copy and paste the code from the .js file into a new sketch in your web editor and hit the Play button.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
