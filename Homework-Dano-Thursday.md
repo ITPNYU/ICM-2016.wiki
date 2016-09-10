@@ -30,9 +30,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What do computers call their father?
 * How come the color of my rectangle is not right.
 * Is there an infinite canvas in p5.js?
-* Can you make multiple 'bumps' or 'waves' with multiple points on a bezier line, akin to Adobe Illustrator?
+* Is there any way to close the stroke on an arc?
 * Your question here
 
 ### Add Your Homework
 * Daniel O'Sullivan -- [documentation](), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
 *  Dano in class -- [This is my rendition of my mothers love of pot](https://alpha.editor.p5js.org/full/Syl_11Ri) I hope you all like my mom.   [This is what I am hopeful about for computational media](https://myblog)
+* Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project].(http://www.karrosen.com/2016/09/10/icm-journal-week-one/)
