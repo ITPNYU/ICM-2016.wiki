@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How come the color of my rectangle is not right.
 * Is there an infinite canvas in p5.js?
 * Is there any way to close the stroke on an arc?
+* Does space matter?
 * Your question here
 
 ### Add Your Homework
