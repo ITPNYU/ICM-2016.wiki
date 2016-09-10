@@ -32,5 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 > So if you write textAlign(LEFT), you are aligning the left edge of your text to the x value you give in text(). If you write textAlign(RIGHT, TOP), you are aligning the right edge of your text to the x value and the top of edge of the text to the y value.
 
+* Jeff Park - If you have drawn a group of shapes that are supposed to work together, is there a function in which you can edit them all at once, say to move them all together from point A to point B?
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
