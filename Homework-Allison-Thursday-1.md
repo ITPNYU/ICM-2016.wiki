@@ -28,7 +28,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* Jacquelyn Zen - Can textAlign() be explained a little more?
+>So if you write textAlign(LEFT), you are aligning the left edge of your text to the x value you give in text(). If you write textAlign(RIGHT, TOP), you are aligning the right edge of your text to the x value and the top of edge of the text to the y value.
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
