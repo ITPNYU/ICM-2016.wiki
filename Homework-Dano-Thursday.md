@@ -29,6 +29,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * What do computers call their father?
 * How come the color of my rectangle is not right.
+* Is there an infinite canvas in p5.js?
+* Can you make multiple 'bumps' or 'waves' with multiple points on a bezier line, akin to Adobe Illustrator?
 * Your question here
 
 ### Add Your Homework
