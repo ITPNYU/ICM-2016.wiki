@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question here
-* What is the equivalent of a PVector in p5.js?
+* What is the equivalent of a [PVector](https://processing.org/reference/PVector.html) in p5.js?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
