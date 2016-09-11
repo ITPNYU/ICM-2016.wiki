@@ -40,3 +40,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
+
+* Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Composition - Mickey Mouse](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
