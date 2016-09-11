@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there any way to close the stroke on an arc?
 * Does space matter?
 * Your question here
+* Is anybody else able to "Download" their p5 image? Mine brings up a blank page every time I try -__-
 
 ### Add Your Homework
 * Daniel O'Sullivan -- [documentation](), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
