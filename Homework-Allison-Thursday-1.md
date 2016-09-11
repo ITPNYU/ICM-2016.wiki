@@ -34,5 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Jeff Park - If you have drawn a group of shapes that are supposed to work together, is there a function in which you can edit them all at once, say to move them all together from point A to point B?
 
+* Steven Simon - How can I make a p5.js sketch responsive so that it fits both a desktop screen and mobile screen?
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
