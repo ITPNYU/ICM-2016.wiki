@@ -34,5 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Jeff Park - If you have drawn a group of shapes that are supposed to work together, is there a function in which you can edit them all at once, say to move them all together from point A to point B?
 
+> I'm not sure if you've gotten to variables or not, but I created a variable for position X and position Y. I then drew my sketch based off of these positions by adding or subtracting from position X or position Y. For example, if  var positionX = 3; then when I draw ellipse(positionX, positionY, 50, 50); but I want the ellipse's position to be at 7 on the x axis, I write ellipse(positionX + 4, positionY, 50, 50);. That way, you can move your sketch anywhere and everything moves relative to your positionX and positionY. - Steven Simon 
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
