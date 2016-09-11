@@ -29,3 +29,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Shawn Van Every -- [documentation](), [sketch]() -- any other comments
 * Shawn Other Guy -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/B1yY8QJ2) -- I loved this assignment I hope you all like it too!
+* Jesal Trivedi -- [documentation](), [sketch](https://alpha.editor.p5js.org/full/ByGBqbb2) -- any other comments
