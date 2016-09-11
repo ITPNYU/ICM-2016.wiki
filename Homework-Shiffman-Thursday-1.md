@@ -28,7 +28,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question here
+* What is the equivalent of a PVector in p5.js?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Sebastian Morales --, [HW1](http://www.adorevolution.com/process?tag=icm)
+* Sebastian Morales -- Custom Slider, [HW1](http://www.adorevolution.com/process?tag=icm)
