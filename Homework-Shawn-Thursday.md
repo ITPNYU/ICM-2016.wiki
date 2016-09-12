@@ -12,7 +12,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO:
-   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+   - Re-create your drawing from the graph paper in p5.js.  See how the instructions have to differ from what you wrote out.
+   - Create another screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Martian Moon Man](https://alpha.editor.p5js.org/projects/H1xg4973)
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2016/wiki/Inspiration). In the same post (or a new one), document the process of creating your sketches.  What pitfalls did you run into?  What could you not figure out how to do?  How was the experience of using the web editor?  Did you post any issues to github?
 
 * READ AND WATCH:
@@ -27,5 +28,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Shawn Van Every -- [documentation](), [sketch]() -- any other comments
-* Shawn Other Guy -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/B1yY8QJ2) -- I loved this assignment I hope you all like it too!
+* Shawn Van Every -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/H1xg4973) -- I loved this assignment I hope you all like it too!
