@@ -28,7 +28,18 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* why is my blog not updating
+https://acitp.wordpress.com/
+
+* why does the p5js image show in the “visual” wordpress editor but not on the site?
+https://acitp.wordpress.com/2016/09/12/my-screen-drawing/
+
+* How do we get the nice gradient/spectrum in the first two examples here? 
+http://p5js.org/reference/#/p5/colorMode
+
+* What is the range of HSB? 
+http://p5js.org/reference/#/p5/colorMode
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
+* Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
