@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Name: Question...
 * Why are the parentheses after setup and draw empty?
 * Why do we need to write the function: "strokeWeight" before the shape function: ellipse,rect,line? -Brandon Kader
+* Samantha: How is an arc created? I was having trouble getting anything to appear from the arc() function.
  
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
