@@ -13,6 +13,7 @@
 * [Deep Dream](http://psychic-vr-lab.com/deepdream/)
 * [hamoid/aBe Pazos] (http://hamoid.com/)
 * [Deep art](https://deepart.io/)
+* [Reza Ali](http://www.syedrezaali.com/)
 
 ### Visualization
 * [Nicholas Felton](http://feltron.com/)
