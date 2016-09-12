@@ -12,7 +12,7 @@
 * [Matthias Dörfelt](http://www.mokafolio.de/) - see [Weird Faces](http://www.mokafolio.de/works/Weird-Faces) and [Regurgitating](http://www.mokafolio.de/works/Regurgitating)
 * [Deep Dream](http://psychic-vr-lab.com/deepdream/)
 * [hamoid/aBe Pazos] (http://hamoid.com/)
-* [Deep art}(https://deepart.io/)
+* [Deep art](https://deepart.io/)
 
 ### Visualization
 * [Nicholas Felton](http://feltron.com/)
