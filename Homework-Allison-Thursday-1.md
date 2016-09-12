@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 > You could also use translate(x, y); but understand that this translates the coordinates and not the pixels of the sketch- Steven Simon 
 
-*Dominic Barrett - In the tutorial videos, an example of using fill() is given. Shiffman shows that if you call fill() after the rect() is made, the rect() will not get that fill() color. (Tutorial 1.3, ~@9:30 mark) However, I've seem some behavior that doesn't seem consistent. When I call strokeWeight(), it seems to retroactively assign it's properties to the shapes before it. I've made an example here:
+* Dominic Barrett - In the tutorial videos, an example of using fill() is given. Shiffman shows that if you call fill() after the rect() is made, the rect() will not get that fill() color. (Tutorial 1.3, ~@9:30 mark) However, I've seem some behavior that doesn't seem consistent. When I call strokeWeight(), it seems to retroactively assign it's properties to the shapes before it. I've made an example here:
 https://alpha.editor.p5js.org/projects/ryluZomh
 
 Based on the fill() usage, I would expect only the shapes after the strokeWeight() to receive those qualities in a similar way. But that doesn't seem to be the case. Any reason why that is?
