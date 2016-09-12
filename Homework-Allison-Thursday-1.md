@@ -42,3 +42,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
 * Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Composition - Mickey Mouse](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
+
+* Dominic Barrett -- [icm 2016 blog] (http://www.dominicbarrett.com/itpblog/?cat=icm), [Morrocan Tile Sketch](https://alpha.editor.p5js.org/projects/rJb0SDQn)
