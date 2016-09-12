@@ -1,7 +1,9 @@
 ## Week 2
-1. [Complete the Quiz](https://docs.google.com/document/d/15ehg9kBRPiva2hhfvxJ8fX-ngo9GlBQJVzIkwSQ65Go/edit?usp=sharing) Post a url to your sketch on the Google Doc.
+1. TEST YOURSELF: 
+[Complete the Quiz](https://docs.google.com/document/d/15ehg9kBRPiva2hhfvxJ8fX-ngo9GlBQJVzIkwSQ65Go/edit?usp=sharing) Post a url to your sketch on the Google Doc.
 
-2. DO: Create a sketch that includes (all of these):
+2. DO: 
+Create a sketch that includes (all of these):
   * Review map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
