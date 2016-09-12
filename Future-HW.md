@@ -10,7 +10,7 @@
    * Videos on Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
    * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
    * Read Chapters 5 (Response) and 8 (Motion) in Getting Started with p5. 
-   * Read Chapter 4 on Loops (starting from Example 4-5 to 4-13).
+   * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
 
 #### Questions ([example questions](Example-Questions))
 * question
