@@ -37,3 +37,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sebastian Morales -- Custom Slider, [HW1](http://www.adorevolution.com/process?tag=icm)
 * Shivanku Kumar -- Simple Graphic in p5, [HW1](http://blog.shivanku.com/2016/09/11/drawing-in-p5-js/)
 * Cristobal Valenzuela -- Cursor, [HM1](http://itp.3laab.com/2016/09/12/cursor/)
+* Miao Tian --shape color composition[HW1](http://www.miao-tian.net/2016/09/12/shape-color-composition/)
