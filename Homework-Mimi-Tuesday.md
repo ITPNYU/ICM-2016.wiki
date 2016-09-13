@@ -11,6 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. DO: 
 Create a sketch that includes (all of these):
+  * Review variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * Review map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
