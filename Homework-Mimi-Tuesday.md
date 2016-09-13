@@ -52,3 +52,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Brandon Kader -- Week 1 ICM. http://www.brandonkader.com/icm/
 * Samantha Schulman -- Computation and Fashion, Creature -- http://www.samanthaschulman.com/category/icm/
 * Yuqiao Qin -- ICM Week_1 http://www.yuqiaoq.com/2016/09/08/icm_week-1/
+* Ziyu He - http://www.ziyuhe.info/computational-media/
