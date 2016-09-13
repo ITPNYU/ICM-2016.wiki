@@ -29,4 +29,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/H1xg4973) -- I loved this assignment I hope you all like it too!
-* Regina Cantu --- [some colorful shapes standing on each other](https://regina-cantu.squarespace.com/lola-does-itp/2016/9/12/some-colorful-shapes-standing-on-each-other), [some shapes standing on each other - the sketch](https://alpha.editor.p5js.org/projects/BkSvii7h)
+* Regina Cantu --- [some colorful shapes standing on each other - the story](https://regina-cantu.squarespace.com/lola-does-itp/2016/9/12/some-colorful-shapes-standing-on-each-other ), [some colorful shapes standing on each other - the sketch](https://alpha.editor.p5js.org/projects/BkSvii7h)
