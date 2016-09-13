@@ -28,3 +28,4 @@ Create a sketch that includes (all of these):
 * question
 
 #### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
