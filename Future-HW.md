@@ -19,7 +19,7 @@ Create a sketch that includes (all of these):
       * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
       * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
 4. RUN CODE:
-   * [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
+   * Video Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
