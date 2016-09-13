@@ -22,6 +22,10 @@ Create a sketch that includes (all of these):
    * Video Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+   * Examples from Class:
+      * [Transformations](https://alpha.editor.p5js.org/projects/rkvrz-S2)
+      * [Resiazable rectangle](https://alpha.editor.p5js.org/projects/Syxmmt2o)
+      * [Drawing with the mouse](https://alpha.editor.p5js.org/projects/BkK4QPe2)
 
 
 #### Questions ([example questions](Example-Questions))
