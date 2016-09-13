@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * How could I automate the color change in the pictures? I guess this is next class topic, but I'm comming in with this ---Regina C
+* How can I mask an image into a shape ? --- Alejandro.
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/H1xg4973) -- I loved this assignment I hope you all like it too!
