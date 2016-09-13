@@ -63,4 +63,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yihan -- [ICM_W1](http://www.yiiihan.com/itp/2016/09/12/week-1-assignment/), [Monster In the Wind](https://alpha.editor.p5js.org/full/BJVE_Nbh)
 * Nouf -- [Week 1](http://www.noufaljo.com/?p=5), [BlueWhale] (https://alpha.editor.p5js.org/projects/H1CeveH2)
 * Paula Leonvendagar -- [Sam and Stella] (http://www.paulaleonvendagar.com/2016/09/13/new-friends/), [Sam & Stella] (https://alpha.editor.p5js.org/projects/Hk2sfWHh
-* SeungHwan(Sean)Kim -- [Genie Sean] (https://alpha.editor.p5js.org/projects/Hywk0Ews)
+* SeungHwan(Sean)Kim -- [Genie Sean] (www.theseankim.com)
