@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Samantha: How is an arc created? I was having trouble getting anything to appear from the arc() function.
 * Alex: How do you get a "function" (i.e rotate or strokeWeight) to apply to only one object, and not all the objects following?
 * Yuqiao: How to draw an arc in an unconditional angle such as 15° ，33°？
-* Tiri: How to move object to point at the angle or stroke of other object?
+* Tiri: How to move object to point at the angle or stroke of other object? , How do we add P5 to html?
 * Nouf: I would love to know if there is a simplified way to write the code that I did..
  
 ### Add Your Homework
