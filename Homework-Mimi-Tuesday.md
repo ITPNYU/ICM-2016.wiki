@@ -58,4 +58,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dong Chan Kim - http://chan.dreamhosters.com/category/icm/
 * Younho Lee -- [ICM_W1](http://iunolee.cafe24.com/2016/09/12/icm_w1), [Knicky](https://alpha.editor.p5js.org/projects/rk7WjzX2)
 * Tiri -- ,https://alpha.editor.p5js.org/projects/BkC55WHn
-* Yihan -- [ICM_W1](http://www.yiiihan.com/itp/2016/09/12/week-1-assignment/), [Title of Sketch](Link to Sketch)
+* Yihan -- [ICM_W1](http://www.yiiihan.com/itp/2016/09/12/week-1-assignment/), [Monster In the Wind](https://alpha.editor.p5js.org/full/BJVE_Nbh)
