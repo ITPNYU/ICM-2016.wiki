@@ -10,11 +10,19 @@ Create a sketch that includes (all of these):
   * One element that is different every time you run the sketch.
 
 3. READ AND WATCH:
-   * Videos on Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   * Videos on Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
    * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
-   * Read Chapters 5 (Response) and 8 (Motion) in Getting Started with p5. 
-   * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response) and 8 (Motion).
+      * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+      * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+4. RUN CODE:
+   * [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
+   * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+
 
 #### Questions ([example questions](Example-Questions))
 * question
