@@ -42,3 +42,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 *  Dano in class -- [This is my rendition of my mothers love of pot](https://alpha.editor.p5js.org/full/Syl_11Ri) I hope you all like my mom.   [This is what I am hopeful about for computational media](https://myblog)
 * Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project](http://www.karrosen.com/2016/09/10/icm-journal-week-one/).
 * Sharif Al-Hadidi -- [Made a Snowman on a hill during a sunny day](https://alpha.editor.p5js.org/full/Sk6Om8yh)[Here is my Blog Post](http://sharifhadidi.tumblr.com/post/150324157938/icmweek1)
+*Alex Fast -- [p5.js: A Space Odyssey](https://alpha.editor.p5js.org/full/BkFQYLNh), blog post coming. 
