@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your question here
 * Is anybody else able to "Download" their p5 image? Mine brings up a blank page every time I try -__-
 * Is anyone else having issues with quad()?
+* How can I make an image rotate/orbit around a specific point?
 
 ### Add Your Homework
 * Daniel O'Sullivan -- [documentation](), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
