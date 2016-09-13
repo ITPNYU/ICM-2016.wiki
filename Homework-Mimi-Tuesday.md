@@ -44,9 +44,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why do we need to write the function: "strokeWeight" before the shape function: ellipse,rect,line? -Brandon Kader
 * Samantha: How is an arc created? I was having trouble getting anything to appear from the arc() function.
 * Alex: How do you get a "function" (i.e rotate or strokeWeight) to apply to only one object, and not all the objects following?
+* Yuqiao: How to draw an arc in an unconditional angle such as 15° ，33°？
  
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Alex Zimmer -- Quiz, Coding and Bears. http://www.alexzimmer.com/itp/icm -- sketch and blog located on that page. 
 * Brandon Kader -- Week 1 ICM. http://www.brandonkader.com/icm/
 * Samantha Schulman -- Computation and Fashion, Creature -- http://www.samanthaschulman.com/category/icm/
+* Yuqiao Qin -- ICM Week_1 http://www.yuqiaoq.com/2016/09/08/icm_week-1/
