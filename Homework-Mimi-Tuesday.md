@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alex: How do you get a "function" (i.e rotate or strokeWeight) to apply to only one object, and not all the objects following?
 * Yuqiao: How to draw an arc in an unconditional angle such as 15° ，33°？
 * Tiri: How to move object to point at the angle or stroke of other object?
+* Nouf: I would love to know if there is a simplified way to write the code that I did..
  
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -59,3 +60,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Younho Lee -- [ICM_W1](http://iunolee.cafe24.com/2016/09/12/icm_w1), [Knicky](https://alpha.editor.p5js.org/projects/rk7WjzX2)
 * Tiri -- ,https://alpha.editor.p5js.org/projects/BkC55WHn
 * Yihan -- [ICM_W1](http://www.yiiihan.com/itp/2016/09/12/week-1-assignment/), [Monster In the Wind](https://alpha.editor.p5js.org/full/BJVE_Nbh)
+* Nouf -- [Week 1](http://www.noufaljo.com/?p=5), [BlueWhale] (https://alpha.editor.p5js.org/projects/H1CeveH2)
