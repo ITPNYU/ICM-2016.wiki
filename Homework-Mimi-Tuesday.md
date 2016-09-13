@@ -57,4 +57,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luqian Chen - [Self-Portrait](https://alpha.editor.p5js.org/projects/BkGyKj4n); [ICM Week1:Self-Portrait](http://www.chenluqian.com/2016/09/13/self-portrait-first-homework-from-icm/)
 * Dong Chan Kim - http://chan.dreamhosters.com/category/icm/
 * Younho Lee -- [ICM_W1](http://iunolee.cafe24.com/2016/09/12/icm_w1), [Knicky](https://alpha.editor.p5js.org/projects/rk7WjzX2)
-* Tiri -- 
+* Tiri -- ,https://alpha.editor.p5js.org/projects/BkC55WHn
