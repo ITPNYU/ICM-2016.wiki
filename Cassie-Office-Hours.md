@@ -1,4 +1,4 @@
-Cassie's office hours are held on Wednesdays, in the adjunct area by the resident's office. 
+Cassie's office hours are held on Wednesdays, in the adjunct area by the resident's office. Walk ins also welcome. 
 
 ## Wednesday, September 14, 2016
 add your name below
