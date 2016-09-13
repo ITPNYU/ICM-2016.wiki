@@ -36,8 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I make an image rotate/orbit around a specific point?  **Think back to High School orbitx = Radius*Cos(Angle) + centerx.  Oh wait we don't know how to animate or increment an angle variable.  Sorry to remind you of High School for nothing.**
 
 ### Add Your Homework
-* Daniel O'Sullivan -- [documentation](), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
-*  Dano in class -- [This is my rendition of my mothers love of pot](https://alpha.editor.p5js.org/full/Syl_11Ri) I hope you all like my mom.   [This is what I am hopeful about for computational media](https://myblog)
+* Daniel O'Sullivan -- [my blog post](http://google.com), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
 * Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project](http://www.karrosen.com/2016/09/10/icm-journal-week-one/).
 * Sharif Al-Hadidi -- [Made a Snowman on a hill during a sunny day](https://alpha.editor.p5js.org/full/Sk6Om8yh)[Here is my Blog Post](http://sharifhadidi.tumblr.com/post/150324157938/icmweek1)
 * Alex Fast -- [p5.js: A Space Odyssey](https://alpha.editor.p5js.org/full/BkFQYLNh), and [here is my blog post] (http://www.alexfast.net/category/com/)
