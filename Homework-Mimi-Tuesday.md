@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Samantha: How is an arc created? I was having trouble getting anything to appear from the arc() function.
 * Alex: How do you get a "function" (i.e rotate or strokeWeight) to apply to only one object, and not all the objects following?
 * Yuqiao: How to draw an arc in an unconditional angle such as 15° ，33°？
+* Tiri: How to move object to point at the angle or stroke of other object?
  
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -56,3 +57,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luqian Chen - [Self-Portrait](https://alpha.editor.p5js.org/projects/BkGyKj4n); [ICM Week1:Self-Portrait](http://www.chenluqian.com/2016/09/13/self-portrait-first-homework-from-icm/)
 * Dong Chan Kim - http://chan.dreamhosters.com/category/icm/
 * Younho Lee -- [ICM_W1](http://iunolee.cafe24.com/2016/09/12/icm_w1), [Knicky](https://alpha.editor.p5js.org/projects/rk7WjzX2)
+* Tiri -- 
