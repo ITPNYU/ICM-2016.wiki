@@ -28,11 +28,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * What do computers call their father?
-* How come the color of my rectangle is not right.
-* Is there an infinite canvas in p5.js?
-* Is there any way to close the stroke on an arc?
-* Does space matter?
-* Your question here
+* Is there an infinite canvas in p5.js?  No but you could probably give that feeling with some fancy programming.
+* Is there any way to close the stroke on an arc?  Yep try the stroke or noStroke functions right before you do arc.
+* Does space matter?  Nope, you can have any amount of "white space" between the characters in your program.
 * Is anybody else able to "Download" their p5 image? Mine brings up a blank page every time I try -__-
 * Is anyone else having issues with quad()?
 * How can I make an image rotate/orbit around a specific point?
