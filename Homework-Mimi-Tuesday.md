@@ -9,10 +9,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. TEST YOURSELF: 
 [Complete the Quiz](https://docs.google.com/document/d/15ehg9kBRPiva2hhfvxJ8fX-ngo9GlBQJVzIkwSQ65Go/edit?usp=sharing) Post a url to your sketch on the Google Doc.
 
-2. DO: 
+0. REVIEW - If you haven't already...
+  * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
+  * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+1. DO: 
 Create a sketch that includes (all of these):
-  * Review variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
-  * Review map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
   * One element that is different every time you run the sketch.
@@ -20,7 +22,7 @@ Create a sketch that includes (all of these):
   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
   * Or do something completely different!
 
-3. READ AND WATCH:
+2. READ AND WATCH:
    * Videos
       * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
       * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
@@ -28,7 +30,7 @@ Create a sketch that includes (all of these):
       * Read Chapters 5 (Response) and 8 (Motion).
       * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
       * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
-4. RUN CODE:
+3. RUN CODE:
    * Video Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
