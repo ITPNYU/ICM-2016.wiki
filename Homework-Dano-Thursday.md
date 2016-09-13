@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What do computers call their father? **Data**
 * Is there an infinite canvas in p5.js?  **No but you could probably give that feeling with some fancy programming.**
 * Is there any way to close the stroke on an arc?  **Yep add a optional seventh parameter for "mode", in your case try "CHORD" mode to close the stroke**.
-* Does space matter?  **Nope, you can have any amount of "white space" between the characters in your program.**
+* Does space matter?  **Nope, you can have any amount of "white space" between the words and numbers in your program.**
 * Is anybody else able to "Download" their p5 image? Mine brings up a blank page every time I try -__-  **Do you mean download all the files associated with the sketch?  Working okay on my computer.**
 * Is anyone else having issues with quad()?  **Yes quad is way harder than rect.  See if rect will work for you.  For quad you have to specify an x and a y for all four corners.**
 * How can I make an image rotate/orbit around a specific point?  **Think back to High School orbitx = Radius*Cos(Angle) + centerx.  Oh wait we don't know how to animate or increment an angle variable.  Sorry to remind you of High School for nothing.**
