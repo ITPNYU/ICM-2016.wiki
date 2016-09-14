@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lin Yang -- [documentation](http://www.linyang.info/2016/09/12/sushi/), [sushi](https://alpha.editor.p5js.org/full/S1Duxhm2)
 * KyungA Na -- [Self-Portrait] (http://kyungana.com/2016/09/14/self-portrait/)
 * Stephanie Koltun -- [documentation](http://anotheridea.co/2016/09/14/sketch01/), [confetti](https://alpha.editor.p5js.org/projects/SyF8spVn)
+* Seyoung Annie Kim - What I'm doing (https://alpha.editor.p5js.org/full/HJxrd8vn)
 
 
 ## Week 2
