@@ -46,6 +46,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Bryan Hsu - Is there an easier way to rotate objects without having to rotate, translate, de-translate, de-rotate? I had trouble trying to make some of my objects dynamically rotate based off of the initial size of the canvas, so I ended up trial and erroring the rotate/translate values until I got what I wanted. 
 
+* Pilar Gomez- This is a bit embarrasing. But, are there any geometry resources/cheatsheets 101/for dummies and drawing on a cartesian plane beyond squared illustrations that I can have in handy for this class?
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
