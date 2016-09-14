@@ -44,6 +44,9 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 > I think it is because you never state in your program that you don't want a stroke on particular shapes. By default, it gives everything a stroke because you've stated that you want a stroke. Try adding noStroke(); at the beginning of your program before background(210); and see if that does it. - Steven Simon
 
+* Bryan Hsu - Is there an easier way to rotate objects without having to rotate, translate, de-translate, de-rotate? I had trouble trying to make some of my objects dynamically rotate based off of the initial size of the canvas, so I ended up trial and erroring the rotate/translate values until I got what I wanted. 
+
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
