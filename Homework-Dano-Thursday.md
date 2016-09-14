@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is anybody else able to "Download" their p5 image? Mine brings up a blank page every time I try -__-  **Do you mean download all the files associated with the sketch?  Working okay on my computer.**
 * Is anyone else having issues with quad()?  **Yes quad is way harder than rect.  See if rect will work for you.  For quad you have to specify an x and a y for all four corners.**
 * How can I make an image rotate/orbit around a specific point?  **Think back to High School orbitx = Radius*Cos(Angle) + centerx.  Oh wait we don't know how to animate or increment an angle variable.  Sorry to remind you of High School for nothing.**
+*How do you choose the canvas size?**
 
 ### Add Your Homework
 * Daniel O'Sullivan -- [my blog post](http://google.com), [eyes](https://alpha.editor.p5js.org/full/Syl_11Ri) -- any other comments
@@ -41,3 +42,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sharif Al-Hadidi -- [Made a Snowman on a hill during a sunny day](https://alpha.editor.p5js.org/full/Sk6Om8yh)[Here is my Blog Post](http://sharifhadidi.tumblr.com/post/150324157938/icmweek1)
 * Alex Fast -- [p5.js: A Space Odyssey](https://alpha.editor.p5js.org/full/BkFQYLNh), and [here is my blog post] (http://www.alexfast.net/category/com/)
 * Elizabeth White -- [This is my simple abstract design (that was not easy to arrive at!!)](https://alpha.editor.p5js.org/full/H1ExmXzh) and [here is my blog post which explains my process.](http://www.elizabethwhiteitp.com/intro-to-computational-media/)
+* Roi Lev -- [A camel with a hat in the desert - the story behind](http://www.roilev.com/2016/09/13/camel-with-a-hat-in-the-desert/), and [the piece itself](https://alpha.editor.p5js.org/full/HJOWpO42)
