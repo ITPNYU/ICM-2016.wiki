@@ -42,6 +42,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 https://alpha.editor.p5js.org/projects/ryluZomh
 Based on the fill() usage, I would expect only the shapes after the strokeWeight() to receive those qualities in a similar way. But that doesn't seem to be the case. Any reason why that is?
 
+> I think it is because you never state in your program that you don't want a stroke on particular shapes. By default, it gives everything a stroke because you've stated that you want a stroke. Try adding noStroke(); at the beginning of your program before background(210); and see if that does it. - Steven Simon
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
