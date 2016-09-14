@@ -35,3 +35,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alejandro Matamala --- [documentation](http://itp.matamala.info/blog/icm-week-1), [sketch] (https://alpha.editor.p5js.org/projects/ry79WVJh) -- :-)
 * Jesal Trivedi -- [documentation](http://jesaltrivedi.com/2016/09/10/icm-homework-1/), [sketch](https://alpha.editor.p5js.org/full/ByGBqbb2) -- one fish, two fish...
 * Pan Pan -- [documentation](http://www.panpanstudio.com/2016/09/14/intro-to-computational-media-assignment-1/),[sketch](https://alpha.editor.p5js.org/projects/Hkyg39Qn) smiling face or crying face
+* Jaycee Hermida Holmes -- [documentation] (http://www.holmesjaycee.com/2016/09/13/icm-week-one-shapes/) --
