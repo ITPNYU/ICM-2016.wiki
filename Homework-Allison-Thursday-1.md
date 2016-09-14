@@ -57,3 +57,5 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Jeff Park - [ICM Blog] (http://www.jeff-park.com/2016/09/13/drawing-with-code/), [Space scene #1] (https://alpha.editor.p5js.org/projects/ryUdcgf2) 
 
 * Bryan Hsu - [documentation] (http://www.bryanhsu.com/blog?category=Intro+to+Comp+Media), [Tetrigo] (https://alpha.editor.p5js.org/projects/SybNJPI3) 
+
+* Jacquelyn Zen -- [Documentation] (http://jackiezen.com/ICM/), [Hot Dog Cart] (https://alpha.editor.p5js.org/projects/SkgtDoXyn)
