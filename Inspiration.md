@@ -79,6 +79,8 @@
 * [Future of Storytelling](http://futureofstorytelling.org/), Xuhui Xu
 * [Hologram Desktop](http://www.tomsguide.com/us/Microsoft-Holodesk-Hologram-3D-Interaction,news-12963.html)
 
+### Sound / Instruments
+* [Blokdust] (https://www.blokdust.com)
 
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
