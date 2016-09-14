@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Miao Tian --shape color composition, [HW1](http://www.miao-tian.net/2016/09/12/shape-color-composition/)
 * Lin Yang -- [documentation](http://www.linyang.info/2016/09/12/sushi/), [sushi](https://alpha.editor.p5js.org/full/S1Duxhm2)
 * KyungA Na -- [Self-Portrait] (http://kyungana.com/2016/09/14/self-portrait/)
+* Stephanie Koltun -- [documentation](http://anotheridea.co/2016/09/14/sketch01/), [confetti](https://alpha.editor.p5js.org/projects/SyF8spVn)
 
 
 ## Week 2
@@ -73,4 +74,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
