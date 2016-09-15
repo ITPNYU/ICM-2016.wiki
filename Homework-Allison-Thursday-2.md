@@ -64,7 +64,7 @@ https://p5js.org/reference/#/p5/arc
 * Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
 * Nanou dimachki --[Blog](http://www.nanoud.com/?p=113&preview=true), [abstract something] (https://alpha.editor.p5js.org/projects/B1noqVE3)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/2016/09/14/week-one-3/)
-* Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://https://alpha.editor.p5js.org/projects/B1uLlLd2
+* Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://alpha.editor.p5js.org/projects/B1uLlLd2)
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/category/icm/)
 * Yuhan Zhang -- [Blog]--[Blog](http://www.yuhanzhang.space/2016/09/15/week-1sketch/)
 
