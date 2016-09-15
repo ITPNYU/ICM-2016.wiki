@@ -63,6 +63,7 @@ https://p5js.org/reference/#/p5/arc
 * David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
 * Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
 * Nanou dimachki --[Blog](http://www.nanoud.com/?p=113&preview=true), [abstract something] (https://alpha.editor.p5js.org/projects/B1noqVE3)
+* Dani Kim --- [Blog] (http://www.daniwhkim.com/2016/09/14/week-one-3/)
 ## Week 2
 
 0. REVIEW - If you haven't already...
