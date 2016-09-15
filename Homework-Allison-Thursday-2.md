@@ -45,6 +45,8 @@ http://p5js.org/reference/#/p5/colorMode
 * How do I rotate an arc?
 https://p5js.org/reference/#/p5/arc
 
+* Tips for keeping track of coordinates? Perhaps a grid view is possible? Particularly for drawing triangles.
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
