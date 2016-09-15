@@ -56,6 +56,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Lindsey Piscitell - Is there a looping mechanism that I can implement so that I can run my code without having to manually put the coordinates of, for instance, 50 different circles (asking for a friend :-)
 
+* Lindsey Daniels - When working with vector objects in illustrator you can merge and subtract them, is there a way to do this here? Say to create a hole in something?
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
@@ -76,6 +78,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Richard Lapham - [my blog post] (http://www.richardlaphamblog.com/?p=125), [Riley Moster] (https://alpha.editor.p5js.org/embed/BJy7POEh)
 
 * Lindsey Piscitell - [my blog post] (http://www.lindseypiscitell.com/category/icm/), [City Cat City Mouse] (https://alpha.editor.p5js.org/full/ryuH3LD3)
+
+* Lindsey Daniels - [Blog Post] (http://www.lindseydoes.com/2016/09/15/welcome-to-p5-js/), [Cheese Face] (https://alpha.editor.p5js.org/projects/ryFDo_fn)
 
 ## Week 2
 
