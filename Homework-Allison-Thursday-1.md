@@ -48,6 +48,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Pilar Gomez- This is a bit embarrasing. But, are there any geometry resources/cheatsheets 101/for dummies or/and drawing on a cartesian plane tutorials that go beyond squared illustrations that I can have in handy for this class?
 
+* Laura - Why does the call createCanvas( ) live in the initial setup function? The drawing appears unchanged if createCanvas( ) is moved to the draw function, but does its location in the initial function serve an actual purpose? Or is it more a matter of organization and syntax? 
+
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
