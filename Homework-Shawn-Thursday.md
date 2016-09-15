@@ -48,6 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Scott Reitherman -- [documentation](http://www.electricsleep.net/icm/2016/9/15/week-1-p5-drawing-fun), [alien sketch](https://alpha.editor.p5js.org/projects/SkZIYf_2), [class sketch replicated](https://alpha.editor.p5js.org/projects/B1Upotmn). Had some p5 web editor crashes but didn't lose any work.  Autosave apparently functioned for me, sorry to see it didn't always for others.
 * Danni Huang -- [pokemon ball](https://alpha.editor.p5js.org/projects/r1NR8ed3),
 [rainbow sketch](https://alpha.editor.p5js.org/projects/S13eUIvh) -want to create gradient color but seems not that easy so did it with the help of examples on p5js website, hope could master it in the near future :) 
+* Marco Guarino --- [documentation](http://marco.interchang.es/2016/09/15/82/), [sketch1] (https://alpha.editor.p5js.org/full/rJ7pQIP3), [sketch2] (https://alpha.editor.p5js.org/full/H1M6bwDh) -- 
 
 ## Week 2
 
