@@ -45,3 +45,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingfei Lin (Jade) -- [Smile, please] (https://alpha.editor.p5js.org/projects/Skkz3hD3)'
 * Ji Young Chun -- [Self Portrait](https://alpha.editor.p5js.org/projects/BJtCoqvn) , [documentation](http://www.jiyoungchun.com/2016/09/15/1-self-portrait/), [Blog Post](http://www.jiyoungchun.com/2016/09/15/1-how-does-computation-apply-to-my-interests/)
 * Jenny Lim -- [documentation] (http://jlimetc.tumblr.com/tagged/icm), [Comic] (https://alpha.editor.p5js.org/projects/r1cX7d-n)
+* Woraya (Mint) Boonyapanachoti -- [Bubbles](https://alpha.editor.p5js.org/projects/HyybhM_3)
