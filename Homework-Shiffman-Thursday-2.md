@@ -34,4 +34,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ishaan Chaudhary -- [documentation](http://ishaanchaudhary.com/category/itp-fall-2016/icm/), [zoog](https://alpha.editor.p5js.org/projects/HkYhLgrh)
 * Eric Wenqi Li -- [documentation](http://www.wenqili.com/blog/category/icm/), [Full Moon Portrait](https://alpha.editor.p5js.org/projects/B1TYWuw3)
 * Or Fleisher -- [documentation](http://itp.orfleisher.com/2016/09/14/icm-lesson1/), [SONIFY] (https://juniorxsound.github.io/sonify/)
-* Katie Takacs -- [documentation] (http://www.katattakacs.com/itp/2016/09/15/icm-and-self-portraits-week-1/), [Portrait] (https://alpha.editor.p5js.org/full/B1f3-FP2)
+* Katie Takacs -- [documentation] (http://www.katattakacs.com/itp/2016/09/15/icm-and-self-portraits-week-1/), [Portrait] (https://alpha.editor.p5js.org/projects/B1f3-FP2)
