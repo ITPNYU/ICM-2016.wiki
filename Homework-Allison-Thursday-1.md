@@ -46,11 +46,13 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Bryan Hsu - Is there an easier way to rotate objects without having to rotate, translate, de-translate, de-rotate? I had trouble trying to make some of my objects dynamically rotate based off of the initial size of the canvas, so I ended up trial and erroring the rotate/translate values until I got what I wanted. 
 
-* Pilar Gomez- This is a bit embarrasing. But, are there any geometry resources/cheatsheets 101/for dummies or/and drawing on a cartesian plane tutorials that go beyond squared illustrations that I can have in handy for this class?
+* Pilar Gomez- This is a bit embarrassing. But, are there any geometry resources/cheatsheets 101/for dummies or/and drawing on a cartesian plane tutorials that go beyond squared illustrations that I can have in handy for this class?
 
 * Laura - Why does the call createCanvas( ) live in the initial setup function? The drawing appears unchanged if createCanvas( ) is moved to the draw function, but does its location in the initial function serve an actual purpose? Or is it more a matter of organization and syntax? 
 
 * Siman - How to get ride of the extra line that connected two curve when using bezierVertex()? 
+
+* Richard - Hey, I'm having trouble logging into p5.js editor. I'm fairly certain my username and password is correct and they say my username exists. Is there anyway to reset the password? Thanks! 
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
