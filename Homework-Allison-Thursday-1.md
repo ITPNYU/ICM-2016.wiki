@@ -48,6 +48,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Pilar Gomez- This is a bit embarrasing. But, are there any geometry resources/cheatsheets 101/for dummies or/and drawing on a cartesian plane tutorials that go beyond squared illustrations that I can have in handy for this class?
 
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
