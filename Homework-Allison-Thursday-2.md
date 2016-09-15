@@ -42,6 +42,9 @@ http://p5js.org/reference/#/p5/colorMode
 
 * Please explain arch please!!?  
 
+*How do I rotate an arc?
+https://p5js.org/reference/#/p5/arc
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
