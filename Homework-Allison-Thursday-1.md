@@ -61,6 +61,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Lindsey Daniels - When working with vector objects in illustrator you can merge and subtract them, is there a way to do this here? Say to create a hole in something?
 
+* Hayeon (Mona) Kim - def curious about looping mechanism since I created so many dots.
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
@@ -83,6 +85,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Lindsey Piscitell - [my blog post] (http://www.lindseypiscitell.com/category/icm/), [City Cat City Mouse] (https://alpha.editor.p5js.org/full/ryuH3LD3)
 
 * Lindsey Daniels - [Blog Post] (http://www.lindseydoes.com/2016/09/15/welcome-to-p5-js/), [Cheese Face] (https://alpha.editor.p5js.org/projects/ryFDo_fn) 
+
+* Hayeon (Mona) Kim -[blog](http://www.hayeonkimdesigns.com/), [pacman] (https://alpha.editor.p5js.org/projects/SJ6zONw2)
 
 ## Week 2
 
