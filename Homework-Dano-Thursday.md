@@ -48,5 +48,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Kenzo Nakamura [My blog post](http://www.mxkznk.com/category/icm/), [80's Rave](https://alpha.editor.p5js.org/projects/SyI8R8w3)
 1. Daniella Garcia [BLOG] http://www.0oda.com/icm/
 1. Vesna Djokic -- [blog post] (http://vgdjokic.dreamhosters.com/ITP/), [sketch] (http://vgdjokic.dreamhosters.com/ITP/P5_js_Projects/ICM_1/)
-1. Zhuoxi Song -- Sketech, GitHub avatar (https://alpha.editor.p5js.org/projects/rJXy3UOh)
+1. Zhuoxi Song -- [Sketch of GitHub avatar] (https://alpha.editor.p5js.org/projects/rJXy3UOh)
 
