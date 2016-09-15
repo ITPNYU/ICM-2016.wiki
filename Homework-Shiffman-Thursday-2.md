@@ -47,3 +47,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jenny Lim -- [documentation] (http://jlimetc.tumblr.com/tagged/icm), [Comic] (https://alpha.editor.p5js.org/projects/r1cX7d-n)
 * Woraya (Mint) Boonyapanachoti -- [Bubbles](https://alpha.editor.p5js.org/projects/HyybhM_3)
 * Roxanne Kim -- [Self-portrait] (https://alpha.editor.p5js.org/projects/Sk7vOSO2), [Post] (https://roxannekimblog.wordpress.com/category/icm/)
+* Alexia Kyriakopoulos [Butterfly] (https://alpha.editor.p5js.org/projects/r1-MZYd3)
