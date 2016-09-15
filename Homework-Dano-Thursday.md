@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Elizabeth White -- [This is my simple abstract design (which was not easy to arrive at!)](https://alpha.editor.p5js.org/full/H1ExmXzh) and [here is my blog post which explains my process.](http://www.elizabethwhiteitp.com/intro-to-computational-media/) One more thing! I created a [fun little game] (https://alpha.editor.p5js.org/full/rJbx2ODn) (if I should be so confident as to call it that) where the mission is to fill the whole screen purple! It's very difficult until it hits you and becomes super easy!
 1. Roi Lev -- [A camel with a hat in the desert - the story behind](http://www.roilev.com/2016/09/13/camel-with-a-hat-in-the-desert/), and [the piece itself](https://alpha.editor.p5js.org/full/HJOWpO42)
 1. Jina Jung --[Lunching ITPers](http://localhost:3000/), and [my blog](http://www.jinajungitp.com/category/com/)
-1. Patrick Presto -- [Blog] (http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/) [||]  [The smiling-freckled-mustache-thing](https://alpha.editor.p5js.org/full/ByifJgHh)
+1. Patrick Presto -- [Blog] (http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/) [-]  [The smiling-freckled-mustache-thing](https://alpha.editor.p5js.org/full/ByifJgHh)
 1. Jixuan Sun -- [my blog post](http://www.jixuansun.com/2016/09/13/week-1-icm-homework/), [A piece of landscape](https://alpha.editor.p5js.org/full/BkQ9XYwh)
 1. Kenzo Nakamura [My blog post](http://www.mxkznk.com/category/icm/), [80's Rave](https://alpha.editor.p5js.org/projects/SyI8R8w3)
 1. Daniella Garcia [BLOG] http://www.0oda.com/icm/
