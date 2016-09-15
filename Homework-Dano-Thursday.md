@@ -64,4 +64,5 @@ Dror  Sharif
 1. Zhuoxi Song -- [Sketch of GitHub avatar] (https://alpha.editor.p5js.org/projects/rJXy3UOh)
 1. Shelley Hu -- project [Home](https://alpha.editor.p5js.org/full/BJRGfrO3) and [my blog] (http://shelleyhu.com/2016/09/15/project-home-and-some-rant/)
 1. Oriana Neidecker [Blog post on some shapes](http://www.orianan.com/2016/09/09/playing-with-colors/)
+1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 
