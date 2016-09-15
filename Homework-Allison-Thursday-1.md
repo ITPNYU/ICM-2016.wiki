@@ -50,6 +50,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Laura - Why does the call createCanvas( ) live in the initial setup function? The drawing appears unchanged if createCanvas( ) is moved to the draw function, but does its location in the initial function serve an actual purpose? Or is it more a matter of organization and syntax? 
 
+* Siman - How to get ride of the extra line that connected two curve when using bezierVertex()? 
 
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
@@ -65,3 +66,5 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Jacquelyn Zen -- [Documentation] (http://jackiezen.com/ICM/), [Hot Dog Cart] (https://alpha.editor.p5js.org/projects/SkgtDoXyn)
 
 * Laura Kerry - [Blog] (http://www.laurakerry.com/category/icm/), [Rubin Vase] (https://alpha.editor.p5js.org/projects/ByBIpLDn)
+
+* Siman Li - [Blog] (http://www.simanly.com/category/computational-media/), [Little Monster] (https://alpha.editor.p5js.org/projects/HkqOAaWn)
