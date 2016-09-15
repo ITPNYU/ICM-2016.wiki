@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Amanda Lee -- [First week] (http://www.amandamj-lee.com/2016/09/11/icm-first-week/)
 * Rushali Paratey -- [documentation] (http://rushaliparatey.com/category/icm/)
 * Ran Tian -- [ICM: /Class1/]() , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn) 
-* Il Eun Ellen Kim -- https://alpha.editor.p5js.org/projects/SyQbYzwh
+* Il Eun Ellen Kim -- Week1
 
 ## Week 2
 
