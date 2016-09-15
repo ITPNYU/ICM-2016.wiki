@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What is my code missing in order to allow a "mouse event" to occur? -- Ari
 * How to make iterative pattern? For example the floor pattern of Bobst Library --Danni
 * How can I  place shapes in a random position and random angle, but not just once. I want the program to repeat it a few times so that I can get a nice pattern. Is there a simple was to achieve this? --Pan
+* How to make fill colors strobe/pulse/evolving color change? -- Scott
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/H1xg4973) -- I loved this assignment I hope you all like it too!
