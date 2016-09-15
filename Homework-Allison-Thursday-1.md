@@ -54,6 +54,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Richard - Hey, I'm having trouble logging into p5.js editor. I'm fairly certain my username and password is correct and they say my username exists. Is there anyway to reset the password? Thanks! 
 
+* Lindsey Piscitell - Is there a looping mechanism that I can implement so that I can run my code without having to manually put the coordinates of, for instance, 50 different circles (asking for a friend :-)
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
