@@ -43,3 +43,5 @@ http://p5js.org/reference/#/p5/colorMode
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
+* Chester Dols --[Blog] (http://www.chesterdols.com/category/itc/), [Most Elegant...]
+(https://alpha.editor.p5js.org/projects/HykDlIP3)
