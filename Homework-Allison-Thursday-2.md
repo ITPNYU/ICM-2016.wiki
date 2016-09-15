@@ -42,7 +42,7 @@ http://p5js.org/reference/#/p5/colorMode
 
 * Please explain arch please!!?  
 
-*How do I rotate an arc?
+* How do I rotate an arc?
 https://p5js.org/reference/#/p5/arc
 
 ### Add Your Homework
