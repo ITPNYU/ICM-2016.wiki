@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Stephanie Koltun -- [sketch documentation](http://anotheridea.co/2016/09/14/sketch01/), [confetti](https://alpha.editor.p5js.org/projects/SyF8spVn), [Intro Blog Post](http://anotheridea.co/2016/09/14/on-computation/)
 * Seyoung Annie Kim - [What I'm Doing Now](https://alpha.editor.p5js.org/full/HJxrd8vn)
 * Yuan Chen -- [documentation](http://www.yuan12.com/blog?category=ICM), [Yuan's monster](https://alpha.editor.p5js.org/projects/rkLEnLM2) 
+* Amanda Lee -- [First week] (http://www.amandamj-lee.com/2016/09/11/icm-first-week/)
 
 
 ## Week 2
