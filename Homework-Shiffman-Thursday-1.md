@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yuan Chen -- [documentation](http://www.yuan12.com/blog?category=ICM), [Yuan's monster](https://alpha.editor.p5js.org/projects/rkLEnLM2) 
 * Amanda Lee -- [First week] (http://www.amandamj-lee.com/2016/09/11/icm-first-week/)
 * Rushali Paratey -- [documentation] (http://rushaliparatey.com/category/icm/)
-* Ran Tian -- [ICM: /Class1/]() , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn) 
+* Ran Tian -- [ICM: /Class1/](http://www.tianrandesign.com/2016/09/15/icm-class1-i-love-diving/) , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn) 
 * Il Eun Ellen Kim -- [week1](http://ellenileun.com/itpblog/?category=ICM)
 * Melissa Parker -- [Draw Something](http://www.mejiasparker.com/2016/09/14/draw-something/), [MMP self portrait](https://alpha.editor.p5js.org/projects/r1Pd_nv3)
 
