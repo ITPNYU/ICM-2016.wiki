@@ -53,7 +53,7 @@ Dror  Sharif
 ### Add Your Homework
 1. Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project](http://www.karrosen.com/2016/09/10/icm-journal-week-one/).
 1. Sharif Al-Hadidi -- [Made a Snowman on a hill during a sunny day](https://alpha.editor.p5js.org/full/Sk6Om8yh)[Here is my Blog Post](http://sharifhadidi.tumblr.com/post/150324157938/icmweek1)
-1. Alex Fast -- [p5.js: A Space Odyssey](https://alpha.editor.p5js.org/full/BkFQYLNh), and [here is my blog post] (http://www.alexfast.net/category/com/)
+1. Alex Fast -- [p5.js: A Space Odyssey](https://alpha.editor.p5js.org/full/S12Qguuh), and [here is my blog post] (http://www.alexfast.net/category/com/)
 1. Elizabeth White -- [This is my simple abstract design (which was not easy to arrive at!)](https://alpha.editor.p5js.org/full/H1ExmXzh) and [here is my blog post which explains my process.](http://www.elizabethwhiteitp.com/intro-to-computational-media/) One more thing! I created a [fun little game] (https://alpha.editor.p5js.org/full/rJbx2ODn) (if I should be so confident as to call it that) where the mission is to fill the whole screen purple! It's very difficult until it hits you and becomes super easy!
 1. Roi Lev -- [A camel with a hat in the desert - the story behind](http://www.roilev.com/2016/09/13/camel-with-a-hat-in-the-desert/), and [the piece itself](https://alpha.editor.p5js.org/full/HJOWpO42)
 1. Jina Jung --[Lunching ITPers](http://localhost:3000/), and [my blog](http://www.jinajungitp.com/category/com/)
