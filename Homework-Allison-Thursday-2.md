@@ -40,11 +40,14 @@ http://p5js.org/reference/#/p5/colorMode
 * What is the range of HSB? 
 http://p5js.org/reference/#/p5/colorMode
 
+* Please explain arch please!!?  
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
 * Chester Dols --[Blog] (http://www.chesterdols.com/category/itc/), [Most Elegant...]
 (https://alpha.editor.p5js.org/projects/HykDlIP3)
+* David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
 
 ## Week 2
 
