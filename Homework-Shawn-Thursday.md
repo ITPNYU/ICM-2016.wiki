@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 *Ari Melenciano -- [documentation] (http://www.ariciano.com/introduction-to-computational-media/2016/9/15/introduction-to-psj5), [Sketch1] (https://alpha.editor.p5js.org/full/rJCishv2) -- prismati
 * Manning Qu -- [Movable house- My first experience with p5.js](http://www.manningqu.com/2016/09/15/movable-house-my-first-experience-with-p5-js/), [Movable house](https://alpha.editor.p5js.org/projects/BkC6LyG3) -- Coding gets a little bit less scary to me from this week;)
 * Scott Reitherman -- [documentation](http://www.electricsleep.net/icm/2016/9/15/week-1-p5-drawing-fun), [alien sketch](https://alpha.editor.p5js.org/projects/SkZIYf_2), [class sketch replicated](https://alpha.editor.p5js.org/projects/B1Upotmn). Had some p5 web editor crashes but didn't lose any work.  Autosave apparently functioned for me, sorry to see it didn't always for others.
-* Danni Huang -- [rainbow sketch](https://alpha.editor.p5js.org/projects/S13eUIvh) -want to create gradient color but seems not that easy so did it with the help with examples on p5js website, hope could master it in the near future :) [pokemon ball](https://alpha.editor.p5js.org/projects/r1NR8ed3)
+* Danni Huang -- [rainbow sketch](https://alpha.editor.p5js.org/projects/S13eUIvh) -want to create gradient color but seems not that easy so did it with the help of examples on p5js website, hope could master it in the near future :) [pokemon ball](https://alpha.editor.p5js.org/projects/r1NR8ed3)
 
 
 ## Week 2
