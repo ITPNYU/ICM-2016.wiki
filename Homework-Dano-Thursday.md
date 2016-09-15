@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is anyone else having issues with quad()?  **Yes quad is way harder than rect.  See if rect will work for you.  For quad you have to specify an x and a y for all four corners.**
 * How can I make an image rotate/orbit around a specific point?  **Think back to High School orbitx = Radius*Cos(Angle) + centerx.  Oh wait we don't know how to animate or increment an angle variable.  Sorry to remind you of High School for nothing.**
 * How do you choose the canvas size?  **The CreateCanvas(400,400)function is usually the very first line of any program. The first parameter will be the width and the second will be the height.**
+
 *.....how......did everyone embed their drawings? I copied and pasted the "embed" link - nothing.  Mine is a screen shot! Hope no one finds out!
 
 ### Add Your Homework
