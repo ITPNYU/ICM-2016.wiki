@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* Or Fleisher - While working with [P5.sound.js](https://p5js.org/reference/#/libraries/p5.sound) I wasn't able to run it on a local server due to Navigator.getUserMedia() requiring an https server on Chrome. Is there anyway I can fix this issue? perhaps by switching to a local https server?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
