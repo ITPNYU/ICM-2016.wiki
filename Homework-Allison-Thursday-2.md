@@ -67,6 +67,7 @@ https://p5js.org/reference/#/p5/arc
 * Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://alpha.editor.p5js.org/projects/B1uLlLd2)
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/category/icm/),  [An Early Robot](https://alpha.editor.p5js.org/projects/BkLc2vG3)
 * Yuhan Zhang--[Blog](http://www.yuhanzhang.space/2016/09/15/week-1sketch/)
+* Michael Kripchak -- [Blog] (http://www.kripchak.com/2016/09/15/icm-week-1-post/)
 
 
 ## Week 2
