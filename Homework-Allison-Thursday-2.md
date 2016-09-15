@@ -66,6 +66,8 @@ https://p5js.org/reference/#/p5/arc
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/2016/09/14/week-one-3/)
 * Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://https://alpha.editor.p5js.org/projects/B1uLlLd2
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/category/icm/)
+* Yuhan Zhang -- [Blog]--[Blog](http://www.yuhanzhang.space/2016/09/15/week-1sketch/)
+
 
 Week 2
 
