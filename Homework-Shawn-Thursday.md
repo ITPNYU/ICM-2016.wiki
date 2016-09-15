@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jesal Trivedi -- [documentation](http://jesaltrivedi.com/2016/09/10/icm-homework-1/), [sketch](https://alpha.editor.p5js.org/full/ByGBqbb2) -- one fish, two fish...
 * Pan Pan -- [documentation](http://www.panpanstudio.com/2016/09/14/intro-to-computational-media-assignment-1/),[sketch](https://alpha.editor.p5js.org/projects/Hkyg39Qn) smiling face or crying face
 * Jaycee Hermida Holmes -- [documentation] (http://www.holmesjaycee.com/2016/09/13/icm-week-one-shapes/) --
-* Ye Lu (Stanlyn) -- [documentation](http://www.lintanxi.com/2016/09/14/icm-week-1/),[sketch](https://alpha.editor.p5js.org/projects/BkShKHd3)-- : (
+* Ye Lu (Stanlyn) -- [documentation](http://www.lintanxi.com/2016/09/14/icm-week-1/),[sketch](https://alpha.editor.p5js.org/projects/BkShKHd3)--I just followed last class's picture and drew my sketch, and I'm scared by everyone else's assignment...I need a redo...I need to calm down : (
 * Swapna Joshi -- [documentation] (http://www.swapna.net/category/icm/), sketch (https://alpha.editor.p5js.org/full/SJaXWIQ2) --basic shapes , sketch (https://alpha.editor.p5js.org/projects/r1XAZSD2)--pacman
 * Nitish Wakalkar -- [documentation] (http://www.nitishitp.com/icm#icmassignment1),  [sketch1] (https://alpha.editor.p5js.org/projects/S1xHxVBh),  [sketch2] (https://alpha.editor.p5js.org/full/H1_8ryZn) -- NOTE: please login and save your work, every step of the way.  lost an entire sketch due to web crash and carelessness :\
 *Ari Melenciano -- [documentation] (http://www.ariciano.com/introduction-to-computational-media/2016/9/15/introduction-to-psj5), [Sketch1] (https://alpha.editor.p5js.org/full/rJCishv2) -- prismati
