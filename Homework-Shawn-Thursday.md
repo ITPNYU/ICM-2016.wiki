@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jaycee Hermida Holmes -- [documentation] (http://www.holmesjaycee.com/2016/09/13/icm-week-one-shapes/) --
 * Ye Lu (Stanlyn) -- [documentation](http://www.lintanxi.com/2016/09/14/icm-week-1/),[sketch](https://alpha.editor.p5js.org/projects/B1AspWHh)--I don't know why nothing shows up when I checked this link, I've been adjusting it for an hour (but I do have copies in my laptop)-- : (
 * Swapna Joshi -- [documentation] (http://www.swapna.net/category/icm/), sketch (https://alpha.editor.p5js.org/full/SJaXWIQ2) --basic shapes , sketch (https://alpha.editor.p5js.org/projects/r1XAZSD2)--pacman
-* Nitish Wakalkar -- [documentation] (http://www.nitishitp.com/icm#icmassignment1), [sketch1] (https://alpha.editor.p5js.org/projects/S1xHxVBh) [sketch2] (https://alpha.editor.p5js.org/full/H1_8ryZn) -- NOTE: please login and save your work, always. lost an entire sketch due to web crash :\
+* Nitish Wakalkar -- [documentation] (http://www.nitishitp.com/icm#icmassignment1),  [sketch1] (https://alpha.editor.p5js.org/projects/S1xHxVBh),  [sketch2] (https://alpha.editor.p5js.org/full/H1_8ryZn) -- NOTE: please login and save your work, every step of the way.  lost an entire sketch due to web crash and carelessness :\
 
 ## Week 2
 
