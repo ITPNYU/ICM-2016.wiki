@@ -28,7 +28,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* Chris Hall — Is there an easy way to mirror an image programmatically along an axis on the canvas? What I have been doing is the following: If I'm wanting to mirror a triangle on the y-axis I would take each x-axis point on the shape and subtract that value from the entire length of the canvas to get the mirrored x-axis points. For example if x = 20 for point 1 on triangle 1 and the canvas is 200, point 1 on triangle 2 would equal 180.  When many shapes are to be mirrored, this can start to get very tedious :)
 
 * Jacquelyn Zen - Can textAlign() be explained a little more?
 
@@ -57,6 +56,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Richard - Hey, I'm having trouble logging into p5.js editor. I'm fairly certain my username and password is correct and they say my username exists. Is there anyway to reset the password? Thanks! 
 
 * Lindsey Piscitell - Is there a looping mechanism that I can implement so that I can run my code without having to manually put the coordinates of, for instance, 50 different circles (asking for a friend :-)
+
+* Chris Hall — Is there an easy way to mirror an image programmatically along an axis on the canvas? What I have been doing is the following: If I'm wanting to mirror a triangle on the y-axis I would take each x-axis point on the shape and subtract that value from the entire length of the canvas to get the mirrored x-axis points. For example if x = 20 for point 1 on triangle 1 and the canvas is 200, point 1 on triangle 2 would equal 180.  When many shapes are to be mirrored, this can start to get very tedious :)
 
 * Lindsey Daniels - When working with vector objects in illustrator you can merge and subtract them, is there a way to do this here? Say to create a hole in something?
 
