@@ -32,3 +32,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ishaan Chaudhary -- [documentation](http://ishaanchaudhary.com/category/itp-fall-2016/icm/), [zoog](https://alpha.editor.p5js.org/projects/HkYhLgrh)
+* Grant Henry -- [documentation](http://www.grantalanhenry.com/2016/09/15/p5/), [snowman] (https://alpha.editor.p5js.org/projects/SklMWtPh)
