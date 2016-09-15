@@ -90,7 +90,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Jina Jung --[Lunching ITPers](http://localhost:3000/), and [my blog](http://www.jinajungitp.com/category/com/)
 1. Jixuan Sun -- [my blog post](http://www.jixuansun.com/2016/09/13/week-1-icm-homework/), [A piece of landscape](https://alpha.editor.p5js.org/projects/BkQ9XYwh)
 1. Kenzo Nakamura [My blog post](http://www.mxkznk.com/category/icm/), [80's Rave](https://alpha.editor.p5js.org/projects/SyI8R8w3)
-1. Daniella Garcia [BLOG] http://www.0oda.com/icm/
+1. Daniella Garcia [BLOG] http://www.0oda.com/icm/ , https://alpha.editor.p5js.org/projects/ryIdOBd2
 1. Vesna Djokic -- [blog post] (http://vgdjokic.dreamhosters.com/ITP/), [sketch] (http://vgdjokic.dreamhosters.com/ITP/P5_js_Projects/ICM_1/)
 1. Zhuoxi Song -- [Sketch of GitHub avatar] (https://alpha.editor.p5js.org/projects/rJXy3UOh)
 1. Shelley Hu -- project [Home](https://alpha.editor.p5js.org/full/BJRGfrO3) and [my blog] (http://shelleyhu.com/2016/09/15/project-home-and-some-rant/)
