@@ -45,11 +45,11 @@ http://p5js.org/reference/#/p5/colorMode
 * How do I rotate an arc?
 https://p5js.org/reference/#/p5/arc
 
-*Yes, how do I rotate? (I only was able to get 50 degrees to work...) 
+* Yes, how do I rotate? (I only was able to get 50 degrees to work...) 
 
-*Is there a way to join the base geometries into more complex ones? 
+* Is there a way to join the base geometries into more complex ones? 
 
-*How to I create reference points that I can call on to be used by multiple geometries? 
+* How to I create reference points that I can call on to be used by multiple geometries? 
 
 * Tips for keeping track of coordinates? Perhaps a grid view is possible? Particularly for drawing triangles.
 
