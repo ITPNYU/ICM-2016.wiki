@@ -53,6 +53,8 @@ https://p5js.org/reference/#/p5/arc
 
 * Tips for keeping track of coordinates? Perhaps a grid view is possible? Particularly for drawing triangles.
 
+* How to use Push and Pop function?
+
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
@@ -60,7 +62,7 @@ https://p5js.org/reference/#/p5/arc
 (https://alpha.editor.p5js.org/projects/HykDlIP3)
 * David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
 * Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
-
+* Nanou dimachki --[Blog](http://www.nanoud.com/?p=113&preview=true), [abstract something] (https://alpha.editor.p5js.org/projects/B1noqVE3)
 ## Week 2
 
 0. REVIEW - If you haven't already...
