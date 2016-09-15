@@ -28,6 +28,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
+* Chris Hall — Is there an easy way to mirror an image programmatically along an axis on the canvas? What I have been doing is the following: If I'm wanting to mirror a triangle on the y-axis I would take each x-axis point on the shape and subtract that value from the entire length of the canvas to get the mirrored x-axis points. For example if x = 20 for point 1 on triangle 1 and the canvas is 200, point 1 on triangle 2 would equal 180.  When many shapes are to be mirrored, this can start to get very tedious :)
+
 * Jacquelyn Zen - Can textAlign() be explained a little more?
 
 > So if you write textAlign(LEFT), you are aligning the left edge of your text to the x value you give in text(). If you write textAlign(RIGHT, TOP), you are aligning the right edge of your text to the x value and the top of edge of the text to the y value.
