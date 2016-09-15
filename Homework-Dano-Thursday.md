@@ -8,13 +8,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 2
 *Work with someone else:
 
-Chetan  Jingru
-Elizabeth  Jixuan
-Zhuoxi  Karly
-Oriana Kenzo
-Roi  Jina
-Xinyu (Shelly Vensna
-Daniella  Alex
+- Chetan  Jingru
+- Elizabeth  Jixuan
+- Zhuoxi  Karly
+- Oriana Kenzo
+- Roi  Jina
+- Shelly  Vensna
+- Daniella  Alex
 Dror  Sharif
 
 ## Week 1
