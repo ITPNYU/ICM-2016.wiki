@@ -73,4 +73,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Manning Qu -- [Movable house- My first experience with p5.js](http://www.manningqu.com/2016/09/15/movable-house-my-first-experience-with-p5-js/), [Movable house](https://alpha.editor.p5js.org/projects/BkC6LyG3) -- any other comments
