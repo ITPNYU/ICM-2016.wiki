@@ -42,6 +42,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nitish Wakalkar -- [documentation] (http://www.nitishitp.com/icm#icmassignment1),  [sketch1] (https://alpha.editor.p5js.org/projects/S1xHxVBh),  [sketch2] (https://alpha.editor.p5js.org/full/H1_8ryZn) -- NOTE: please login and save your work, every step of the way.  lost an entire sketch due to web crash and carelessness :\
 
 *Ari Melenciano -- [documentation] (http://www.ariciano.com/introduction-to-computational-media/2016/9/15/introduction-to-psj5), [Sketch1] (https://alpha.editor.p5js.org/full/rJCishv2) -- prismati
+* Manning Qu -- [Movable house- My first experience with p5.js](http://www.manningqu.com/2016/09/15/movable-house-my-first-experience-with-p5-js/), [Movable house](https://alpha.editor.p5js.org/projects/BkC6LyG3) -- any other comments
+
 
 ## Week 2
 
@@ -73,4 +75,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
-   * Manning Qu -- [Movable house- My first experience with p5.js](http://www.manningqu.com/2016/09/15/movable-house-my-first-experience-with-p5-js/), [Movable house](https://alpha.editor.p5js.org/projects/BkC6LyG3) -- any other comments
+   * Your name -- [name of the post](URL of the post), [Name of your sketch](URL of your sketch) -- any other comments
