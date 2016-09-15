@@ -38,3 +38,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Katie Takacs -- [documentation] (http://www.katattakacs.com/itp/2016/09/15/icm-and-self-portraits-week-1/), [Portrait] (https://alpha.editor.p5js.org/projects/B1f3-FP2)
 * Hayeon(Hayley)Hwang -- [documentation] (http://www.hhayley.com/2016/09/15/icm/), [My (Hair) Portrait] (https://alpha.editor.p5js.org/projects/ByhyLjw3)
 * Dorothy Lam; ZiHong -- [documentation] (http://www.dorothylamzihong.com/single-post/2016/09/15/Drawing-in-P5js-Life-as-Computation), [self-portrait] (https://alpha.editor.p5js.org/projects/BkylEGu3)
+* Patrick Presto -- [Blog] (http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/) [-]  [The smiling-freckled-mustache-thing](https://alpha.editor.p5js.org/full/ByifJgHh)
