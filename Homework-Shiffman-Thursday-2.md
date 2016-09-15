@@ -43,4 +43,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yun Ho Choi -- [documantation] (http://www.seetheunseen.xyz/2016/09/15/p5-js-2/), [Apple Guitar] (https://alpha.editor.p5js.org/projects/Bka74L_2)
 * Grant Henry -- [documentation] (http://www.grantalanhenry.com/2016/09/15/p5/), [fitz] (https://alpha.editor.p5js.org/projects/SklMWtPh)
 * Jingfei Lin (Jade) -- [Smile, please] (https://alpha.editor.p5js.org/projects/Skkz3hD3)'
-* Ji Young Chun -- [Self Portrait - documentation](http://www.jiyoungchun.com/2016/09/15/1-self-portrait/), [Blog Post](http://www.jiyoungchun.com/2016/09/15/1-how-does-computation-apply-to-my-interests/)
+* Ji Young Chun -- [Self Portrait](https://alpha.editor.p5js.org/projects/BJtCoqvn) , [documentation](http://www.jiyoungchun.com/2016/09/15/1-self-portrait/), [Blog Post](http://www.jiyoungchun.com/2016/09/15/1-how-does-computation-apply-to-my-interests/)
