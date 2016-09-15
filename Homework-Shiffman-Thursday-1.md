@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can we save gifs from p5?
 
 ### Add Your Homework
-* Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Sebastian Morales -- Custom Slider, [HW1](http://www.adorevolution.com/process?tag=icm)
 * Shivanku Kumar -- Simple Graphic in p5, [HW1](http://blog.shivanku.com/2016/09/11/drawing-in-p5-js/)
 * Cristobal Valenzuela -- Cursor, [HM1](http://itp.3laab.com/2016/09/12/cursor/)
