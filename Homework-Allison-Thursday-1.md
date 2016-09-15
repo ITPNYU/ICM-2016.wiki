@@ -94,6 +94,8 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Anne-Michelle Gallero - [Blog] (http://www.a-m-gallero.com/2016/09/09/icm-week-1-9-8/)
 
+* Yueping Wang - [Blog] (https://yuepingwang.wordpress.com/2016/09/14/week-1-drawings/)
+
 ## Week 2
 
 0. REVIEW - If you haven't already...
