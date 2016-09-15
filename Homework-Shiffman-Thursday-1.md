@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ran Tian -- [ICM: /Class1/](http://www.tianrandesign.com/2016/09/15/icm-class1-i-love-diving/) , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn) 
 * Il Eun Ellen Kim -- [Week1](http://ellenileun.com/itpblog/?category=ICM) [Direct sketch URL](https://alpha.editor.p5js.org/full/SyQbYzwh)
 * Melissa Parker -- [Draw Something](http://www.mejiasparker.com/2016/09/14/draw-something/), [MMP self portrait](https://alpha.editor.p5js.org/projects/r1Pd_nv3)
-* Ariana Vassilopoulou - week1 (http://arianavassilopoulou.com/housefinal/)
+* Ariana Vassilopoulou - week1 (http://www.arianavassilopoulou.com/category/intro-to-computational-media/) (http://arianavassilopoulou.com/housefinal/)
 
 
 ## Week 2
