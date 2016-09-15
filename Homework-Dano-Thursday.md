@@ -46,3 +46,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jina Jung --[Lunching ITPers](http://localhost:3000/), and [my blog](http://www.jinajungitp.com/category/com/)
 * Patrick Presto -- [Blog](http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/)
 * Jixuan Sun -- [my blog post](http://www.jixuansun.com/2016/09/13/week-1-icm-homework/), [A piece of landscape](https://alpha.editor.p5js.org/full/BkQ9XYwh)
+* Kenzo Nakamura [my blog post](http://www.mxkznk.com/category/icm/),[80s Rave](https://alpha.editor.p5js.org/projects/SyI8R8w3)
