@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I mask an image into a shape ? --- Alejandro.
 * Why are curves so confusing!? I can't figure out how to flip them. How do you do this? -- Jesal
 * What is my code missing in order to allow a "mouse event" to occur? -- Ari
+* How to make iterative pattern?? For example the floor pattern of Bobst Library  --Danni
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com), [sketch](https://alpha.editor.p5js.org/projects/H1xg4973) -- I loved this assignment I hope you all like it too!
