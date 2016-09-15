@@ -53,6 +53,7 @@ https://p5js.org/reference/#/p5/arc
 * Chester Dols --[Blog] (http://www.chesterdols.com/category/itc/), [Most Elegant...]
 (https://alpha.editor.p5js.org/projects/HykDlIP3)
 * David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
+* Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
 
 ## Week 2
 
