@@ -64,7 +64,9 @@ https://p5js.org/reference/#/p5/arc
 * Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
 * Nanou dimachki --[Blog](http://www.nanoud.com/?p=113&preview=true), [abstract something] (https://alpha.editor.p5js.org/projects/B1noqVE3)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/2016/09/14/week-one-3/)
-## Week 2
+* Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://https://alpha.editor.p5js.org/projects/B1uLlLd2
+
+Week 2
 
 0. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
