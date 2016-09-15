@@ -69,7 +69,7 @@ https://p5js.org/reference/#/p5/arc
 * Yuhan Zhang -- [Blog]--[Blog](http://www.yuhanzhang.space/2016/09/15/week-1sketch/)
 
 
-Week 2
+## Week 2
 
 0. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
