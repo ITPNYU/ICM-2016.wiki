@@ -50,4 +50,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Daniella Garcia [BLOG] http://www.0oda.com/icm/
 1. Vesna Djokic -- [blog post] (http://vgdjokic.dreamhosters.com/ITP/), [sketch] (http://vgdjokic.dreamhosters.com/ITP/P5_js_Projects/ICM_1/)
 1. Zhuoxi Song -- [Sketch of GitHub avatar] (https://alpha.editor.p5js.org/projects/rJXy3UOh)
+1. Shelley Hu -- [Home](https://alpha.editor.p5js.org/full/BJRGfrO3) and my blog (http://www.shelleyhu.com/2016/09/15/project-home-and-some-rant/)
 
