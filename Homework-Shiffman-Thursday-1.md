@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Do negative coordinates work in p5?
 * Is there a way to load images from remote locations (external URLS) without being blocked by the browser's built-in security?
 * How can we save gifs from p5?
+* How to draw a solid semicircle by P5?
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
