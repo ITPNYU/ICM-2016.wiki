@@ -41,3 +41,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dorothy Lam; ZiHong -- [documentation] (http://www.dorothylamzihong.com/single-post/2016/09/15/Drawing-in-P5js-Life-as-Computation), [self-portrait] (https://alpha.editor.p5js.org/projects/BkylEGu3)
 * Patrick Presto -- [Blog] (http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/) [-]  [The smiling-freckled-mustache-thing](https://alpha.editor.p5js.org/full/ByifJgHh)
 * Yun Ho Choi -- [documantation] (http://www.seetheunseen.xyz/2016/09/15/p5-js-2/), [Apple Guitar] (https://alpha.editor.p5js.org/projects/H1cdiXI2)
+* Grant Henry -- [documentation] (http://www.grantalanhenry.com/2016/09/15/p5/), [fitz] (https://alpha.editor.p5js.org/projects/SklMWtPh)
