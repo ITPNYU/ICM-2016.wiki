@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I make an image rotate/orbit around a specific point?  **Think back to High School orbitx = Radius*Cos(Angle) + centerx.  Oh wait we don't know how to animate or increment an angle variable.  Sorry to remind you of High School for nothing.**
 * How do you choose the canvas size?  **The CreateCanvas(400,400)function is usually the very first line of any program. The first parameter will be the width and the second will be the height.**
 * .....how......did everyone embed their drawings? I copied and pasted the "embed" link - nothing.  Mine is a screen shot! Hope no one finds out!  **Your secret is safe on the internet.  If you are pasting the embed code you get from p5's share menu into wordpress I think you have to change the little tabs above the edit box in wordpress to "text" instead of "visual"**
+* What's the difference between Processing and P5.js?
 
 ### Add Your Homework
 1. Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project](http://www.karrosen.com/2016/09/10/icm-journal-week-one/).
