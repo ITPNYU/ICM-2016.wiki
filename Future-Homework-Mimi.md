@@ -14,7 +14,7 @@
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-* Why is the sky blue?
+   * How do I know when I need to make something a function?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
