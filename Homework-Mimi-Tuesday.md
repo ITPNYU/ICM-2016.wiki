@@ -41,7 +41,7 @@ Create a sketch that includes (all of these):
       * [Moving ball](https://alpha.editor.p5js.org/projects/HJAbn-r2)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* Why would you use x++ instead of x = x + 1?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
