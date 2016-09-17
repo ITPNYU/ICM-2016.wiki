@@ -81,3 +81,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your name -- [name of the post](URL of the post), [Name of your sketch](URL of your sketch) -- any other comments
+   * Jaycee Holmes -- [ICM|The Ferris Wheel](http://www.holmesjaycee.com/2016/09/16/icm-animation/)
