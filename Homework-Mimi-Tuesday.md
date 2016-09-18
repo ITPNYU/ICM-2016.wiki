@@ -46,6 +46,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Ziyu He -- [Class 002 - Sketch of this week](http://www.ziyuhe.info/icm/2016/9/17/class002), [Sketch Code](https://alpha.editor.p5js.org/projects/H1yRImi3)
 
 ## Week 1
 * LINKS FROM CLASS:
