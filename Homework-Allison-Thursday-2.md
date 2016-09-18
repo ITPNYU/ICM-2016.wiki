@@ -101,3 +101,4 @@ https://p5js.org/reference/#/p5/arc
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/category/icm/),  [help with the hair](https://alpha.editor.p5js.org/projects/Sy8K04on)
