@@ -44,12 +44,13 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
 * Why would you use x++ instead of x = x + 1?
 * Why does mouseButton not work properly when I recall setup()?
-
+* Can I set a variable with random? I tried to define and initialize it before function setup() and failed. (Is 'var cirX = random(1, 100' before function setup() impossible?)
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Ziyu He -- [Class 002 - Sketch of this week](http://www.ziyuhe.info/icm/2016/9/17/class002), [Sketch Code](https://alpha.editor.p5js.org/projects/H1yRImi3)
    * Samantha Schulman -- Read the console! [Sketch Code](https://alpha.editor.p5js.org/projects/rydOcB2h), [ICM Week 2] (
 http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
+   * Younho Lee - [[ICM_W2] Flying Knicky] (http://iunolee.cafe24.com/2016/09/19/icm_w2-flying-knicky/), [Flying Knicky](https://alpha.editor.p5js.org/projects/SyeoEZs3)
 
 ## Week 1
 * LINKS FROM CLASS:
