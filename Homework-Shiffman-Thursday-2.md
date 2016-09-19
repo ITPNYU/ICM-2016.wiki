@@ -26,10 +26,15 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
     * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
 3. EXAMPLE CODE:
-  * Video Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
+  - [random painting](https://alpha.editor.p5js.org/projects/HJg8jfcT3)
+  - [mouse controlled painting](https://alpha.editor.p5js.org/projects/r1JeQqa3)
+  - [moving circle](https://alpha.editor.p5js.org/projects/Bymv7ca2)
+  - [arc example](https://alpha.editor.p5js.org/projects/S1LBdmdn)
+  - [background fade](https://alpha.editor.p5js.org/projects/BJ6LF4dh)
+  * [accompanying video code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  * Learning Processing Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
   * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
-  * in class examples from the editor coming soon
 
 #### Questions ([example questions](Example-Questions))
 * question
