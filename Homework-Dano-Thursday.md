@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * in class examples from the editor coming soon
 
 #### Questions ([example questions](Example-Questions))
-* question
+* When my code gets really elaborate and intricate, my screen goes blank and when I refresh my changes aren't saved... is this happening to anybody else?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
