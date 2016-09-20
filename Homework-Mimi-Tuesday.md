@@ -60,7 +60,7 @@ http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
    * Nouf Aljowaysir -- [Mouse == Attractor Point;](http://www.noufaljo.com/), [Finalsquares] (https://alpha.editor.p5js.org/projects/r13jQ0i3)
    * Chang Gao -- [ICM week2](http://chloechanggao.github.io/itp/icm/2016/09/20/ICM-week2.html), [Sketch Code](https://alpha.editor.p5js.org/projects/B1Aw47Ch)
    * Yihan Chen -- [Monster in The Wind 2 ICM](Link to Blog Post), [Monster in The Wind 2](https://alpha.editor.p5js.org/projects/H1e3826j2)
-   * Tiri - [ICM week 2](http://xxx.tiri.xxx/icm-week2-randomness-is-real/),[randomness](https://alpha.editor.p5js.org/projects/rJyJiUR2)
+   * Tiri -- [ICM week 2](http://xxx.tiri.xxx/icm-week2-randomness-is-real/),[randomness](https://alpha.editor.p5js.org/projects/rJyJiUR2)
  
 ## Week 1
 * LINKS FROM CLASS:
