@@ -57,7 +57,7 @@ http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
    * Yuqiao Qin - [ICM Week_2](http://www.yuqiaoq.com/2016/09/20/icm-week_2/),[face show](https://alpha.editor.p5js.org/projects/ry-tbM0n)
 * Paula Leonvendagar [week 2: changes, random, mouse] (http://www.paulaleonvendagar.com/2016/09/18/week-2/) sketch 1: https://alpha.editor.p5js.org/projects/Hk2iRdj3.
 * Luqian Chen - [Week2](https://alpha.editor.p5js.org/projects/ByHkEooh)
-* Nouf Aljowaysir - [Mouse == Attractor Point;](http://www.noufaljo.com/), [FinalSquares] (https://alpha.editor.p5js.org/projects/r13jQ0i3)
+* Nouf Aljowaysir - [Mouse == Attractor Point;](http://www.noufaljo.com/), [Finalsquares] (https://alpha.editor.p5js.org/projects/r13jQ0i3)
  
 ## Week 1
 * LINKS FROM CLASS:
