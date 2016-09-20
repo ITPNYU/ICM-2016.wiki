@@ -44,7 +44,7 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
 * Why would you use x++ instead of x = x + 1?
 * Why does mouseButton not work properly when I recall setup()?
-* Can I set a variable with random? I tried to define and initialize it before function setup() and failed. (Is 'var cirX = random(1, 100' before function setup() impossible?)
+* Can I set a variable with random? I tried to define and initialize it before function setup() and failed. (Is 'var cirX = random(1, 100)' before function setup() impossible?)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
