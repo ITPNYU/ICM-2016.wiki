@@ -14,8 +14,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Oriana + Kenzo
 - Roi + Jina
 - Shelly + Vensna
-- Daniella + Alex
 - Dror + Sharif
+- Daniella + Alex
+
 
 
 1. REVIEW - If you haven't already...
