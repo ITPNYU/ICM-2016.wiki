@@ -8,14 +8,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 2
 1.  Work with someone else.  You can do different projects but try to sit side by side for 1/2 hours this week.
 
-- Chetan +  Jingru
-- Elizabeth + Jixuan
-- Zhuoxi + Karly
-- Oriana + Kenzo
-- Roi + Jina
-- Shelly + Vensna
-- Dror + Sharif
-- Daniella + Alex
+1. - Chetan +  Jingru
+1. - Elizabeth + Jixuan
+1. - Zhuoxi + Karly
+1. - Oriana + Kenzo
+1. - Roi + Jina
+1. - Shelly + Vensna
+1. - Dror + Sharif
+1. - Daniella + Alex
 
 
 
