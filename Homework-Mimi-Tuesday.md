@@ -53,6 +53,7 @@ Create a sketch that includes (all of these):
 http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
    * Younho Lee - [[ICM_W2] Flying Knicky] (http://iunolee.cafe24.com/2016/09/19/icm_w2-flying-knicky/), [Flying Knicky](https://alpha.editor.p5js.org/projects/SyeoEZs3)
    * Brandon Kader - [[ICM BLOG] (http://www.brandonkader.com/icm)], [MouseCircle, ExpandingSquare, Color Changes] (https://alpha.editor.p5js.org/projects/r1ge3q_3) 
+   * Dong Chan Kim - [[Sketch Code]](https://alpha.editor.p5js.org/projects/HJUInlR3)
 
 ## Week 1
 * LINKS FROM CLASS:
