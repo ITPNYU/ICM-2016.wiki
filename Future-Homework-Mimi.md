@@ -9,6 +9,10 @@
    * Getting Started with p5.js chapters 9-10
 
 3. RUN CODE
+   - Examples from Class:
+      - [Conditionals Dance Floor](https://alpha.editor.p5js.org/projects/SkcJW4Pn)
+      - [Single Loop with Gradient](https://alpha.editor.p5js.org/projects/r1aswZ1a)
+      - [Nested For Loops](https://alpha.editor.p5js.org/projects/rkd8xNP3)
    - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
