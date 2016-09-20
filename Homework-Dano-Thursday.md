@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * When my code gets really elaborate and intricate, my screen goes blank and when I refresh my changes aren't saved... is this happening to anybody else?
+* Can I change the shape to random triangles and lines? Are they kind of shapes that can't move with my mouse?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
