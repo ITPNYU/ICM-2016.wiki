@@ -48,6 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    * Amanda Lee -- [blog post](http://www.amandamj-lee.com/2016/09/21/week2-sunrisesunset/), [sketch](https://alpha.editor.p5js.org/projects/B15Rx7jh)
    * Annie Kim -- [blog post](http://www.sseyyo.com/category/computational-media/), [sketch] (https://alpha.editor.p5js.org/full/r1QpmOlT)
+   * Lin Yang -- [blog post](http://www.linyang.info/2016/09/21/icm-week-2/), [fallingObjects] (https://alpha.editor.p5js.org/embed/BJ87jYa2)
 
 ## Week 1
 * SET UP:
@@ -96,4 +97,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Il Eun Ellen Kim -- [Week1](http://ellenileun.com/itpblog/?category=ICM) [Direct sketch URL](https://alpha.editor.p5js.org/full/SyQbYzwh)
 * Melissa Parker -- [Draw Something](http://www.mejiasparker.com/2016/09/14/draw-something/), [MMP self portrait](https://alpha.editor.p5js.org/projects/r1Pd_nv3)
 * Ariana Vassilopoulou - week1 (http://www.arianavassilopoulou.com/category/intro-to-computational-media/) (http://arianavassilopoulou.com/housefinal/)
-
