@@ -126,24 +126,24 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 * Steven Simon - Is there a way to have a random color background every time the page loads without the draw function redrawing the background color every second? I've tired accomplishing this several ways already and have even played with the randomSeed function but nothing seems to work. I cannot use noLoop(); or kill the frameRate because it kills the code running below it. I need the background to continuously draw since I have objects moving, but I want the background to be only one color per page load.
 I have this, and right now it picks the same background every time I run the code:
 
-```var RandomBackground = function(){
-	this.rNum = random(0, 255);
-	this.r = random(0, 255);
-	this.g = random(0, 255);
-	this.b = random(0, 255);
+        var RandomBackground = function(){
+	         this.rNum = random(0, 255);
+	         this.r = random(0, 255);
+	         this.g = random(0, 255);
+	         this.b = random(0, 255);
 	
-	this.drawBackground = function(){
-		randomSeed(this.rNum);
-		background(this.r, this.g, this.b);
-	}
-}
+	        this.drawBackground = function(){
+		   randomSeed(this.rNum);
+		   background(this.r, this.g, this.b);
+	        }
+         }
 
-function draw() {
-	var myRandomBackground = new RandomBackground();
-	myRandomBackground.drawBackground();
-	var mickey = new MickeyMouse(335, 261);
-	mickey.drawMickey();
-}```
+        function draw() {
+	        var myRandomBackground = new RandomBackground();
+	        myRandomBackground.drawBackground();
+	        var mickey = new MickeyMouse(335, 261);
+	        mickey.drawMickey();
+        }
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
