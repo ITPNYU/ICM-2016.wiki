@@ -27,9 +27,9 @@ In general this week, you should work with rule-based animation, motion, and int
     * [draggable](https://alpha.editor.p5js.org/projects/B13wH5T3)
     * [knob](https://alpha.editor.p5js.org/projects/HkfFHcp2)
     * [slider](https://alpha.editor.p5js.org/projects/H1LXU9ah)
- * [Examples for Videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
- * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
- * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+* [Examples for Videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+* [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
    * your question here
