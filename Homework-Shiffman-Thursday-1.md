@@ -43,6 +43,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
+   * Miao Tian -- [HW2](http://www.miao-tian.net/2016/09/21/move-move-move/), [HW2](https://alpha.editor.p5js.org/projects/Sk-sz7_n)
+
 
 ## Week 1
 * SET UP:
