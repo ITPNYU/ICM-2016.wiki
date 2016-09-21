@@ -58,7 +58,7 @@ https://p5js.org/reference/#/p5/arc
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
-* Chester Dols --[Blog] (http://www.chesterdols.com/category/itc/), [Most Elegant...]
+* Chester Dols --[Blog] (http://www.chesterdols.com/category/icm/), [Most Elegant...]
 (https://alpha.editor.p5js.org/projects/HykDlIP3)
 * David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
 * Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
@@ -102,3 +102,4 @@ https://p5js.org/reference/#/p5/arc
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/18/w2-an-moving-sketch-by-p5js-icm/),  [help with the hair](https://alpha.editor.p5js.org/projects/Sy8K04on)
+   * Chester Dols -- [Blog] (http://www.chesterdols.com/category/icm/), [StrobeEye] (https://alpha.editor.p5js.org/projects/H1zz3ue6)
