@@ -7,4 +7,4 @@ add your name below
 * 2:30 PM - 3:00 PM:
 * 3:30 PM - 4:00 PM: Chris Hall
 * 4:00 PM - 4:30 PM:
-* 4:30 PM - 5:00 PM:
+* 4:30 PM - 5:00 PM: Woraya(Mint) Boonyapanachoti
