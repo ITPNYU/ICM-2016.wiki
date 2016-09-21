@@ -144,7 +144,7 @@ I have this, and right now it picks the same background every time I run the cod
 	        var mickey = new MickeyMouse(335, 261);
 	        mickey.drawMickey();
         }
-* Bryan Hsu - I noticed that after leaving my sketch on for a long time in the background would use up a lot of processing power (most likely due to loops running over and over again and drawing bigger and bigger objects). Is there any way to efficiently create a sketch with loops without causing these slow downs?
+* Bryan Hsu - I noticed that after leaving my sketch on for a long time in the background, it would use up a lot of processing power (most likely due to loops running over and over again and drawing bigger and bigger objects) and slow down my computer. Is there any way to efficiently create a sketch with loops without causing these slow downs?
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
