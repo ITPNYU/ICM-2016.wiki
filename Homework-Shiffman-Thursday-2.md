@@ -69,6 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Or Fleisher - While working with [P5.sound.js](https://p5js.org/reference/#/libraries/p5.sound) I wasn't able to run it on a local server due to _Navigator.getUserMedia()_ requiring an https server on Chrome. Is there anyway I can fix this issue? 
 * Katie Takacs - Can we talk about arcs? I think I get what each value is doing - but if we're being honest, it's a 50/50 chance that the value I change actually changes the thing I thought it would in the way I thought it would.
 * Dorothy Lam; ZiHong - How does P5.js as a library work with websites, or how do websites interpret the library? I remember from last class that P5 animations won't run if the site wasn't loaded with the library? Can you explain more how a library, a browser and javascript work together?
+* Kenzo - Is it possible to have the background change without having it "erase" the painting?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
