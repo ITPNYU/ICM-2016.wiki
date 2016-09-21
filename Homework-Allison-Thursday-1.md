@@ -133,8 +133,8 @@ I have this, and right now it picks the same background every time I run the cod
 	         this.b = random(0, 255);
 	
 	        this.drawBackground = function(){
-		   randomSeed(this.rNum);
-		   background(this.r, this.g, this.b);
+		      randomSeed(this.rNum); // Without this, a new background color is drawn every frame
+		      background(this.r, this.g, this.b);
 	        }
          }
 
