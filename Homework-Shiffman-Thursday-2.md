@@ -92,7 +92,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Hayeon(Hayley)Hwang -- [documentation] (http://www.hhayley.com/2016/09/15/icm/), [My (Hair) Portrait] (https://alpha.editor.p5js.org/projects/ByhyLjw3)
 * Dorothy Lam; ZiHong -- [documentation] (http://www.dorothylamzihong.com/single-post/2016/09/15/Drawing-in-P5js-Life-as-Computation), [self-portrait] (https://alpha.editor.p5js.org/projects/BkylEGu3)
 * Patrick Presto -- [Blog] (http://www.letspresto.com/2016/09/15/icm-me-myself-and-computation/) [-]  [The smiling-freckled-mustache-thing](https://alpha.editor.p5js.org/full/ByifJgHh)
-* Yun Ho Choi -- [documantation] (http://www.seetheunseen.xyz/2016/09/15/p5-js-2/), [Apple Guitar] (https://alpha.editor.p5js.org/projects/Bka74L_2)
+* Yun Ho Choi -- [documantation] (http://www.seetheunseen.xyz/2016/09/15/p5-js-2/), [Apple Guitar] (https://alpha.editor.p5js.org/projects/rykTNjZa)
 * Grant Henry -- [documentation] (http://www.grantalanhenry.com/2016/09/15/p5/), [fitz] (https://alpha.editor.p5js.org/projects/SklMWtPh)
 * Jingfei Lin (Jade) -- [Smile, please] (https://alpha.editor.p5js.org/projects/Skkz3hD3)'
 * Ji Young Chun -- [Self Portrait](https://alpha.editor.p5js.org/projects/BJtCoqvn) , [documentation](http://www.jiyoungchun.com/2016/09/15/1-self-portrait/), [Blog Post](http://www.jiyoungchun.com/2016/09/15/1-how-does-computation-apply-to-my-interests/)
