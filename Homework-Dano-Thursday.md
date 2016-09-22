@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
 * Kar Rosen -- [A rather short and sweet post that only covers a fraction of how I feel about this](http://www.karrosen.com/2016/09/19/icm-journal-week-two/)[And the actual sketch.](https://alpha.editor.p5js.org/projects/r1zH7cdh)
-* Jina Jung --[Burgundy code](http://www.jinajungitp.com/category/com/)[sketch](https://alpha.editor.p5js.org/projects/Bk8dkqlp)
+* Jina Jung --[Burgundy code](http://www.jinajungitp.com/category/com/), [sketch](https://alpha.editor.p5js.org/projects/Bk8dkqlp)
 
 ***
 
