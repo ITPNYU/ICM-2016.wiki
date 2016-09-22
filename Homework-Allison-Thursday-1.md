@@ -158,3 +158,5 @@ I have this, and right now it picks the same background every time I run the cod
 * Jacquelyn Zen --  [Documentation](http://jackiezen.com/ICM/), [Animated Hot Dog Cart](https://alpha.editor.p5js.org/projects/SkgtDoXyn)
 
 * Jeff Park - [Documentation](http://www.jeff-park.com/2016/09/21/animation-with-variables/), [UFO crash] (https://alpha.editor.p5js.org/projects/r1f5d8lp)
+
+* Siman Li - [Documentation](http://www.simanly.com/2016/09/20/class-2-fishes/), [Fishes] (https://alpha.editor.p5js.org/projects/SJKyKa32)
