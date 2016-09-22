@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Shawn Van Every -- Examples from Class [Mouse Variable](https://alpha.editor.p5js.org/projects/HklayI_3) [Variables and Randomness](https://alpha.editor.p5js.org/projects/Hylx6JLO3)  [Rotate and Translate](https://alpha.editor.p5js.org/projects/BJbYSDd3) 
    * Jaycee Holmes -- [ICM|The Ferris Wheel](http://www.holmesjaycee.com/2016/09/16/icm-animation/)
    * Nitish Wakalkar -- ["Button sketch"](https://alpha.editor.p5js.org/full/B1dpTdlT) --[ Documentation](http://www.nitishitp.com/icm/)-- close enough.
-   * Danni Huang -- [dots play](https://alpha.editor.p5js.org/full/Hyx2fLZ6)
+   * Danni Huang -- [dots play](https://alpha.editor.p5js.org/full/Hyx2fLZ6) [lines play](https://alpha.editor.p5js.org/full/HJYqSDbT)
    * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
    * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
    * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
