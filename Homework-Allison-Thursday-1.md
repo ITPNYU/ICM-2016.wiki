@@ -182,4 +182,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Pilar Gomez [blog](http://pilargomezruiz.com/2016/09/22/a-simple-sketch-to-practice-some-behaviors/), [sketch] (https://alpha.editor.p5js.org/projects/rJn9kvbT)
 
-* Chris Hall [Horus] (https://alpha.editor.p5js.org/projects/rJ1KsDWp)
+* Chris Hall [Blog] (http://www.chrissyelie.com/2016/09/22/movement-in-sketch/), [Horus] (https://alpha.editor.p5js.org/projects/rJ1KsDWp)
