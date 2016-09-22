@@ -37,6 +37,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 #### Questions ([example questions](Example-Questions))
+* It seems that we couldn’t use both of the angleMode in one project.
+* How to make text fixed at the center of the canvas?
 * How to make a shape with stroke totally disappeared?
 * How can I change triangle and reangle's color when I refresh?
 
