@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Regina -- In my sketch the wings seem to 'stay behind' What is going on there? / Also, how can I make the color change randomly but way more smoothly?
-* Scott -- how do we use push() and pop() to make something rotate around a fixed axis (e.g. the object's center)?
+* Scott -- how do we use push() and pop() to make something rotate around a fixed axis (e.g. the object's center)? -- I second this question! - Jesal
 
 #### Homework Links
    * Shawn Van Every -- Examples from Class [Mouse Variable](https://alpha.editor.p5js.org/projects/HklayI_3) [Variables and Randomness](https://alpha.editor.p5js.org/projects/Hylx6JLO3)  [Rotate and Translate](https://alpha.editor.p5js.org/projects/BJbYSDd3) 
@@ -49,6 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6) , [Documentation] (https://regina-cantu.squarespace.com/lola-does-itp/2016/9/22/3s8v55s9w4o2w6l01mxhd282hy3q96)
    * Pan Pan-- [Documentation] (ikea.com/us/en/catalog/categories/departments/bedroom/) , [flying bee] (https://alpha.editor.p5js.org/projects/BJAHU1W6)
 * Swapna Joshi --https://alpha.editor.p5js.org/projects/B1F2z3lT
+* Jesal Trivedi -- [Penquin](https://alpha.editor.p5js.org/projects/Hy_8o_dh)
 
 
 ## Week 1
