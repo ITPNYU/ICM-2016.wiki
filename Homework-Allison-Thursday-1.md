@@ -163,4 +163,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Siman Li - [Documentation](http://www.simanly.com/2016/09/20/class-2-fishes/), [Fishes] (https://alpha.editor.p5js.org/projects/SJKyKa32)
 
-* Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Composition - Mickey Mouse Random Background](https://alpha.editor.p5js.org/projects/SyY272ga)
+* Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Mickey Mouse Random Background](https://alpha.editor.p5js.org/projects/SyY272ga)
