@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jaycee Holmes -- [ICM|The Ferris Wheel](http://www.holmesjaycee.com/2016/09/16/icm-animation/)
    * Nitish Wakalkar -- [button sketch](https://alpha.editor.p5js.org/full/B1dpTdlT) not complete, but getting there.
    * Danni Huang -- [sketch1](https://alpha.editor.p5js.org/full/SJC_MRe6)
-   * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
+   * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
 
 
 ## Week 1
