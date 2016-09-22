@@ -56,9 +56,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tong - [blog post](http://www.xitongxu.com/2016/09/22/123/) , [NEW "PONG" GAME](https://alpha.editor.p5js.org/projects/rykwA2la) 
    * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch]
    * Rushali [blog](http://rushaliparatey.com/we-like-to-move-it-move-it/) 
-   * Yuan Chen - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
-   * Ellen Kim - [Blog post](http://ellenileun.com/itpblog/?category=ICM)[Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
-   * Shivanku Kumar -- [blog post](http://blog.shivanku.com/2016/09/22/a-basic-ball-bouncing-game-in-p5-js/), [sketch](https://alpha.editor.p5js.org/projects/SJmOWmR3)
+   * Yuan - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
+   * Ellen - [Blog post](http://ellenileun.com/itpblog/?category=ICM)[Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
+   * Shivanku -- [blog post](http://blog.shivanku.com/2016/09/22/a-basic-ball-bouncing-game-in-p5-js/), [sketch](https://alpha.editor.p5js.org/projects/SJmOWmR3)
+   * Sebastian -
+   * Lin -
+   * Melissa -
 
 ## Week 1
 * SET UP:
