@@ -263,3 +263,10 @@ experience. Things to try:
 * [Videos 5.1 through 5.4 on functions](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA).
 * Getting Started with p5.js chapters 9-10
 
+### Questions
+
+* Put your questions here.
+
+### Links
+
+* Add a link to your blog post and sketch here.
