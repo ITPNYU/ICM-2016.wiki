@@ -92,7 +92,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Grau Puche - [ICM is Coming](http://graupuche.info/itp.blog/2016/09/15/3-icm-is-coming/), [Not so different](https://alpha.editor.p5js.org/full/HkHelBd3)
 
-* Anne-Michelle Gallero - [Blog] (http://www.a-m-gallero.com/2016/09/09/icm-week-1-9-8/), [Sol](https://alpha.editor.p5js.org/full/SJxdyN_h), [ Sol a week later ] 0https://alpha.editor.p5js.org/projects/ByxLCRqgT)
+* Anne-Michelle Gallero - [Blog] (http://www.a-m-gallero.com/2016/09/09/icm-week-1-9-8/), [Sol](https://alpha.editor.p5js.org/full/SJxdyN_h), [Sol a week later] (https://alpha.editor.p5js.org/projects/ByxLCRqgT)
 
 * Yueping Wang - [Blog] (https://yuepingwang.wordpress.com/2016/09/14/week-1-drawings/)
 
