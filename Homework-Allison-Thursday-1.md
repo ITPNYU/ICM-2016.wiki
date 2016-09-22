@@ -171,4 +171,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
 
-* Hayeon (Mona) Kim - [pacman!](https://alpha.editor.p5js.org/embed/B1m-cpla)
+* Hayeon (Mona) Kim - [pacman!](https://alpha.editor.p5js.org/projects/B1m-cpla)
