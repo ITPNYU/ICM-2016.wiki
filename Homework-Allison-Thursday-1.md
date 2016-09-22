@@ -170,7 +170,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Laura Kerry - [Blog] (http://www.laurakerry.com/category/icm/), [Plastic Bag] (https://alpha.editor.p5js.org/projects/H1WcAOla)
 
-* Richard Lapham - [Rando] (https://alpha.editor.p5js.org/projects/BkwSc3gT) 
+* Richard Lapham - [Blog](http://www.richardlaphamblog.com/2016/09/22/interactive-p5-sketch/)[Rando] (https://alpha.editor.p5js.org/projects/BkwSc3gT) 
 
 * Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
 
