@@ -115,4 +115,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
 16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/BkRFzbJT)
-17. Elizabeth White -- [Gemini:](http://www.elizabethwhiteitp.com/intro-to-computational-media/), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
+17. Elizabeth White -- [Gemini](http://www.elizabethwhiteitp.com/intro-to-computational-media/), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
