@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
    * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
    * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
-   * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/HJLzBk-6) , [dizzy bud](https://alpha.editor.p5js.org/projects/HJLzBk-6)
+   * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/H1Vddl-p) , [dizzy bud](https://alpha.editor.p5js.org/projects/HJLzBk-6)
    * Ye Lu (Stanlyn) -- [Documentation](http://www.lintanxi.com/2016/09/22/icm-week-2/), [Rainy Day](https://alpha.editor.p5js.org/projects/BJqawCa3)
    * Jinhee Ahn -- [sketch](https://alpha.editor.p5js.org/projects/SJZfNZW6)
    * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6) , [Documentation] (https://regina-cantu.squarespace.com/lola-does-itp/2016/9/22/3s8v55s9w4o2w6l01mxhd282hy3q96)
