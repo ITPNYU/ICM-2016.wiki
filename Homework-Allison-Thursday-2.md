@@ -109,3 +109,4 @@ https://p5js.org/reference/#/p5/arc
    * Yuhan Zhang-- [Blog] (http://yuhanzhang.space/2016/09/22/icm-week-2/),  [Don't get stabbed](https://alpha.editor.p5js.org/projects/B1lwBD9O3)
    * Nanou Dimachki -- [Blog](http://www.nanoud.com/2016/09/22/blowing-bubbles/?preview_id=141&preview_nonce=582cf18b1a&post_format=standard&_thumbnail_id=-1&preview=true), [blowing bubbles](https://alpha.editor.p5js.org/projects/SJdTJPZp)
    * Nate Padgett - [Blog] (http://www.natepadgett.com/2016/09/22/flood-it/), [Flood It] (https://alpha.editor.p5js.org/projects/BJIlXSn3)
+* Dani Kim --- [Editor] (https://alpha.editor.p5js.org/projects/SJO7-sea)
