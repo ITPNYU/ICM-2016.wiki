@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Or -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/) 
    * Katie -- [blog post](http://www.katattakacs.com/itp/2016/09/21/icm-week-2-this-star-needs-to-twinkle/), [sketch] (https://alpha.editor.p5js.org/projects/By7xK_nh) -- Still working on it...but here's a start...
    * Eric -- [blog post](http://www.wenqili.com/blog/2016/09/21/icm-week-2-the-small-bang/), [The Small Bang] (https://alpha.editor.p5js.org/projects/SJiEf3e6)
-   * YUN -- [blog post](http://www.seetheunseen.xyz/2016/09/22/icm-w3_unexpected-fractal-code/), [Unexpected Fractal Code] (https://alpha.editor.p5js.org/projects/ryPUdMWp)
+   * YUN -- [blog post](http://www.seetheunseen.xyz/2016/09/22/icm-w3_unexpected-fractal-code/), [Unexpected Fractal Code] (https://alpha.editor.p5js.org/projects/rykTNjZa)
    * Roxanne -- [blog post](https://roxannekimblog.wordpress.com/2016/09/22/week2-saturate-myself-in-p5-js/), [Saturate Myself in p5.js] (https://alpha.editor.p5js.org/projects/rkMK6LW6)
    * Jade -- [playWithRandom] (https://alpha.editor.p5js.org/projects/Hkot1tWT)
    * Mint -- [blog post](http://www.worayalab.com/blog/fall-2016/icm/), [Donut](https://alpha.editor.p5js.org/projects/ry7cMIWp)
