@@ -50,6 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Pan Pan-- [Documentation] (ikea.com/us/en/catalog/categories/departments/bedroom/) , [flying bee] (https://alpha.editor.p5js.org/projects/BJAHU1W6)
 * Swapna Joshi --https://alpha.editor.p5js.org/projects/B1F2z3lT
 * Jesal Trivedi -- [Penquin](https://alpha.editor.p5js.org/projects/Hy_8o_dh)
+* Marco Guarino -- [Bird and Sun] (https://alpha.editor.p5js.org/projects/Skw_nFxT)
 
 
 ## Week 1
