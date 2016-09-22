@@ -105,3 +105,4 @@ https://p5js.org/reference/#/p5/arc
    * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/18/w2-an-moving-sketch-by-p5js-icm/),  [help with the hair](https://alpha.editor.p5js.org/projects/Sy8K04on)
    * Chester Dols -- [Blog] (http://www.chesterdols.com/category/icm/), [StrobeEye] (https://alpha.editor.p5js.org/projects/H1zz3ue6) -- WARNING: may induce epileptic seizures... :(
    * Dimos Markopoulos -- [Blog] (https://alpha.editor.p5js.org/projects/r1XHk_b6)
+   * David Temchulla--- [Blog] (http://www.temchulla.work/mcomp/2016/9/22/week-2-hw), [Moving Mountain] (https://alpha.editor.p5js.org/projects/rJ16g7nn)
