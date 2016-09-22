@@ -63,6 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jixuan Sun --[blog post] (http://www.jixuansun.com/2016/09/20/week-2-homework/), [the sketch] (https://alpha.editor.p5js.org/projects/HkRZcO-6)
 * Jingru Yin --[blog post] (http://www.jingruyin.net/2016/09/22/02-obsessive-compulsive/), [obsessive-compulsive] (https://alpha.editor.p5js.org/projects/rJcmlFbp)
 * Shelley Hu -- [blog post](http://www.shelleyhu.com/2016/09/22/extension-or-evoking/), [sketch](https://alpha.editor.p5js.org/full/SyTEnOh3)
+* Kenzo Nakamura --[blog post](http://www.mxkznk.com/2016/09/22/icm-week-3/) [sketch] (https://alpha.editor.p5js.org/projects/Hkqsg_g6)
 
 ***
 
