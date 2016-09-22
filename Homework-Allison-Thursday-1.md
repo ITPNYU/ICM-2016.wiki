@@ -172,7 +172,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Richard Lapham - [Blog](http://www.richardlaphamblog.com/2016/09/22/interactive-p5-sketch/), [Rando] (https://alpha.editor.p5js.org/projects/BkwSc3gT) 
 
-* Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
+* Lindsey Daniels - [Blog](http://www.lindseydoes.com/2016/09/22/making-things-move-with-p5/), [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
 
 * Hayeon (Mona) Kim - [blog](http://www.hayeonkimdesigns.com/2016/09/22/week3-icm-pacman/),[pacman!](https://alpha.editor.p5js.org/projects/B1m-cpla)
 
