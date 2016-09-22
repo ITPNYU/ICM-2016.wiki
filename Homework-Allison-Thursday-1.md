@@ -184,4 +184,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Chris Hall [Blog] (http://www.chrissyelie.com/2016/09/22/movement-in-sketch/), [Horus] (https://alpha.editor.p5js.org/projects/rJ1KsDWp)
 
-*Lindsey Piscitell [Blog] (http://www.lindseypiscitell.com/category/icm/), [Kitty Has A Nightmare] (https://alpha.editor.p5js.org/projects/rkHlu--p)
+* Lindsey Piscitell [Blog] (http://www.lindseypiscitell.com/category/icm/), [Kitty Has A Nightmare] (https://alpha.editor.p5js.org/projects/rkHlu--p)
