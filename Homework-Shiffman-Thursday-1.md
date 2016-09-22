@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yuan - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
    * Ellen - [Blog post](http://ellenileun.com/itpblog/?category=ICM)[Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
    * Shivanku -- [blog post](http://blog.shivanku.com/2016/09/22/a-basic-ball-bouncing-game-in-p5-js/), [sketch](https://alpha.editor.p5js.org/projects/SJmOWmR3)
-   * Sebastian -
+   * Sebastian - [week2](http://www.adorevolution.com/itp?tag=icm)
    * Lin -
    * Melissa -
    * Ariana - http://www.arianavassilopoulou.com/2016/09/21/week-2/
