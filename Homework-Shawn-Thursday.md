@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nitish Wakalkar -- [button sketch](https://alpha.editor.p5js.org/full/B1dpTdlT) not complete, but getting there.
    * Danni Huang -- [sketch1](https://alpha.editor.p5js.org/full/SJC_MRe6)
    * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
-   * Jaycee Holmes -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
+   * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
 
 
 
