@@ -1,24 +1,26 @@
-## Week 3
-1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
-   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+## Week 4
+1. TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1HAyolFZyIMZaxZp6YDtqNBZ3BuFlf5Quj2F-r0GtwV4/edit?usp=sharing)
 
-2. READ / WATCH
-   * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
-   * Getting Started with p5.js chapters 9-10
+2. DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
 
-3. RUN CODE
-   - Examples from Class:
-      - [Conditionals Dance Floor](https://alpha.editor.p5js.org/projects/SkcJW4Pn)
-      - [Single Loop with Gradient](https://alpha.editor.p5js.org/projects/r1aswZ1a)
-      - [Nested For Loops](https://alpha.editor.p5js.org/projects/rkd8xNP3)
-   - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+3. READ / WATCH (Nothing required, read or watch what you find most helpful)
+   - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * Getting Started with p5.js chapters 10-11
+
+4. Examples
+   - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * How do I know when I need to make something a function?
+- Why would I use var x in my for loop versus var col?
+
+#### Add your homework here
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
