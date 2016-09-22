@@ -37,3 +37,11 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+  - amanda, yeseul, melissa
+  - teresa, yuan
+  - ariana, tong
+  - rushali, miao
+  - cris, stephanie
+  - annie, lin
+  - ellen, shivanku
+  - sebastian, diana
