@@ -37,13 +37,13 @@ A big part of learning at ITP is learning from each other. So share your work an
   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* How to make a shape with stroke totally disappeared?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
    * Or Fleisher -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/) 
    * Katie Takacs -- [blog post](http://www.katattakacs.com/itp/2016/09/21/icm-week-2-this-star-needs-to-twinkle/), [sketch] (https://alpha.editor.p5js.org/projects/By7xK_nh) -- Still working on it...but here's a start...
-
+   * Eric Li -- [blog post](http://www.wenqili.com/blog/2016/09/21/icm-week-2-the-small-bang/), [sketch] (https://alpha.editor.p5js.org/projects/SJiEf3e6)
 
 ## Week 1
 * SET UP:
