@@ -66,6 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kenzo Nakamura --[blog post](http://www.mxkznk.com/2016/09/22/icm-week-3/) [sketch] (https://alpha.editor.p5js.org/projects/Hkqsg_g6)
 * Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
 * Elizabeth White -- [Gemini](https://alpha.editor.p5js.org/full/BJIlAqxT), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
+* Daniella Garcia-Rosales-- animaaation (http://www.0oda.com/)
 
 ***
 
