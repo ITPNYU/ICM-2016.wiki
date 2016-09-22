@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * What is difference between `mouseClicked()` and `mousePressed()`?
 * Why is the function `mouseClicked()` be out of function draw()?
+* Mask area?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
