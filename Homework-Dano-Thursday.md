@@ -53,6 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kar Rosen -- [A rather short and sweet post that only covers a fraction of how I feel about this](http://www.karrosen.com/2016/09/19/icm-journal-week-two/)[And the actual sketch.](https://alpha.editor.p5js.org/projects/r1zH7cdh)
 * Jina Jung --[Burgundy code](http://www.jinajungitp.com/category/com/), [sketch](https://alpha.editor.p5js.org/projects/Bk8dkqlp)
 * Dror Ayalon --[Blog post about the 'music canvas' project](http://www.itp.drorayalon.com/2016/09/22/music-canvas/), [music canvas](http://music-canvas.herokuapp.com/)
+* Sharif Al-Hadidi --[Blog post about the 'Music Canvas' project](http://sharifhadidi.tumblr.com/post/150759670053/musical-canvas), [Music Canvas](http://music-canvas.herokuapp.com/)
 
 ***
 
