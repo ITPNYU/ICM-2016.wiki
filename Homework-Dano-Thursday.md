@@ -48,9 +48,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * When my code gets really elaborate and intricate, my screen goes blank and when I refresh my changes aren't saved... is this happening to anybody else?  **Bummer.  I wonder if it has less to do with you code than that problem we had in class of printing in to the console (a known bug they are working on).  For now make sure auto save is checked in preferences.  But save obsessively anyway.**
 * Can I change the shape to random triangles and lines? Are they kind of shapes that can't move with my mouse?  **Maybe try the random() function instead of writing actual numbers for coordinates.**
 * How to organize some objects into group to move together?
-* Can I move an img with my mouse?
-
-#### Homework Links
+* Can I move an img with my mouse? image(myimgvar,mouseX,mouseY)
+ⁿ
 * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
 * Kar Rosen -- [A rather short and sweet post that only covers a fraction of how I feel about this](http://www.karrosen.com/2016/09/19/icm-journal-week-two/)[And the actual sketch.](https://alpha.editor.p5js.org/projects/r1zH7cdh)
 * Jina Jung --[Burgundy code](http://www.jinajungitp.com/category/com/), [sketch](https://alpha.editor.p5js.org/projects/Bk8dkqlp)
