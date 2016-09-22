@@ -150,6 +150,9 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Siman Li - Can I use one variable to constantly draw more and more one certain shape and let them all have the same motion (like moving to the same direction) at the same time?
 
+*Pilar Gomez- If I have a set of given objects and I want to change them to other shapes each time I run the program, how can I achieve this (example, I have two flowers with a certain behavior–turning in their own axis, and the next time I run the program I want it to be two apples, at the same location, with the same behavior). 
+
+
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
