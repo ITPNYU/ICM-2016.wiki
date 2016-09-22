@@ -107,4 +107,4 @@ https://p5js.org/reference/#/p5/arc
    * Dimos Markopoulos -- [Blog] (https://alpha.editor.p5js.org/projects/r1XHk_b6)
    * David Temchulla--- [Blog] (http://www.temchulla.work/mcomp/2016/9/22/week-2-hw), [Moving Mountain] (https://alpha.editor.p5js.org/projects/rJ16g7nn)
    * Yuhan Zhang-- [Blog] (http://yuhanzhang.space/2016/09/22/icm-week-2/),  [Don't get stabbed](https://alpha.editor.p5js.org/projects/B1lwBD9O3)
-* Nanou Dimachki -- {blowing bubbles} (https://alpha.editor.p5js.org/projects/SJdTJPZp)
+   * Nanou Dimachki -- [blowing bubbles](https://alpha.editor.p5js.org/projects/SJdTJPZp)
