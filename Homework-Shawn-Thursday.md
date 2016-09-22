@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Danni Huang -- [sketch1](https://alpha.editor.p5js.org/full/SJC_MRe6)
    * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
    * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
+   * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
 
 
 
@@ -88,4 +89,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Danni Huang -- [pokemon ball](https://alpha.editor.p5js.org/projects/r1NR8ed3),
 [rainbow sketch](https://alpha.editor.p5js.org/projects/S13eUIvh) -want to create gradient color but seems not that easy so did it with the help of examples on p5js website, hope could master it in the near future :) 
 * Marco Guarino --- [documentation](http://marco.interchang.es/2016/09/15/82/), [sketch1] (https://alpha.editor.p5js.org/full/rJ7pQIP3), [sketch2] (https://alpha.editor.p5js.org/full/H1M6bwDh) -- 
-
