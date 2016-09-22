@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
    * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
    * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/HJLzBk-6) , [dizzy bud](https://alpha.editor.p5js.org/projects/HJLzBk-6)
+   * Ye Lu (Stanlyn) -- [Documentation](http://www.lintanxi.com/2016/09/22/icm-week-2/), [Rainy Day](https://alpha.editor.p5js.org/projects/BJqawCa3)
 
 
 ## Week 1
