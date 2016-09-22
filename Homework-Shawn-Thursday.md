@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jinhee Ahn -- [sketch](https://alpha.editor.p5js.org/projects/SJZfNZW6)
    * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6) , [Documentation] (https://regina-cantu.squarespace.com/lola-does-itp/2016/9/22/3s8v55s9w4o2w6l01mxhd282hy3q96)
    * Pan Pan-- [Documentation] (ikea.com/us/en/catalog/categories/departments/bedroom/) , [flying bee] (https://alpha.editor.p5js.org/projects/BJAHU1W6)
+* Swapna Joshi --https://alpha.editor.p5js.org/projects/B1F2z3lT
 
 
 ## Week 1
