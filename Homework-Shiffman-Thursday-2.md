@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * How to make a shape with stroke totally disappeared?
-*  
+* How can I change triangle and reangle's color when I refresh?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
