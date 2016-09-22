@@ -43,14 +43,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
-   * Miao Tian -- [blog hw2](http://www.miao-tian.net/2016/09/21/move-move-move/), [sketch hw2]
+   * Miao -- [blog hw2](http://www.miao-tian.net/2016/09/21/move-move-move/), [sketch hw2]
 (https://alpha.editor.p5js.org/projects/Sk-sz7_n)
-   * Amanda Lee -- [blog post](http://www.amandamj-lee.com/2016/09/21/week2-sunrisesunset/), [sketch](https://alpha.editor.p5js.org/projects/B15Rx7jh)
-   * Annie Kim -- [blog post](http://www.sseyyo.com/category/computational-media/), [sketch] (https://alpha.editor.p5js.org/full/r1QpmOlT)
-   * Lin Yang -- [blog post](http://www.linyang.info/2016/09/21/icm-week-2/), [fallingObjects] (https://alpha.editor.p5js.org/embed/BJ87jYa2)
-   * Stephanie Koltun -- [blog post](http://anotheridea.co/2016/09/21/sketch-02-slit-screen/), [sketch](https://alpha.editor.p5js.org/projects/r1aLt9gp)
-   * Cristóbal Valenzuela - [blog post](http://itp.3laab.com/2016/09/22/different-everytime/) , [sketch](https://alpha.editor.p5js.org/projects/BJ6Bzjgp)
-   * Yeseul Song - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](https://alpha.editor.p5js.org/projects/H1U1ZQph)
+   * Amanda -- [blog post](http://www.amandamj-lee.com/2016/09/21/week2-sunrisesunset/), [sketch](https://alpha.editor.p5js.org/projects/B15Rx7jh)
+   * Annie -- [blog post](http://www.sseyyo.com/category/computational-media/), [sketch] (https://alpha.editor.p5js.org/full/r1QpmOlT)
+   * Lin -- [blog post](http://www.linyang.info/2016/09/21/icm-week-2/), [fallingObjects] (https://alpha.editor.p5js.org/embed/BJ87jYa2)
+   * Stephanie -- [blog post](http://anotheridea.co/2016/09/21/sketch-02-slit-screen/), [sketch](https://alpha.editor.p5js.org/projects/r1aLt9gp)
+   * Cristóbal - [blog post](http://itp.3laab.com/2016/09/22/different-everytime/) , [sketch](https://alpha.editor.p5js.org/projects/BJ6Bzjgp)
+   * Yeseul - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](https://alpha.editor.p5js.org/projects/H1U1ZQph)
 
 
 
