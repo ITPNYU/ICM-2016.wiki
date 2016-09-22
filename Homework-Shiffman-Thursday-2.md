@@ -52,6 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny -- [Kitty Clicker] (https://alpha.editor.p5js.org/projects/SkhNDUxa), [Spinning Kitty] (https://alpha.editor.p5js.org/projects/rJ0Potba), [Blog Post] (http://jlimetc.tumblr.com/post/150748336147/coding-for-kitties)
    * Yanlin -- [Rotating Circles] (https://alpha.editor.p5js.org/projects/SJ1bDrxT)
    * Patrick -- [Random Shapes] (https://alpha.editor.p5js.org/projects/H1LIARF3)
+   * Ishaan -- [MEMBA MASK] (https://alpha.editor.p5js.org/projects/HJCGRV0n)
 
 
 ## Week 1
