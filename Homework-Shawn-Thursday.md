@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Swapna Joshi --https://alpha.editor.p5js.org/projects/B1F2z3lT
 * Jesal Trivedi -- [Penquin](https://alpha.editor.p5js.org/projects/Hy_8o_dh)
 * Marco Guarino -- [Bird and Sun] (https://alpha.editor.p5js.org/projects/Skw_nFxT)
+* Akmyrat Tuyliyev -- [Shapes] (https://alpha.editor.p5js.org/projects/ryNzYUjh)  [collaborated project] (https://alpha.editor.p5js.org/projects/ByxkxHoh)
 
 
 ## Week 1
