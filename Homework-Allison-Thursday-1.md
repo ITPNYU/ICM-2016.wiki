@@ -177,7 +177,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Hayeon (Mona) Kim - [blog](http://www.hayeonkimdesigns.com/2016/09/22/week3-icm-pacman/),[pacman!](https://alpha.editor.p5js.org/projects/B1m-cpla)
 
-* Yueping Wang - [blog] (https://yuepingwang.wordpress.com/2016/09/22/week-2-kill-the-bugs-in-p5-js/); [Kill the Bugs (1)] (https://alpha.editor.p5js.org/projects/Sy3SkQZa), [Kill the Bugs (2)] (https://alpha.editor.p5js.org/projects/BkPbeMW6)
+* Yueping Wang - [Blog] (https://yuepingwang.wordpress.com/2016/09/22/week-2-kill-the-bugs-in-p5-js/); [Kill the Bugs (1)] (https://alpha.editor.p5js.org/projects/Sy3SkQZa), [Kill the Bugs (2)] (https://alpha.editor.p5js.org/projects/BkPbeMW6)
 
 * Anne-Michelle Gallero - [ blog ] (http://www.a-m-gallero.com/2016/09/22/icm-week-2-variables/), [ Wonka ] (https://alpha.editor.p5js.org/projects/Hyi8PJbp)
 
