@@ -148,7 +148,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Jacquelyn Zen - Why is it that colors cannot be declared as global variables as seen in [this example](https://p5js.org/examples/examples/Color_Color_Variables.php)? 
 
-* Siman Li - Can I use one variable to constantly draw more and more one certain shape and let them all have the same motion (like moving to the same direction) at the same time?
+* Siman Li - Can I  constantly draw more and more one shape on X axis and let them all move on the X axis at the same time?
 
 *Pilar Gomez- If I have a set of given objects and I want to change them to other shapes each time I run the program, how can I achieve this (example, I have two flowers with a certain behavior–turning in their own axis, and the next time I run the program I want it to be two apples, at the same location, with the same behavior). 
 
