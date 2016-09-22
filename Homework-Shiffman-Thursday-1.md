@@ -62,6 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Sebastian -
    * Lin -
    * Melissa -
+   * Ariana - http://www.arianavassilopoulou.com/2016/09/21/week-2/
 
 ## Week 1
 * SET UP:
