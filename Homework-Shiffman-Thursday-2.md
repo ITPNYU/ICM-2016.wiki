@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Patrick -- [Random Shapes] (https://alpha.editor.p5js.org/projects/H1LIARF3)
    * Ishaan -- [MEMBA MASK] (https://alpha.editor.p5js.org/projects/HJCGRV0n)
    * Hayley(Hayeon) -- [Blog post](http://www.hhayley.com/2016/09/22/icm-weaving/), [Plain Weaving Generator] (https://alpha.editor.p5js.org/projects/BkuWkoWT)
-   * Dorothy -- [Zooming Out] (https://alpha.editor.p5js.org/projects/SkAOGWJp)
+   * Dorothy -- [Blog Post] (http://www.dorothylamzihong.com/single-post/2016/09/22/Zooooooming-Out-or-trying-to), [Zooming Out] (https://alpha.editor.p5js.org/projects/SkAOGWJp)
    * Grant -- [Blog Post] (http://www.grantalanhenry.com/2016/09/22/weektwo-whatdidimake/), [whatDidiMake] (https://alpha.editor.p5js.org/projects/SJYN1Dg6)
    * Roxanne --
    * Ji Young -- [Blog Post] (http://www.jiyoungchun.com/2016/09/22/bubble-pop/), [Bubble Pop](https://alpha.editor.p5js.org/projects/BJtCoqvn)
