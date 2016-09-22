@@ -65,6 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shelley Hu -- [blog post](http://www.shelleyhu.com/2016/09/22/extension-or-evoking/), [sketch](https://alpha.editor.p5js.org/full/SyTEnOh3)
 * Kenzo Nakamura --[blog post](http://www.mxkznk.com/2016/09/22/icm-week-3/) [sketch] (https://alpha.editor.p5js.org/projects/Hkqsg_g6)
 * Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
+* Elizabeth White -- [Gemini](https://alpha.editor.p5js.org/full/BJIlAqxT), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
 
 ***
 
@@ -120,4 +121,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
 16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/BkRFzbJT)
-17. Elizabeth White -- [Gemini](https://alpha.editor.p5js.org/full/BJIlAqxT), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
