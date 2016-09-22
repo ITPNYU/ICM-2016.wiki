@@ -54,7 +54,11 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Patrick -- [Random Shapes] (https://alpha.editor.p5js.org/projects/H1LIARF3)
    * Ishaan -- [MEMBA MASK] (https://alpha.editor.p5js.org/projects/HJCGRV0n)
    * Hayley(Hayeon) -- [Blog post](http://www.hhayley.com/2016/09/22/icm-weaving/), [Plain Weaving Generator] (https://alpha.editor.p5js.org/projects/BkuWkoWT)
-
+   * Dorothy --
+   * Grant --
+   * Roxanne --
+   * Mint --
+   * Ji Young --
 
 ## Week 1
 * SET UP:
