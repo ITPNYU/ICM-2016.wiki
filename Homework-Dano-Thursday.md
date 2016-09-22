@@ -61,6 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Vesna Djokic -- [blog post about 'imploding star'](http://vgdjokic.dreamhosters.com/ITP/2016/09/22/week-2/), [the sketch](https://alpha.editor.p5js.org/projects/HJKcCkya) 
 * Alex Fast --[Stargate blog post] (http://www.alexfast.net/category/com/), [Stargate] (https://alpha.editor.p5js.org/projects/Hyn22K-T)
 * Jixuan Sun --[blog post] (http://www.jixuansun.com/2016/09/20/week-2-homework/), [the sketch] (https://alpha.editor.p5js.org/projects/HkRZcO-6)
+* Zhuoxi Song -- [Mouse] (https://alpha.editor.p5js.org/projects/H1d79cWp)
 
 ***
 
