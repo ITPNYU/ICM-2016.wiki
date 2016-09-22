@@ -169,4 +169,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Richard Lapham - [Rando] (https://alpha.editor.p5js.org/projects/BkwSc3gT) 
 
-*Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
+* Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
