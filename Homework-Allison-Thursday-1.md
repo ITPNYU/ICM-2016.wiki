@@ -64,7 +64,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 ### Add Your Homework
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 
-* Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Composition - Mickey Mouse](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
+* Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [Composition - Mickey Mouse](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
 
 * Dominic Barrett -- [icm 2016 blog] (http://www.dominicbarrett.com/itpblog/?cat=icm), [Morrocan Tile Sketch](https://alpha.editor.p5js.org/projects/rJb0SDQn)
 
@@ -163,4 +163,4 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Siman Li - [Documentation](http://www.simanly.com/2016/09/20/class-2-fishes/), [Fishes] (https://alpha.editor.p5js.org/projects/SJKyKa32)
 
-* Steven Simon -- [documentation blog] (http://stevenraysimon.com/itp/compMedia.html), [Mickey Mouse Random Background](https://alpha.editor.p5js.org/projects/SyY272ga)
+* Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [Mickey Mouse Random Background](https://alpha.editor.p5js.org/projects/SyY272ga)
