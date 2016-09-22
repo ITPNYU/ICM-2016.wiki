@@ -111,3 +111,87 @@ https://p5js.org/reference/#/p5/arc
    * Nanou Dimachki -- [Blog](http://www.nanoud.com/2016/09/22/blowing-bubbles/?preview_id=141&preview_nonce=582cf18b1a&post_format=standard&_thumbnail_id=-1&preview=true), [blowing bubbles](https://alpha.editor.p5js.org/projects/SJdTJPZp)
    * Nate Padgett - [Blog] (http://www.natepadgett.com/2016/09/22/flood-it/), [Flood It] (https://alpha.editor.p5js.org/projects/BJIlXSn3)
    * Dani Kim --- [Editor] (https://alpha.editor.p5js.org/projects/SJO7-sea)
+
+## Week 3
+
+### Review
+
+Allison's notes:
+
+* [Expressions, variables and
+  loops](http://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+* [Interaction](http://creative-coding.decontextualize.com/interaction/)
+  (scroll down for relational expressions and conditionals)
+
+Re-watch Shiffman's [videos for loops and
+conditionals](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+(3.1 through 4.2) as needed.
+
+### Assignment
+
+Create an interactive artwork that implements the concept of repetition with
+variation. Use at least one `for` loop. Your artwork should also incorporate an
+interactive interface element of your own design. For this assignment, work in
+pairs. Write a blog post with a link to your sketch and a description of your
+experience. Things to try:
+
+* Make a rollover, a button, or a slider from scratch. Compare your code to
+  the examples in "Examples" below. Later we'll look at how this compare to
+  interface elements we'll get for free from the browser.
+* Create an algorithmic design with simple parameters. (One example is
+  [10 PRINT](htt://10print.org/), see: [10PRINT
+  example](https://alpha.editor.p5js.org/projects/rkHKL962)). Make your
+  interface element control the appearance or behavior of the algorithmic
+  design.
+* When working in teams, try working separately and then combining your work
+  together. Overlay your sketches, or have the interface element you created
+  control your partner's algorithmic design (and vice versa). Trade sketches
+  and riff on your partner's work. Or, sit next to each other at one keyboard
+  and take turns coding while looking over each other's shoulder.
+
+### Inspiration
+
+* [10 PRINT](https://www.youtube.com/watch?v=m9joBLOZVEo) ([Shiffman's sample
+  implementations in
+  p5.js](https://gist.github.com/shiffman/e683b93f5600dbb7495f)); ([video by
+  Casey Reas](http://reas.com/yesno_s2/))
+* [Casey Reas Process 6](http://reas.com/p6_images1_p/)
+* [Gerhard Richter Color
+  Charts](https://www.gerhard-richter.com/en/art/paintings/abstracts/colour-charts-12)
+* [Taroko Gorge by Nick Montfort](http://nickm.com/taroko_gorge/)
+* [Repetition with variation mood
+ board](https://www.google.com/search?q=repetition+with+variation&safe=off&source=lnms&tbm=isch).
+
+### Examples
+
+* [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
+* [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
+* [circle rollover](https://alpha.editor.p5js.org/projects/H1kCSqah)
+* [square rollover](https://alpha.editor.p5js.org/projects/rkLfL56h)
+* [button hold down](https://alpha.editor.p5js.org/projects/S16*H9pn)
+* [button switch](https://alpha.editor.p5js.org/projects/Sywrrqa2)
+* [quadrant rollover](https://alpha.editor.p5js.org/projects/Hki1I5ah)
+* [rollover with fade](https://alpha.editor.p5js.org/projects/SkPsHcph)
+* [draggable](https://alpha.editor.p5js.org/projects/B13wH5T3)
+* [knob](https://alpha.editor.p5js.org/projects/HkfFHcp2)
+* [slider](https://alpha.editor.p5js.org/projects/H1LXU9ah)
+* [Examples for Videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+* [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+### Quiz (optional)
+
+[Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
+
+### Read and watch for next week
+
+* [Videos 5.1 through 5.4 on functions](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA).
+* Getting Started with p5.js chapters 9-10
+
+### Questions
+
+* Put your questions here.
+
+### Links
+
+* Add a link to your blog post and sketch here.
