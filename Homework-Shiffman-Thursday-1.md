@@ -56,6 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch]
    * Rushali [blog](http://rushaliparatey.com/we-like-to-move-it-move-it/) 
    * Yuan Chen - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
+   * Ellen Kim - [Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
 
 ## Week 1
 * SET UP:
