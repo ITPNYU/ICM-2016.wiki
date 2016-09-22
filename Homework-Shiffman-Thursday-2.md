@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Dorothy --
    * Grant --
    * Roxanne --
-   * Ji Young --
+   * Ji Young -- [Blog Post] (http://www.jiyoungchun.com/2016/09/22/bubble-pop/), [Bubble Pop](https://alpha.editor.p5js.org/projects/BJtCoqvn)
    * Alexia -- [pong game] (https://alpha.editor.p5js.org/projects/HkmmS9gT)
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
