@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Regina -- In my sketch the wings seem to 'stay behind' What is going on there? / Also, how can I make the color change randomly but way more smoothly?
+* Scott -- how do we use push() and pop() to make something rotate around a fixed axis (e.g. the object's center)?
 
 #### Homework Links
    * Shawn Van Every -- Examples from Class [Mouse Variable](https://alpha.editor.p5js.org/projects/HklayI_3) [Variables and Randomness](https://alpha.editor.p5js.org/projects/Hylx6JLO3)  [Rotate and Translate](https://alpha.editor.p5js.org/projects/BJbYSDd3) 
