@@ -101,6 +101,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * .....how......did everyone embed their drawings? I copied and pasted the "embed" link - nothing.  Mine is a screen shot! Hope no one finds out!  **Your secret is safe on the internet.  If you are pasting the embed code you get from p5's share menu into wordpress I think you have to change the little tabs above the edit box in wordpress to "text" instead of "visual"**
 * What's the difference between Processing and P5.js?  **Processing in training wheels for Java, P5.js is training wheels for javascript.**
 * Could you go over the basics of the difference in code between static drawings (all 6 circles showing up on the screen at once), and an animated drawing (one circle showing in 6 consecutive positions across the screen)? 
+*Why do things not work when I try the same thing that Shiffman does?
 
 ### Add Your Homework
 1. Kar Rosen -- [Made a little sea playing with bezier curves](https://alpha.editor.p5js.org/projects/Skpj-gW3) Aaaand [My writing assignment and cute little sketch for this project](http://www.karrosen.com/2016/09/10/icm-journal-week-one/).
