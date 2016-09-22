@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Grant --
    * Roxanne --
    * Ji Young --
-
+   * Alexia -- (https://alpha.editor.p5js.org/projects/HkmmS9gT)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
