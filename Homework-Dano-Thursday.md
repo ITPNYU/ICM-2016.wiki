@@ -104,4 +104,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Oriana Neidecker [The eye](http://www.orianan.com/2016/09/09/playing-with-colors/)
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
-Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/BkRFzbJT)
+16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/BkRFzbJT)
