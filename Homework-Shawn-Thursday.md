@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ari Melenciano -- [sound interactive circle + triangle] (http://www.ariciano.com/introduction-to-computational-media/2016/9/22/sound-interactive-visual) [ And sources: ] (https://alpha.editor.p5js.org/projects/S19JOwOn) + (https://alpha.editor.p5js.org/projects/HJkod8c2)
    * Alejandro Matamala -- [Documentation](http://itp.matamala.info/blog/icm-week-2-scroll-interaction), [Scroll Interaction](https://alpha.editor.p5js.org/full/S1w4g9gT) -- 
    * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
-
+   * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/HJLzBk-6)
 
 
 ## Week 1
