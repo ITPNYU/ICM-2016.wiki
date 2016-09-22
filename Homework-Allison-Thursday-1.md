@@ -172,3 +172,5 @@ I have this, and right now it picks the same background every time I run the cod
 * Lindsey Daniels - [I am Not a Fish] (https://alpha.editor.p5js.org/projects/rJnIaBnn)
 
 * Hayeon (Mona) Kim - [blog](http://www.hayeonkimdesigns.com/2016/09/22/week3-icm-pacman/),[pacman!](https://alpha.editor.p5js.org/projects/B1m-cpla)
+
+** Yueping Wang - [Kill the Flies No.1] (https://alpha.editor.p5js.org/projects/BkPbeMW6), [Kill the Flies No.2] (https://alpha.editor.p5js.org/projects/BkPbeMW6)
