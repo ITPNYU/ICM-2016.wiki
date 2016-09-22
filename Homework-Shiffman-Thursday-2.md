@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to make text fixed at the center of the canvas?
 * How to make a shape with stroke totally disappeared?
 * How can I change triangle and reangle's color when I refresh?
+* How many times can you call the Setup function/Draw function/Event Functions in your sketch?
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
