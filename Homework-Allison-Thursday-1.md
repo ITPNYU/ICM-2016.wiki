@@ -148,6 +148,8 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Jacquelyn Zen - Why is it that colors cannot be declared as global variables as seen in [this example](https://p5js.org/examples/examples/Color_Color_Variables.php)? 
 
+* Siman Li - Can I use one variable to constantly draw more and more one certain shape and let them all have the same motion (like moving to the same direction) at the same time?
+
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
