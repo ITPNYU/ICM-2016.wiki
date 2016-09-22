@@ -55,6 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dror Ayalon --[Blog post about the 'music canvas' project](http://www.itp.drorayalon.com/2016/09/22/music-canvas/), [music canvas](http://music-canvas.herokuapp.com/)
 * Sharif Al-Hadidi --[Blog post about the 'Music Canvas' project](http://sharifhadidi.tumblr.com/post/150759670053/musical-canvas), [Music Canvas](http://music-canvas.herokuapp.com/)
 * Roi Lev -- [The post](http://www.roilev.com/2016/09/22/the-mouse-work-in-progress/) and [the sketch](https://alpha.editor.p5js.org/full/Skp6IKl6)
+* Vesna Djokic -- [blog post about 'imploding star'](http://vgdjokic.dreamhosters.com/ITP/2016/09/22/week-2/), [the sketch](https://alpha.editor.p5js.org/projects/HJKcCkya) -- any other comments
 
 ***
 
