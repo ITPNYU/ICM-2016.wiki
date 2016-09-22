@@ -38,6 +38,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Shawn Van Every -- Examples from Class [Mouse Variable](https://alpha.editor.p5js.org/projects/HklayI_3) [Variables and Randomness](https://alpha.editor.p5js.org/projects/Hylx6JLO3)  [Rotate and Translate](https://alpha.editor.p5js.org/projects/BJbYSDd3) 
    * Jaycee Holmes -- [ICM|The Ferris Wheel](http://www.holmesjaycee.com/2016/09/16/icm-animation/)
    * Nitish Wakalkar -- [button sketch](https://alpha.editor.p5js.org/full/B1dpTdlT) not complete, but getting there.
+   * Danni Huang -- [sketch1](https://alpha.editor.p5js.org/full/SJC_MRe6)
+
 
 
 ## Week 1
