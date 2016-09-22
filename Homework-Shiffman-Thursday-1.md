@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Lin -- [blog post](http://www.linyang.info/2016/09/21/icm-week-2/), [fallingObjects] (https://alpha.editor.p5js.org/embed/BJ87jYa2)
    * Stephanie -- [blog post](http://anotheridea.co/2016/09/21/sketch-02-slit-screen/), [sketch1](https://alpha.editor.p5js.org/projects/r1aLt9gp), [sketch2] (https://alpha.editor.p5js.org/projects/S1RWg3xp)
    * Cristóbal - [blog post](http://itp.3laab.com/2016/09/22/different-everytime/) , [sketch](https://alpha.editor.p5js.org/projects/H1s1EhxT)
-   * Yeseul - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](https://alpha.editor.p5js.org/projects/H1U1ZQph)
+   * Yeseul - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](http://codepen.io/pyeseul/pen/rrLRRk)
    * Ran Tian - [blog post](http://www.tianrandesign.com/2016/09/22/icm-week2-rainy-autumn/) , [Rainy Autumn](https://alpha.editor.p5js.org/projects/rkBAHA3h) 
    * Tong - [blog post](http://www.xitongxu.com/2016/09/22/123/) , [NEW "PONG" GAME](https://alpha.editor.p5js.org/projects/rykwA2la) 
    * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch](https://alpha.editor.p5js.org/projects/SypPhog6)
