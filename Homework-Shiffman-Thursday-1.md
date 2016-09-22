@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yeseul - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](https://alpha.editor.p5js.org/projects/H1U1ZQph)
    * Ran Tian - [blog post](http://www.tianrandesign.com/2016/09/22/icm-week2-rainy-autumn/) , [Rainy Autumn](https://alpha.editor.p5js.org/projects/rkBAHA3h) 
    * Tong - [blog post](http://www.xitongxu.com/2016/09/22/123/) , [NEW "PONG" GAME](https://alpha.editor.p5js.org/projects/rykwA2la) 
-   * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch]
+   * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch](https://alpha.editor.p5js.org/projects/SypPhog6)
    * Rushali [blog](http://rushaliparatey.com/we-like-to-move-it-move-it/) 
    * Yuan - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
    * Ellen - [Blog post](http://ellenileun.com/itpblog/?category=ICM)[Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
