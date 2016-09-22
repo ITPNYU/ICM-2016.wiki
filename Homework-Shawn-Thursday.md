@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Manning Qu --[Sun by horizon](https://alpha.editor.p5js.org/projects/Skuqry6n)
    * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/HJLzBk-6) , [dizzy bud](https://alpha.editor.p5js.org/projects/HJLzBk-6)
    * Ye Lu (Stanlyn) -- [Documentation](http://www.lintanxi.com/2016/09/22/icm-week-2/), [Rainy Day](https://alpha.editor.p5js.org/projects/BJqawCa3)
-   * Jinhee Ahn -- [sketch1]
+   * Jinhee Ahn -- [sketch]
 
 
 ## Week 1
