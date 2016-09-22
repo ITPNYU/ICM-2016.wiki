@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
-* Or Fleisher -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/) 
+   * Or Fleisher -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/) 
    * Katie Takacs -- [blog post](http://www.katattakacs.com/itp/2016/09/21/icm-week-2-this-star-needs-to-twinkle/), [sketch] (https://alpha.editor.p5js.org/projects/By7xK_nh) -- Still working on it...but here's a start...
 
 
