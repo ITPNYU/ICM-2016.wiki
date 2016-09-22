@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * in class examples from the editor coming soon
 
 #### Questions ([example questions](Example-Questions))
-* question
+* Regina -- In my sketch the wings seem to 'stay behind' What is going on there? / Also, how can I make the color change randomly but way more smoothly?
 
 #### Homework Links
    * Shawn Van Every -- Examples from Class [Mouse Variable](https://alpha.editor.p5js.org/projects/HklayI_3) [Variables and Randomness](https://alpha.editor.p5js.org/projects/Hylx6JLO3)  [Rotate and Translate](https://alpha.editor.p5js.org/projects/BJbYSDd3) 
@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Scott Reitherman -- [frenemy sketch](https://alpha.editor.p5js.org/projects/HJLzBk-6) , [dizzy bud](https://alpha.editor.p5js.org/projects/HJLzBk-6)
    * Ye Lu (Stanlyn) -- [Documentation](http://www.lintanxi.com/2016/09/22/icm-week-2/), [Rainy Day](https://alpha.editor.p5js.org/projects/BJqawCa3)
    * Jinhee Ahn -- [sketch](https://alpha.editor.p5js.org/projects/SJZfNZW6)
+   * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6)
 
 
 ## Week 1
