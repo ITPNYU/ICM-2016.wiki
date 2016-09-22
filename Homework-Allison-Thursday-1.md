@@ -152,6 +152,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 *Pilar Gomez- If I have a set of given objects and I want to change them to other shapes each time I run the program, how can I achieve this (example, I have two flowers with a certain behavior–turning in their own axis, and the next time I run the program I want it to be two apples, at the same location, with the same behavior). 
 
+* Richard Lapham - I had trouble making RGB values interactive without making a grey scale (which happens when all three values are the same). 
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
