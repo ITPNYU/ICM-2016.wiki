@@ -166,3 +166,5 @@ I have this, and right now it picks the same background every time I run the cod
 * Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [Mickey Mouse Random Background](https://alpha.editor.p5js.org/projects/SyY272ga)
 
 * Laura Kerry - [Blog] (http://www.laurakerry.com/category/icm/), [Plastic Bag] (https://alpha.editor.p5js.org/embed/H1WcAOla)
+
+* Richard Lapham - [Rando] (https://alpha.editor.p5js.org/projects/BkwSc3gT) 
