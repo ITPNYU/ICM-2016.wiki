@@ -98,6 +98,7 @@ https://p5js.org/reference/#/p5/arc
 
 ### Questions ([example questions](Example-Questions))
 * question
+* How do we consolidate code? ... answered in video
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
