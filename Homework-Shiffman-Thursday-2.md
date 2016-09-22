@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * YUN -- [blog post](http://www.seetheunseen.xyz/2016/09/22/icm-w3_unexpected-fractal-code/), [Unexpected Fractal Code] (https://alpha.editor.p5js.org/projects/ryPUdMWp)
    * Roxanne -- [blog post](https://roxannekimblog.wordpress.com/2016/09/22/week2-saturate-myself-in-p5-js/), [Saturate Myself in p5.js] (https://alpha.editor.p5js.org/projects/rkMK6LW6)
    * Jade -- [playWithRandom] (https://alpha.editor.p5js.org/projects/Hkot1tWT)
-Mint -- 
+   * Mint -- [blog post](http://www.worayalab.com/blog/fall-2016/icm/), [Donut](https://alpha.editor.p5js.org/projects/ry7cMIWp)
 
 
 ## Week 1
