@@ -51,6 +51,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 
+***
+
 ## Week 2
 1.  Work with someone else.  You can do different projects but try to sit side by side for 1/2 hours this week.
 
