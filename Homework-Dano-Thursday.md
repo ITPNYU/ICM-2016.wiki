@@ -8,12 +8,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 # Week 3
 
 #### Assignment
-1. In general this week, you should work with rule-based animation, motion, and interaction. You should also play with the ability to do something many times (for loop).  My suggestion for this week is that you try to do 5 tiny assignments rather than one big one.  Some small example technical requirements might be.
+1. In general this week, you should work with rule-based animation, motion, and interaction. You should also play with the ability to do something many times (for loop).  My suggestion for this week is that you try to do 5 or more tiny assignments rather than one big one.  Some small example technical requirements might be.  Hopefully these will trigger some ideas from you to add interest, but to start with lets keep them all small and fast.
    * Use and if statement to make different things happen depending which half of the screen you are on (top to bottom or side to side).
    * Use a compound if statement to make different things happen depending on which quadrant of the screen the mouse is in.
    * Use an if statement and a direction variable to make a ball bounce off one side of the screen.
    * Use more if statements to make the ball bounce off all sides of the screen.
    * Use a for loop to draw 100 objects on the screen.
+   * Use a nested for loop to draw a grid of objects on the screen.
 2. [Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
 
 ### READ / WATCH
