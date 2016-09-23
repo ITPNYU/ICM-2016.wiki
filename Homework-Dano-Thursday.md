@@ -18,6 +18,51 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Use a for loop to draw 100 objects on the screen.
    * Use a nested for loop to draw a grid of objects on the screen.
 2. [Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
+3. In class ecersizes that we did not do.
+
+////////////////////////////////////
+//Try this code (without copy and pasting), then  change it to top bottom, draw a border etc
+function setup() { 
+  createCanvas(400, 400);
+} 
+
+function draw() { 
+  if(mouseX > width/2){
+  	background(255,255,0);
+  }else{
+        background(255,0,0);
+  }
+}
+
+//////////////////////////////////////
+//Try this code (without copy and pasting) then add a direction variable, check left edge etc
+var x = 0;
+
+function setup() { 
+  createCanvas(400, 400);
+} 
+
+function draw() { 
+  background(255);
+	x = x +1;
+  if (x > width){
+    x = -1;
+  }
+  ellipse(x, 100,20,20);
+}
+
+//////////////////////////////////
+//Try this code (without copy pasting), then see if you get the balls to on a diagonal, overlap etc
+function setup() { 
+  createCanvas(400, 400);
+} 
+
+function draw() { 
+  background(220);
+  for(var i = 0 ; i < 100; i++){
+    ellipse(i*10,100,20,20);
+  }
+}
 
 ### READ / WATCH
    * [Videos 3.1-4.2 cover conditionals and loops](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA).
