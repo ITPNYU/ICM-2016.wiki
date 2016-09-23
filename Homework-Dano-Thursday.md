@@ -8,10 +8,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 # Week 3
 
 #### Assignment
-1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as specified below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
-   * Try making a rollover, button, or slider from scratch.  Compare your code to [the examples below](#examples). Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), see: [10PRINT example](https://alpha.editor.p5js.org/projects/rkHKL962).
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+1. In general this week, you should work with rule-based animation, motion, and interaction. You should also play with the ability to do something many times (for loop).  My suggestion for this week is that you try to do 5 tiny assignments rather than one big one.  Some small example technical requirements might be.
+   * Use and if statement to make different things happen depending which half of the screen you are on (top to bottom or side to side).
+   * Use a compound if statement to make different things happen depending on which quadrant of the screen the mouse is in.
+   * Use an if statement and a direction variable to make a ball bounce off one side of the screen.
+   * Use more if statements to make the ball bounce off all sides of the screen.
+   * Use a for loop to draw 100 objects on the screen.
 2. [Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
 
 ### READ / WATCH
