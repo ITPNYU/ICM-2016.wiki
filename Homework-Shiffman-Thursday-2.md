@@ -21,7 +21,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Examples
 * from class:
-    * coming soon
+    * [loop example](https://alpha.editor.p5js.org/projects/B1u8d2bp)
+    * [mouse interaction](https://alpha.editor.p5js.org/projects/S1jgJ6Z6)
+    * [loadImage](https://alpha.editor.p5js.org/projects/Bkav76Wa)
+    * [bouncing ball](https://alpha.editor.p5js.org/projects/Syt35a-T)
 * Motion
     * [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
     * [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
