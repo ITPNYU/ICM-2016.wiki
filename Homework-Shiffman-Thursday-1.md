@@ -21,7 +21,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Examples
 * from class:
-    * coming soon
+    * [mouseClicked vs mouseReleased](https://alpha.editor.p5js.org/projects/HJuAyPbp)
+    * [mousePressed vs mouseIsPressed](https://alpha.editor.p5js.org/projects/B1je7wbT)
+    * [loadImage](https://alpha.editor.p5js.org/projects/BJmGiw-a)
+    * [bouncing ball](https://alpha.editor.p5js.org/projects/BJ9nxubT)
 * Motion
     * [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
     * [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
