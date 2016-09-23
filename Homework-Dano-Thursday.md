@@ -20,7 +20,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. [Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
 3. In class exercises that we did not do in class.
 
-`  ////////////////////////////////////
+```
+  ////////////////////////////////////
 //Try this code (without copy and pasting), then  change it to top bottom, draw a border etc
 function setup() { 
   createCanvas(400, 400);
@@ -63,7 +64,7 @@ function draw() {
     ellipse(i*10,100,20,20);
   }
 }
-`
+```
 
 
 ### READ / WATCH
