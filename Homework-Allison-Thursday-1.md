@@ -267,6 +267,8 @@ experience. Things to try:
 
 * Richard Lapham - In a nested array, how does the division of two complex variables happen? I came across an array (distances[x][y]) that was equal to (distance/maxDistance). Each of these are a variable that when expanded looks like: dist(width/2, height/2, width, height); / dist(width/2, height/2, x, y). Do each of these variables turn out one value that is then used in the division, or are similar arguments divided by each other? [(image for clarification)](http://www.richardlaphamblog.com/2016/09/24/icm-question/)
 
+* Richard Lapham - sorry one more question. I used a tool called "Focused", that determines if your sketch can receive keyboard and mouse input. My sketch does not - maybe because it uses a nested array. Is there anyway to allow for interaction? 
+
 ### Links
 
 * Add a link to your blog post and sketch here.
