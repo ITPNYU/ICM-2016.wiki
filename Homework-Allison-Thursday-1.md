@@ -269,6 +269,8 @@ experience. Things to try:
 
 * Richard Lapham - sorry one more question. I used a tool called "Focused", that determines if your sketch can receive keyboard and mouse input. My sketch does not - maybe because it uses a nested array. Is there anyway to allow for interaction? 
 
+* Jeff Park - why do we want to add functions to our objects? In the Shiffman video, he adds the move() and display() functions into the bubble object. Does this free up move() and display() for other objects as well? For example, if I have move() and display() as functions of the bubble object, can I also have a move() and display() as functions of, say, a ball object() in the same sketch? Can I have a move() and display() function on their own as well? 
+
 ### Links
 
 * Add a link to your blog post and sketch here.
