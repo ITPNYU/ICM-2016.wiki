@@ -93,6 +93,7 @@ function draw() {
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
+   * How do you mate two animations act simultaneously  on the canvas? For example, The odd numbered rows are moving down then up on the y axis, while even rows move up to down on the y axis?
    * your question here
  
 #### Homework Links
