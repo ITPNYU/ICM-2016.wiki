@@ -98,7 +98,7 @@ function draw() {
    * your question here
  
 #### Homework Links
-  * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+  * Kar Rosen [Blog Post](http://www.karrosen.com/2016/09/25/icm-week-three/), ["March" Animation](https://alpha.editor.p5js.org/projects/BkoczhZa), [ICM Challenges](https://alpha.editor.p5js.org/projects/SJuBYRGp), [Final Filmstrip with For Loops](https://alpha.editor.p5js.org/projects/HJuVc2Ha)
 
 
 ***
