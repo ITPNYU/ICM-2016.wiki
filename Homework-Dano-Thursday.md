@@ -94,6 +94,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * How do you mate two animations act simultaneously  on the canvas? For example, The odd numbered rows are moving down then up on the y axis, while even rows move up to down on the y axis?
+   *Is there a way to infinite loop offset for For Loops?
    * your question here
  
 #### Homework Links
