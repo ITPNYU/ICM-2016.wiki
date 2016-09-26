@@ -4,6 +4,7 @@
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
      - If you are feeling ambitious, try embedding a function into an object.
+
 (Quiz you can try coming soon.)
 
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
