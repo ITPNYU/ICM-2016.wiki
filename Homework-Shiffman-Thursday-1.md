@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * your question here
+   * Can you have multiple canvas? Can part of your code run as 2D and the rest on 3D(WEBGL)?
  
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -56,8 +56,6 @@ A big part of learning at ITP is learning from each other. So share your work an
   - ellen, shivanku
   - sebastian, diana
 
-#### Questions ([example questions](Example-Questions))
-  * Can you have multiple canvas? Can part of your code run as 2D and the rest on 3D?
 
 ## Week 2
 
