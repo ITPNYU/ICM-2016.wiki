@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Tiri & Brandon COMBO CODE](https://alpha.editor.p5js.org/projects/HJ7dUeL6) 
+   * Tiri Kananuruk [ICM week 3 / loop / slider] (http://xxx.tiri.xxx/icm-week-3/) , [Tiri & Brandon COMBO CODE version 2 rollover](https://alpha.editor.p5js.org/projects/SkF14ZLp)
 
 ## Week 2
 1. TEST YOURSELF: 
