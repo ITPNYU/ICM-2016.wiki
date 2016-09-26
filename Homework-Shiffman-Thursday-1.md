@@ -56,6 +56,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   - ellen, shivanku
   - sebastian, diana
 
+#### Questions ([example questions](Example-Questions))
+  * Can you have multiple canvas? Can part of your code run as 2D and the rest on 3D?
+
 ## Week 2
 
 0. REVIEW - If you haven't already...
