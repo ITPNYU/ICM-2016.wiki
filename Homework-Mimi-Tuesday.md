@@ -99,6 +99,7 @@ http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
    * Yihan Chen -- [Monster in The Wind 2 ICM](http://www.yiiihan.com/itp/2016/09/20/monster-in-the-wind-2/), [Monster in The Wind 2](https://alpha.editor.p5js.org/projects/H1e3826j2)
    * Tiri -- [ICM week 2](http://xxx.tiri.xxx/icm-week2-randomness-is-real/),[randomness](https://alpha.editor.p5js.org/projects/rJyJiUR2)
    * Alex Zimmer -- Sketch 2 Code (https://alpha.editor.p5js.org/projects/Hk7c3kj3), Sketch 2 Post (http://www.alexzimmer.com/itp/icm/w2)
+   * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),[universe](https://alpha.editor.p5js.org/projects/HJaR220h),with Sean(to be continued)
  
 ## Week 1
 * LINKS FROM CLASS:
