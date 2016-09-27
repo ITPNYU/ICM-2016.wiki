@@ -40,8 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
    * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
    * Nouf + Chloe -- [Motion Detection Animation](http://www.noufaljo.com/?p=42) and [Animation Circles](https://alpha.editor.p5js.org/projects/ryv1fbwa) -- you need to open code in p5 desktop editor. Web will not support it
-
-
+   * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),[universe](https://alpha.editor.p5js.org/projects/S1YVP-_6),with Sean(to be continued)
 ## Week 2
 1. TEST YOURSELF: 
 [Complete the Quiz](https://docs.google.com/document/d/15ehg9kBRPiva2hhfvxJ8fX-ngo9GlBQJVzIkwSQ65Go/edit?usp=sharing) Post a url to your sketch on the Google Doc.
@@ -99,8 +98,7 @@ http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
    * Yihan Chen -- [Monster in The Wind 2 ICM](http://www.yiiihan.com/itp/2016/09/20/monster-in-the-wind-2/), [Monster in The Wind 2](https://alpha.editor.p5js.org/projects/H1e3826j2)
    * Tiri -- [ICM week 2](http://xxx.tiri.xxx/icm-week2-randomness-is-real/),[randomness](https://alpha.editor.p5js.org/projects/rJyJiUR2)
    * Alex Zimmer -- Sketch 2 Code (https://alpha.editor.p5js.org/projects/Hk7c3kj3), Sketch 2 Post (http://www.alexzimmer.com/itp/icm/w2)
-   * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),[universe](https://alpha.editor.p5js.org/projects/HJaR220h),with Sean(to be continued)
- 
+  
 ## Week 1
 * LINKS FROM CLASS:
    - [Week 1 Quiz](http://bit.ly/2bYGOi7)
