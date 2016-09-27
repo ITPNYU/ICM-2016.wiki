@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Tiri & Brandon COMBO CODE](https://alpha.editor.p5js.org/projects/HJ7dUeL6) 
    * Tiri Kananuruk [ICM week 3 / loop / slider] (http://xxx.tiri.xxx/icm-week-3/) , [Tiri & Brandon COMBO CODE version 2 rollover](https://alpha.editor.p5js.org/projects/SkF14ZLp)
+   * Samantha Schulman -- [Week 3 Blog](http://www.samanthaschulman.com/2016/09/27/week-3-hw-samantha-and-chan/), [Samantha & Chan Sketch](https://alpha.editor.p5js.org/projects/Sk_aCfwp)
 
 ## Week 2
 1. TEST YOURSELF: 
