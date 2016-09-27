@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Samantha Schulman -- [Week 3 Blog](http://www.samanthaschulman.com/2016/09/27/week-3-hw-samantha-and-chan/), [Samantha & Chan Sketch](https://alpha.editor.p5js.org/projects/Sk_aCfwp)
    * Younho Lee -- [ICM_W3_Collaboration w/Lucie] (http://iunolee.cafe24.com/2016/09/26/icm_w3-collaboration-wlucie/)  
    * Luqian Chen -- [Teamwork w/Younho] (https://alpha.editor.p5js.org/projects/BJyBx_vT)
-   * Ziyu + Paula [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003)    [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
+   * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
 
 ## Week 2
 1. TEST YOURSELF: 
