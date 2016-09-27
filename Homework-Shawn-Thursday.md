@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Jinhee and Jaycee -- [Jinhee's Blog](http://www.jinheeahn.com/category/icm/)--[Jaycee's Blog](http://www.holmesjaycee.com/2016/09/26/icm-algorithmic-design/),[Stripes](https://alpha.editor.p5js.org/projects/H1bDJfw6)
+* Jinhee and Jaycee -- [Jinhee's Blog](http://www.jinheeahn.com/category/icm/)--[Jaycee's Blog](http://www.holmesjaycee.com/2016/09/26/icm-algorithmic-design/)--[Stripes](https://alpha.editor.p5js.org/projects/H1bDJfw6)
 
 ## Week 2
 
