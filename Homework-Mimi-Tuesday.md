@@ -38,6 +38,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Younho Lee -- [ICM_W3_Collaboration w/Lucie] (http://iunolee.cafe24.com/2016/09/26/icm_w3-collaboration-wlucie/)  
    * Luqian Chen -- [Teamwork w/Younho] (https://alpha.editor.p5js.org/projects/BJyBx_vT)
    * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
+   * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
+
 
 ## Week 2
 1. TEST YOURSELF: 
