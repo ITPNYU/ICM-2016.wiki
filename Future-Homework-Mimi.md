@@ -13,6 +13,10 @@
    * Getting Started with p5.js chapters 10-11
 
 4. Examples
+   - In Class:
+      - [modulo % frameCount](https://alpha.editor.p5js.org/projects/HJDoYm_6)
+      - [bounce() function](https://alpha.editor.p5js.org/projects/BJxmLEd6)
+      - [Ball Object Literal] (https://alpha.editor.p5js.org/projects/SyE7e4Pa)
    - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
