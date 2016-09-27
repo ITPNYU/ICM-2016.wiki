@@ -8,7 +8,7 @@
      - Use a function to draw a complex design multiple times with different arguments.
      - If you are feeling ambitious, try embedding a function into an object.
 
-3. READ / WATCH (Nothing required, read or watch what you find most helpful)
+3. READ / WATCH
    - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
    * Getting Started with p5.js chapters 10-11
 
