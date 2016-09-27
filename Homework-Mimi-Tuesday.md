@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
    * Nouf + Chloe -- [Motion Detection Animation](http://www.noufaljo.com/?p=42) and [Animation Circles](https://alpha.editor.p5js.org/projects/ryv1fbwa) -- you need to open code in p5 desktop editor. Web will not support it
    * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),[universe](https://alpha.editor.p5js.org/projects/rkKAObu6),with Sean(to be continued)
+   * Sean -- [ICM Week] (http://alpha.editor.p5js.org/projects/rJR2FPPa)
 
 ## Week 2
 1. TEST YOURSELF: 
