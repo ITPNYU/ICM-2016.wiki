@@ -40,8 +40,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
    * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
    * Nouf + Chloe -- [Motion Detection Animation](http://www.noufaljo.com/?p=42) and [Animation Circles](https://alpha.editor.p5js.org/projects/ryv1fbwa) -- you need to open code in p5 desktop editor. Web will not support it
-   * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),[universe](http://alpha.editor.p5js.org/projects/By1SUzO6),with Sean
-   * Sean -- [ICM HW Week3] (http://alpha.editor.p5js.org/projects/By1SUzO6)
+   * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),c(http://alpha.editor.p5js.org/projects/By1SUzO6),with Sean
+   * Sean -- [ICM HW Week3] (http://alpha.editor.p5js.org/projects/By1SUzO6) [The Universe] with Yuqiao (http://alpha.editor.p5js.org/projects/By1SUzO6)
    * Alex -- [Week 3 blog - see code above in "Alex&Yihan] (http://www.alexzimmer.com/itp/icm/w3)
 
 ## Week 2
