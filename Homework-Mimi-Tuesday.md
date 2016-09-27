@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Luqian Chen -- [Teamwork w/Younho] (https://alpha.editor.p5js.org/projects/BJyBx_vT)
    * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
    * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
+* Nouf + Chloe -- [Motion Detection Animation](http://www.noufaljo.com/?p=42) and [Animation Circles](https://alpha.editor.p5js.org/projects/ryv1fbwa) -- you need to open code in p5 desktop editor. Web will not support it
 
 
 ## Week 2
