@@ -274,6 +274,8 @@ experience. Things to try:
 
 * Siman Li - Can variables be used as the translate parameters?
 
+* Jacquelyn Zen & Chris Hall - Is it possible to manipulate the individual elements within for loops?
+
 ### Links
 
 * Add a link to your blog post and sketch here.
@@ -281,3 +283,5 @@ experience. Things to try:
 * Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);
 
 * Bryan Hsu and Grau Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
+
+* Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa)
