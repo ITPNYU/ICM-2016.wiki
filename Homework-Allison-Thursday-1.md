@@ -278,4 +278,4 @@ experience. Things to try:
 
 * Add a link to your blog post and sketch here.
 
-* Yueping Wang and Pilar Gomez - [Sketch] (https://alpha.editor.p5js.org/projects/SJmA92r6);
+* Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);
