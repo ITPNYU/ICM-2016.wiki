@@ -14,4 +14,11 @@
 3. Examples
    - [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
    - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
-   - More in class examples coming soon
+   - [bouncing ball with functions example](https://alpha.editor.p5js.org/projects/H1Oq4qta)
+   - [dice no functions example](https://alpha.editor.p5js.org/projects/ryx70m5tT)
+   - [dice w/ functions example](https://alpha.editor.p5js.org/projects/S1R44qtT)
+   - [robots from Getting Started](https://alpha.editor.p5js.org/projects/rylf4S5K6)
+   - [implementing distance function example](https://alpha.editor.p5js.org/projects/HJgR7UcKa)
+   - [recursion](https://alpha.editor.p5js.org/projects/Hyevi8ct6)
+   - [bouncing ball object literal](https://alpha.editor.p5js.org/projects/HJlPnv9Ka)
+   - [bouncing ball constructor function](https://alpha.editor.p5js.org/projects/r15xwqt6)
