@@ -195,3 +195,4 @@ experience. Things to try:
 ### Links
 
 * Add a link to your blog post and sketch here.
+* Yutong Zhang(Carlie) -- [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
