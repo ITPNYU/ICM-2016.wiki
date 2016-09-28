@@ -5,7 +5,9 @@
      - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
      - Reorganize "groups of variables" into objects.
      - If you are feeling ambitious, try embedding a function into an object.
+
 2. [An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
+
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
