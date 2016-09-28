@@ -9,7 +9,7 @@
 2. [An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
 
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
-   - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   - [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. If you want to get started on what we'll discuss next week, you can also watch 6.1-6.11.  Last year, I emphasized "JavaScript object literals" over the "JavaScript Constructor function" for making objects.  I think this was a mistake.  I'll discuss the distinction in class next week and might re-record these videos eventually, but keep that in mind as you watch.  [6.4: The Constructor Function](https://www.youtube.com/watch?v=F3GeM_KrGjI&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=23) might be the most useful.
    * Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
 
 3. Examples
