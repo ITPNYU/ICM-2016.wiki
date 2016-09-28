@@ -93,9 +93,8 @@ function draw() {
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * How do you mate two animations act simultaneously  on the canvas? For example, The odd numbered rows are moving down then up on the y axis, while even rows move up to down on the y axis?
-   *Is there a way to infinite loop offset for For Loops?
-   * your question here
+   * How do you mate two animations act simultaneously  on the canvas? For example, The odd numbered rows are moving down then up on the y axis, while even rows move up to down on the y axis? **You are probably using a for loop to draw a bunch of horizontal lines on the screen.  Ask yourself what you want to vary.  Make a variable called top_of_lines, add it to the y position to the lines you are drawing in the for loop and and make that bigger in every draw function.  Do it first for lines going in one direction and then try adding a second variable top_of_lines_up for lines going the other way.**
+   * Is there a way to infinite loop offset for For Loops?  **You probably want to avoid infinite loops but you could make your for loop appear to start over with an if statement in the draw function (outside of for loop) that resets the offset.  If this is related to the previous question, you would reset top_of_lines to -height to make them appear that they are starting over again at the top.**
  
 #### Homework Links
   * Kar Rosen [Blog Post](http://www.karrosen.com/2016/09/25/icm-week-three/), ["March" Animation](https://alpha.editor.p5js.org/projects/BkoczhZa), [ICM Challenges](https://alpha.editor.p5js.org/projects/SJuBYRGp), [Final Filmstrip with For Loops](https://alpha.editor.p5js.org/projects/HJuVc2Ha)
