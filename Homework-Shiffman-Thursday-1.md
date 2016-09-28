@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - teresa, yuan
   - ariana, tong
   - rushali, miao
-  - cris, stephanie
+  - cris, stephanie -- [Loom](http://itp.3laab.com/2016/09/28/loom/), [Digital Loom](http://alpha.editor.p5js.org/projects/HJLopXwT) [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)-- we made two codes based on the same idea.
   - annie, lin
   - ellen, shivanku
   - sebastian, diana
