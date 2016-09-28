@@ -1,7 +1,7 @@
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6) multiple times with different arguments.
+     - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
      - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
      - Reorganize "groups of variables" into objects.
      - If you are feeling ambitious, try embedding a function into an object.
