@@ -52,6 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/full/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT)
 * Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa)
 * Scott and Marco -- [Our Stained Glass] (__), [Scott's Blog Post] (http://www.electricsleep.net/icm)
+
 ## Week 2
 
 0. REVIEW - If you haven't already...
