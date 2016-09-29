@@ -293,3 +293,5 @@ experience. Things to try:
 * Siman Li & Mona Kim - [Clocks] (https://alpha.editor.p5js.org/projects/Sk-_-gq6) , [Siman's Blog Post] (http://www.simanly.com/2016/09/29/class-3-clocks/)
 
 * Jeff Park & Richard Lapham - [Color-changing fish tackles] (https://alpha.editor.p5js.org/projects/S1nkGo_p), [Jeff's blog post] (http://www.jeff-park.com/2016/09/28/playing-with-loops/)
+
+*Steven Simon & Anne-Michelle Gallero - [Window Shade] (https://alpha.editor.p5js.org/projects/HJ_-2icp)
