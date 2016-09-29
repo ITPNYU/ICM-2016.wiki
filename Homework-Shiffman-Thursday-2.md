@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Alexia, Ji Young
   * Katie, Yun
   * Dorothy, Yanlin
-  * Or, Jade
+  * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint
   * Patrick, Jenny
   * Haley, Eric
