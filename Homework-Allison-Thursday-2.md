@@ -201,4 +201,4 @@ experience. Things to try:
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/28/transparency-slider/), [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
 * Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
 * Chester Dols + Dani Kim -- [GridyGridGrid] (https://alpha.editor.p5js.org/projects/ry-kBycp)
-* Carlie + Nanou -- [https://alpha.editor.p5js.org/projects/r1gAICFT] 
+* Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
