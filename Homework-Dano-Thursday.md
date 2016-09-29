@@ -109,7 +109,7 @@ function draw() {
  * Jixuan Sun [Sketch1](https://alpha.editor.p5js.org/projects/SylU8h8T),[Sketch2](https://alpha.editor.p5js.org/projects/SkoaWp8p),[Sketch3](https://alpha.editor.p5js.org/projects/SJxQWJva),[Sketch4](https://alpha.editor.p5js.org/projects/ryzxyem6),[Sketch5](https://alpha.editor.p5js.org/projects/rkKnW1ip)
  * Shelley Hu [A Project for Practice AKA I did not spend enough time on this :( ](https://alpha.editor.p5js.org/projects/ByCJLlcT)
 * Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
-* Oriana [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp) [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
+* Oriana Neidecker [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp), [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
 
 
 ***
