@@ -301,3 +301,57 @@ experience. Things to try:
 * Jeff Park & Richard Lapham - [Color-changing fish tackles] (https://alpha.editor.p5js.org/projects/S1nkGo_p), [Jeff's blog post] (http://www.jeff-park.com/2016/09/28/playing-with-loops/), [Richard's blog](http://www.richardlaphamblog.com/2016/09/29/funky-ellipses/)
 
 * Steven Simon & Anne-Michelle Gallero - [Window Shades] (https://alpha.editor.p5js.org/projects/HJ_-2icp), [Michelle's blog post] (http://www.a-m-gallero.com/2016/09/29/icm-week-3-repetition-with-variation/), [Steven's blog post] (http://www.stevenraysimon.com/itp/compMedia.html)
+
+## Week 4
+
+### Review
+
+Allison's notes:
+
+* [Transformations and functions](http://creative-coding.decontextualize.com/transformations-and-functions/)
+* [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
+* [Functions](http://creative-coding.decontextualize.com/functions-continued/)
+
+From Shiffman: [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. ("Last year, I emphasized 'JavaScript object literals' over the 'JavaScript Constructor function' for making objects.  I think this was a mistake.  I'll discuss the distinction in class next week and might re-record these videos eventually, but keep that in mind as you watch.  [6.4: The Constructor Function](https://www.youtube.com/watch?v=F3GeM_KrGjI&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=23) might be the most useful."---Shiffman)
+
+### Assignment
+
+Re-work an existing assignment, using functions to compartmentalize your code. Write at least one function that takes parameters and one function that has a return value. If your existing assignments already make use of functions, or if you don't want to build on existing work, feel free to make a new experiment from scratch. Goals and things to try:
+
+- Break code out of `setup()` and `draw()` into functions.
+- Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
+- Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
+- Reorganize "groups of variables" into objects.
+- If you are feeling ambitious, try embedding a function into an object.
+
+### Examples
+
+- [bouncing ball with functions example](https://alpha.editor.p5js.org/projects/H1Oq4qta)
+- [dice no functions example](https://alpha.editor.p5js.org/projects/ryx70m5tT)
+- [dice w/ functions example](https://alpha.editor.p5js.org/projects/S1R44qtT)
+- [robots from Getting Started](https://alpha.editor.p5js.org/projects/rylf4S5K6)
+- [implementing distance function example](https://alpha.editor.p5js.org/projects/HJgR7UcKa)
+- [recursion](https://alpha.editor.p5js.org/projects/Hyevi8ct6)
+- [bouncing ball object literal](https://alpha.editor.p5js.org/projects/HJlPnv9Ka)
+- [bouncing ball constructor function](https://alpha.editor.p5js.org/projects/r15xwqt6)
+- [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
+- [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
+
+### Quiz
+
+[An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
+
+### Read and watch for next week
+
+Nothing required, read or watch what you find most helpful. Suggestions: 
+
+* Videos 6.1 through 6.11
+* Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
+
+### Questions
+
+Add your questions here.
+
+### Links
+
+Link to your homework assignments here.
