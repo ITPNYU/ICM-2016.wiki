@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Alexia, Ji Young
-  * Katie, Yun [Kaleidescope](https://alpha.editor.p5js.org/projects/S1d-DJ5T), [Kaleidescope Blog] (http://www.katattakacs.com/itp/2016/09/29/star-treck-when-yun-and-katie-work-together/), 
+  * Katie, Yun -- [Kaleidescope Blog] (http://www.katattakacs.com/itp/2016/09/29/star-treck-when-yun-and-katie-work-together/), [Kaleidescope](https://alpha.editor.p5js.org/projects/S1d-DJ5T), 
   * Dorothy, Yanlin
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint
