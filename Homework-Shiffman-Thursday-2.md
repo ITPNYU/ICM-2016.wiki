@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint [Grant's Blog] (http://www.grantalanhenry.com/2016/09/29/are-you-ready-for-some-football/), [Mint's Blog](http://www.worayalab.com/blog/fall-2016/icm/), [Are You Ready for Some Football?] (https://alpha.editor.p5js.org/projects/SJdVWTcT)
   * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties) || [Patrick's Blog] (http://www.letspresto.com/2016/09/29/icm-lines-positions-buttons-rinse-repeat/) || [Lines,positions, buttons, rinse, repeat] (https://alpha.editor.p5js.org/projects/B1y-TCL6)
-  * Haley, Eric [Weaving Generator] (https://alpha.editor.p5js.org/projects/rJN7Uysa)
+  * Haley, Eric [Hayley's Blog]()[Weaving Generator] (https://alpha.editor.p5js.org/projects/rJN7Uysa)
   * Roxanne, Ishaan - [bouncing banana] (https://alpha.editor.p5js.org/projects/HkfKO05a)
   
 ## Week 2
@@ -108,7 +108,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yanlin -- [Rotating Circles] (https://alpha.editor.p5js.org/projects/SJ1bDrxT)
    * Patrick -- [Random Shapes] (https://alpha.editor.p5js.org/projects/H1LIARF3)
    * Ishaan -- [MEMBA MASK] (https://alpha.editor.p5js.org/projects/HJCGRV0n)
-   * Hayley(Hayeon) -- [Blog post](http://www.hhayley.com/2016/09/22/icm-weaving/), [Plain Weaving Generator] (https://alpha.editor.p5js.org/projects/BkuWkoWT)
+   * Hayley(Hayeon) -- [Blog post](http://www.hhayley.com/2016/09/29/icm-weaving-generator-v-02-with-eric/)(http://www.hhayley.com/2016/09/22/icm-weaving/), [Plain Weaving Generator] (https://alpha.editor.p5js.org/projects/BkuWkoWT)
    * Dorothy -- [Blog Post] (http://www.dorothylamzihong.com/single-post/2016/09/22/Zooooooming-Out-or-trying-to), [Zooming Out] (https://alpha.editor.p5js.org/projects/SkAOGWJp)
    * Grant -- [Blog Post] (http://www.grantalanhenry.com/2016/09/22/weektwo-whatdidimake/), [whatDidiMake] (https://alpha.editor.p5js.org/projects/SJYN1Dg6)
    * Ji Young -- [Blog Post] (http://www.jiyoungchun.com/2016/09/22/bubble-pop/), [Bubble Pop](https://alpha.editor.p5js.org/projects/BJtCoqvn)
