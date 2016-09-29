@@ -282,7 +282,7 @@ experience. Things to try:
 
 * Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);
 
-* Bryan Hsu and Grau Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
+* Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
 
 * Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa)
 
