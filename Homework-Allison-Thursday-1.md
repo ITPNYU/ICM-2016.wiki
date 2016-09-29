@@ -271,16 +271,17 @@ experience. Things to try:
 
 * Jeff Park - why do we want to add functions to our objects? In the Shiffman video, he adds the move() and display() functions into the bubble object. Does this free up move() and display() for other objects as well? For example, if I have move() and display() as functions of the bubble object, can I also have a move() and display() as functions of, say, a ball object() in the same sketch? Can I have a move() and display() function on their own as well? 
 
-
 * Siman Li - Can variables be used as the translate parameters?
 
 * Jacquelyn Zen & Chris Hall - Is it possible to manipulate the individual elements within for loops?
+
+*Pilar Gómez- 
 
 ### Links
 
 * Add a link to your blog post and sketch here.
 
-* Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);
+* Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);[Pilar's post](http://pilargomezruiz.com/2016/09/29/first-collaborative-project-at-icm-bauhaus-pattern/);
 
 * Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
 
