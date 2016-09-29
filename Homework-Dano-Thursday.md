@@ -108,8 +108,8 @@ function draw() {
  * Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HydoYCcp) 
  * Jixuan Sun [Sketch1](https://alpha.editor.p5js.org/projects/SylU8h8T),[Sketch2](https://alpha.editor.p5js.org/projects/SkoaWp8p),[Sketch3](https://alpha.editor.p5js.org/projects/SJxQWJva),[Sketch4](https://alpha.editor.p5js.org/projects/ryzxyem6),[Sketch5](https://alpha.editor.p5js.org/projects/rkKnW1ip)
  * Shelley Hu [A Project for Practice AKA I did not spend enough time on this :( ](https://alpha.editor.p5js.org/projects/ByCJLlcT)
-* Oriana [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp) [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
 * Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
+* Oriana [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp) [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
 
 
 ***
@@ -174,10 +174,11 @@ function draw() {
 * Jingru Yin -- [updated blog post](http://www.jingruyin.net/2016/09/22/02-obsessive-compulsive/), [obsessive-compulsive] (https://alpha.editor.p5js.org/projects/rJcmlFbp)
 * Shelley Hu -- [blog post](http://www.shelleyhu.com/2016/09/22/extension-or-evoking/), [sketch](https://alpha.editor.p5js.org/full/SyTEnOh3)
 * Kenzo Nakamura --[blog post](http://www.mxkznk.com/2016/09/22/icm-week-3/) [sketch] (https://alpha.editor.p5js.org/projects/Hkqsg_g6)
-* Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
 * Elizabeth White -- [Gemini](https://alpha.editor.p5js.org/full/BJIlAqxT), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
 * Daniella Garcia-Rosales-- animaaation (http://www.0oda.com/)
 * Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/B1QKCFWp)
+ Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
+
 
 ***
 
