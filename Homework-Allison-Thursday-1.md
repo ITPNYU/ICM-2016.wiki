@@ -287,3 +287,5 @@ experience. Things to try:
 * Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa)
 
 * Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6) 
+
+* Lindsey Piscitell & Dominic Barrett - [Mouse Cheese Trap] (https://alpha.editor.p5js.org/projects/HyymhZqT) , [Dominic's Blog Post] (http://www.dominicbarrett.com/itpblog/?p=83)
