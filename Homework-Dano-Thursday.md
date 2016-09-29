@@ -99,6 +99,7 @@ function draw() {
  
 #### Homework Links
   * Kar Rosen [Blog Post](http://www.karrosen.com/2016/09/25/icm-week-three/), ["March" Animation](https://alpha.editor.p5js.org/projects/BkoczhZa), [ICM Challenges](https://alpha.editor.p5js.org/projects/SJuBYRGp), [Final Filmstrip with For Loops](https://alpha.editor.p5js.org/projects/HJuVc2Ha)
+  * Sharif Hadidi [Blog Post](http://sharifhadidi.tumblr.com/post/151074437768/javascript-memory-game), [Memory Game](http://puppymatch.bitballoon.com/)
 
 
 ***
