@@ -287,7 +287,7 @@ experience. Things to try:
 
 * Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/)
 
-* Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6) 
+* Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6), [Lindsey's Blog] (http://www.lindseydoes.com/2016/09/29/buttons-on-buttons/) 
 
 * Lindsey Piscitell & Dominic Barrett - [Mouse Cheese Trap] (https://alpha.editor.p5js.org/projects/HyymhZqT) , [Dominic's Blog Post] (http://www.dominicbarrett.com/itpblog/?p=83)
 
