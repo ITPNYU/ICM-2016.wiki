@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   - amanda, yeseul, melissa - [Text Rain](http://codepen.io/pyeseul/pen/gwWvmL)
-  - teresa, yuan
+  - teresa, yuan-- [Wave] (https://alpha.editor.p5js.org/projects/BJTWQ9cp)
   - ariana, tong 
  - Ariana and Tong - http://www.arianavassilopoulou.com/2016/09/29/week-3/ https://alpha.editor.p5js.org/projects/BkBRdoST
   - rushali, miao - [alpha](https://alpha.editor.p5js.org/projects/HJSqOhtp)
