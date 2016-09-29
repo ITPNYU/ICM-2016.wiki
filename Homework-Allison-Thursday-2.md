@@ -98,7 +98,7 @@ https://p5js.org/reference/#/p5/arc
 
 ### Questions ([example questions](Example-Questions))
 * question
-* How do we consolidate code? ... answered in video
+* Dols: How do we consolidate code? ... update, answered in video
 * How do I map background color to another function? For example, if I want the color of a shape that follows my cursor to match the color of the background, how do I do that? What if I wan to shape's color to match the background color when I click the mouse the the background color changes? 
 
 ### Homework Links
@@ -200,3 +200,4 @@ experience. Things to try:
 * Add a link to your blog post and sketch here.
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/28/transparency-slider/), [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
 * Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
+* Chester Dols + Dani Kim -- [GridyGridGrid] (https://alpha.editor.p5js.org/projects/ry-kBycp)
