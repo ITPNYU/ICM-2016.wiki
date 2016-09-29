@@ -291,3 +291,5 @@ experience. Things to try:
 * Lindsey Piscitell & Dominic Barrett - [Mouse Cheese Trap] (https://alpha.editor.p5js.org/projects/HyymhZqT) , [Dominic's Blog Post] (http://www.dominicbarrett.com/itpblog/?p=83)
 
 * Siman Li & Mona Kim - [Clocks] (https://alpha.editor.p5js.org/projects/Sk-_-gq6) , [Siman's Blog Post] (http://www.simanly.com/2016/09/29/class-3-clocks/)
+
+* Jeff Park & Richard Lapham - [color-changing fish tackles (https://alpha.editor.p5js.org/projects/S1nkGo_p)
