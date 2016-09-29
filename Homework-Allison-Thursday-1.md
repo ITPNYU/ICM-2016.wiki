@@ -279,6 +279,8 @@ experience. Things to try:
 
 * Laura Kerry & Lindsey Daniels - Is there a way to reference each elements in a loop after it has been drawn, even though the loop has continued on?
 
+*Pilar Gómez- can you define constants instead of variables as in the Arduino IDE?
+
 
 ### Links
 
