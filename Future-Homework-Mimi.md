@@ -1,25 +1,43 @@
-## Week 4
+## Week 5
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1HAyolFZyIMZaxZp6YDtqNBZ3BuFlf5Quj2F-r0GtwV4/edit?usp=sharing)
 
-2. DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
-     - Reorganize "groups of variables" into objects.
-     - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design multiple times with different arguments.
-     - If you are feeling ambitious, try embedding a function into an object.
+2. DO: 
+   - Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      2. Put one or more functions in the object.
+      3. Try manually making two objects.
+      4. Duplicate the object using an array and make as many as you like!
+   - In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
 
 3. READ / WATCH
-   - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   * Getting Started with p5.js chapters 10-11
+   - [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   - p5.dom section of Chapter 13 in Getting Started with P5.js
+   - Additional Resources
+      - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+      - [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
+      - [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
 4. Examples
    - In Class:
-      - [modulo % frameCount](https://alpha.editor.p5js.org/projects/HJDoYm_6)
-      - [bounce() function](https://alpha.editor.p5js.org/projects/BJxmLEd6)
-      - [Ball Object Literal] (https://alpha.editor.p5js.org/projects/SyE7e4Pa)
-   - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+   - [Video Examples for 7.1-7.14](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
 - Why would I use var x in my for loop versus var col?
