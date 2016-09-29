@@ -207,4 +207,4 @@ experience. Things to try:
 * Chester Dols + Dani Kim -- [Blog](http://www.chesterdols.com/2016/09/29/slider-grid-algorithm/), [GridyGridGrid](https://alpha.editor.p5js.org/projects/ry-kBycp)
 * Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
 * Nanou Dimachki -- [blog] (http://www.nanoud.com/?p=185&preview=true), [red] (https://alpha.editor.p5js.org/projects/SkaN1Wda)
-* Yuhan-- [](https://alpha.editor.p5js.org/projects/HJCWTR5p)
+* Yuhan-- [Triangle](https://alpha.editor.p5js.org/projects/HJCWTR5p)
