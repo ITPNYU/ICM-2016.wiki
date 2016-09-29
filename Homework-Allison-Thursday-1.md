@@ -294,4 +294,4 @@ experience. Things to try:
 
 * Jeff Park & Richard Lapham - [Color-changing fish tackles] (https://alpha.editor.p5js.org/projects/S1nkGo_p), [Jeff's blog post] (http://www.jeff-park.com/2016/09/28/playing-with-loops/)
 
-*Steven Simon & Anne-Michelle Gallero - [Window Shade] (https://alpha.editor.p5js.org/projects/HJ_-2icp)
+* Steven Simon & Anne-Michelle Gallero - [Window Shades] (https://alpha.editor.p5js.org/projects/HJ_-2icp)
