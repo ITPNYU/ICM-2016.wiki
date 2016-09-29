@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint [Grant's Blog] (http://www.grantalanhenry.com/2016/09/29/are-you-ready-for-some-football/), [Mint's Blog](http://www.worayalab.com/blog/fall-2016/icm/), [Are You Ready for Some Football?] (https://alpha.editor.p5js.org/projects/SJdVWTcT)
   * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties) || [Patrick's Blog] (http://www.letspresto.com/2016/09/29/icm-lines-positions-buttons-rinse-repeat/) || [Lines,positions, buttons, rinse, repeat] (https://alpha.editor.p5js.org/projects/B1y-TCL6)
-  * Haley, Eric [Hayley's Blog](http://www.hhayley.com/2016/09/29/icm-weaving-generator-v-02-with-eric/)[Weaving Generator] (https://alpha.editor.p5js.org/projects/rJN7Uysa)
+  * Haley, Eric [Hayley's Blog](http://www.hhayley.com/2016/09/29/icm-weaving-generator-v-02-with-eric/)||[Weaving Generator] (https://alpha.editor.p5js.org/projects/rJN7Uysa)
   * Roxanne, Ishaan - [bouncing banana] (https://alpha.editor.p5js.org/projects/HkfKO05a)
   
 ## Week 2
