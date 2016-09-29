@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Alexia, Ji Young
   * Katie, Yun -- [Star Treck Blog] (http://www.katattakacs.com/itp/2016/09/29/star-treck-when-yun-and-katie-work-together/), [StarScreenSaverWithYun p5.js](https://alpha.editor.p5js.org/projects/S1d-DJ5T), [Star Treck Fractal Blog] (http://www.seetheunseen.xyz/2016/09/29/icm-enexpected-fractal-code-2-working-with-katie/), [StarTreckFractalwithKatie] (https://alpha.editor.p5js.org/projects/S1jw8y5T)
-  * Dorothy, Yanlin, -- [people walking part] (https://alpha.editor.p5js.org/projects/BJSAbRFa), [slider control] (https://alpha.editor.p5js.org/projects/H1y5CdFa)
+  * Dorothy, Yanlin, -- [people walking part] (https://alpha.editor.p5js.org/projects/BJSAbRFa), [slider control] (https://alpha.editor.p5js.org/projects/H1y5CdFa) [0101] (https://alpha.editor.p5js.org/projects/S1RBDTcT)
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint [Grant's Blog] (http://www.grantalanhenry.com/2016/09/29/are-you-ready-for-some-football/), [Mint's Blog](http://www.worayalab.com/blog/fall-2016/icm/), [Are You Ready for Some Football?] (https://alpha.editor.p5js.org/projects/SJdVWTcT)
   * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties) || [Patrick's Blog] (http://www.letspresto.com/2016/09/29/icm-lines-positions-buttons-rinse-repeat/) || [Lines,positions, buttons, rinse, repeat] (https://alpha.editor.p5js.org/projects/B1y-TCL6)
