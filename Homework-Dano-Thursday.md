@@ -103,7 +103,7 @@ function draw() {
   * Sharif Hadidi [Blog Post](http://sharifhadidi.tumblr.com/post/151074437768/javascript-memory-game), [Memory Game](http://puppymatch.bitballoon.com/)
   * Jina Jung [Blog Post](http://www.jinajungitp.com/category/com/),  [Top-bottom-1](https://alpha.editor.p5js.org/projects/rJ5kJ0Fp), [Ball-2](https://alpha.editor.p5js.org/projects/SyaqoRK6),[For-3] (https://alpha.editor.p5js.org/projects/ryRVLnKp)
   * Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/BJhl82c6)
-* Elizabeth White All sketches can be found in my [blog post](http://www.elizabethwhiteitp.com/) (https://alpha.editor.p5js.org/projects/HyAAZ4Vp)[My sister, Rachelle] (https://alpha.editor.p5js.org/full/SJuJcbQa)
+* Elizabeth White All sketches can be found in my [blog post](http://www.elizabethwhiteitp.com/) 
  * Alex Fast [Baseball Game] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [Dan'oT.V!] (https://alpha.editor.p5js.org/projects/SyTF26Fa)
 
 
