@@ -196,3 +196,4 @@ experience. Things to try:
 
 * Add a link to your blog post and sketch here.
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/28/transparency-slider/), [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
+* Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
