@@ -104,7 +104,8 @@ function draw() {
  * Jina Jung [Blog Post](http://www.jinajungitp.com/category/com/),  [Top-bottom-1](https://alpha.editor.p5js.org/projects/rJ5kJ0Fp), [Ball-2](https://alpha.editor.p5js.org/projects/SyaqoRK6),[For-3] (https://alpha.editor.p5js.org/projects/ryRVLnKp)
  * Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/Sklzt569a)
  * Elizabeth White All sketches can be found in my [blog post](http://www.elizabethwhiteitp.com/) 
- * Alex Fast [Baseball Game] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [Dan'oT.V!] (https://alpha.editor.p5js.org/projects/SyTF26Fa)
+ * Alex Fast [Baseball Game] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [Dan'oT.V!] (https://alpha.editor.p5js.org/projects/SyTF26Fa)   
+ * Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HydoYCcp) 
 
 
 ***
