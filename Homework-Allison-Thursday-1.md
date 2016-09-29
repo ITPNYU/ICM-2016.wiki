@@ -187,6 +187,8 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Lindsey Piscitell [Blog] (http://www.lindseypiscitell.com/category/icm/), [Kitty Has A Nightmare] (https://alpha.editor.p5js.org/projects/rkHlu--p)
 
+* Grau Puche [Blog] (http://www.graupuche.info/blog/blog5_nsd2.html), [NSDv2] (https://alpha.editor.p5js.org/projects/H1YoORYT)
+
 ## Week 3
 
 ### Review
