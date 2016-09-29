@@ -113,6 +113,9 @@ function draw() {
 * Kenzo Nakamura [Blog Post](http://www.mxkznk.com/2016/09/29/do-you-even-nest-broe-week-4/)
 
 
+*For anyone having issues with the p5.js editor sign up for a codepen account and fork this pen. (p5.js Editor CodePen)[http://codepen.io/sharifh/pen/LRxBjd]
+
+
 ***
 
 ## Week 2
