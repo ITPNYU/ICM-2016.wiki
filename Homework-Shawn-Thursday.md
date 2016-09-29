@@ -50,6 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Danni and Akmyrat -- [Cubes](https://alpha.editor.p5js.org/projects/BJlY5otp)
 * Alejandro and Nitish -- [crazy circles] (https://alpha.editor.p5js.org/projects/r1sMMhY6)
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/full/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT)
+* Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa)
 
 ## Week 2
 
