@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Dorothy, Yanlin
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
   * Grant, Mint
-  * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6)
+  * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties)
   * Haley, Eric
   * Roxanne, Ishaan
   
