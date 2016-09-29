@@ -195,6 +195,7 @@ experience. Things to try:
 * Kripchak: Why can't we declare variable "bgcol" as a 3 item array using color() at the top of our code, but we can in setup? (+1 for Nate)
 * Kripchak: How do I create a new text line in GitHub without making a bullet??
 * Dols: In the slider example, what is the pint of offsetX()?
+* Dols: If using a for loop, how do you control the translate/scale/rotate functions?
 
 
 ### Links
