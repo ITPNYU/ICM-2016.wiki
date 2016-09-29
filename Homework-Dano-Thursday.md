@@ -110,6 +110,7 @@ function draw() {
  * Shelley Hu [A Project for Practice AKA I did not spend enough time on this :( ](https://alpha.editor.p5js.org/projects/ByCJLlcT)
 * Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
 * Oriana Neidecker [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp), [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
+* Kenzo Nakamura [Blog Post](http://www.mxkznk.com/2016/09/29/do-you-even-nest-broe-week-4/)
 
 
 ***
