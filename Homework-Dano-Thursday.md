@@ -107,6 +107,7 @@ function draw() {
  * Alex Fast [Blog] (http://www.alexfast.net/2016/09/29/my-first-baseball-game/) AND[Baseball Game] (https://alpha.editor.p5js.org/projects/B1sxMW5a) and [Dan'oT.V!] (https://alpha.editor.p5js.org/projects/SyTF26Fa) and [unsuccessful sketch three] (https://alpha.editor.p5js.org/projects/HkVFAM9a)
  * Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HydoYCcp) 
  * Jixuan Sun [Sketch1](https://alpha.editor.p5js.org/projects/SylU8h8T),[Sketch2](https://alpha.editor.p5js.org/projects/SkoaWp8p),[Sketch3](https://alpha.editor.p5js.org/projects/SJxQWJva),[Sketch4](https://alpha.editor.p5js.org/projects/ryzxyem6),[Sketch5](https://alpha.editor.p5js.org/projects/rkKnW1ip)
+ * Shelley Hu [A Project for Practice AKA I did not spend enough time on this :( ](https://alpha.editor.p5js.org/projects/ByCJLlcT)
 
 
 ***
