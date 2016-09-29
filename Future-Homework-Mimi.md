@@ -41,8 +41,6 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
 - Why would I use var x in my for loop versus var col?
-
-#### Add your homework here
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
