@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  - Ariana and Tong - http://www.arianavassilopoulou.com/2016/09/29/week-3/ https://alpha.editor.p5js.org/projects/BkBRdoST
   - rushali, miao - [alpha](https://alpha.editor.p5js.org/projects/HJSqOhtp)
   - cris, stephanie -- Cris: [Loom](http://itp.3laab.com/2016/09/28/loom/), [Digital Loom](http://alpha.editor.p5js.org/projects/HJLopXwT) and Steph: [Blog Post](http://anotheridea.co/2016/09/28/sketch-03-an-animated-loom/), [Loom Sketch](https://alpha.editor.p5js.org/projects/SJxJto8p)-- we made two codes based on the same idea.
-  - annie, lin (https://alpha.editor.p5js.org/projects/H17Vmzup)
+  - annie, lin [Annie and Lin](https://alpha.editor.p5js.org/projects/H17Vmzup)
   - ellen, shivanku-- [link](https://alpha.editor.p5js.org/projects/Sk1osyqa)
   - sebastian, diana -- [Points and particles](https://alpha.editor.p5js.org/full/rk_QI6Ia), [Sketch] (https://alpha.editor.p5js.org/projects/rk_QI6Ia)
 
