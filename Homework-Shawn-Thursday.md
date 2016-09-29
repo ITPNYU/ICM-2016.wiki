@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alejandro and Nitish -- [crazy circles] (https://alpha.editor.p5js.org/projects/r1sMMhY6)
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/full/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT) [Jesal's Gears of War] (https://alpha.editor.p5js.org/projects/rJjSDcFp)
 * Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa)
-* Scott and Marco -- [Our Stained Glass] (https://alpha.editor.p5js.org/projects/BkXUo99T), [Scott's Blog Post] (http://www.electricsleep.net/icm)
+* Scott and Marco -- [Our Stained Glass] (https://alpha.editor.p5js.org/projects/BkXUo99T), [Scott's Blog Post] (http://www.electricsleep.net/icm) (http://alpha.editor.p5js.org/projects/HJ4q53Fa)
 * Ahmad and Swapna -- [rectangles and circles modern art] https://alpha.editor.p5js.org/projects/ryVrj__6 
 
 0. REVIEW - If you haven't already...
