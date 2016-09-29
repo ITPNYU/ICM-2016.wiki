@@ -196,6 +196,8 @@ experience. Things to try:
 * Kripchak: How do I create a new text line in GitHub without making a bullet??
 * Dols: In the slider example, what is the pint of offsetX()?
 * Dols: If using a for loop, how do you control the translate/scale/rotate functions?
+* Dimos: Backgrounds overlapping ? solution ? 
+* David: How do we figure out the location of a button if the button is constantly moving on screen?
 
 
 ### Links
@@ -208,3 +210,4 @@ experience. Things to try:
 * Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
 * Nanou Dimachki -- [blog] (http://www.nanoud.com/?p=185&preview=true), [red] (https://alpha.editor.p5js.org/projects/SkaN1Wda)
 * Yuhan-- [Triangle](https://alpha.editor.p5js.org/projects/HJCWTR5p)
+* Dimos and David -- [Moving Mountain] (https://alpha.editor.p5js.org/projects/B1Sr8kjT)
