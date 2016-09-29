@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Katie, Yun -- [Star Treck Blog] (http://www.katattakacs.com/itp/2016/09/29/star-treck-when-yun-and-katie-work-together/), [StarScreenSaverWithYun p5.js](https://alpha.editor.p5js.org/projects/S1d-DJ5T), [Star Treck Fractal Blog] (http://www.seetheunseen.xyz/2016/09/29/icm-enexpected-fractal-code-2-working-with-katie/), [StarTreckFractalwithKatie] (https://alpha.editor.p5js.org/projects/S1jw8y5T)
   * Dorothy, Yanlin
   * Or, Jade [Flow](https://juniorxsound.github.io/Flow/)
-  * Grant, Mint
+  * Grant, Mint [Grant's Blog] (http://www.grantalanhenry.com/2016/09/29/are-you-ready-for-some-football/), [Mint's Blog] ( ), [Are You Ready for Some Football?] (https://alpha.editor.p5js.org/projects/SJdVWTcT)
   * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties)
   * Haley, Eric
   * Roxanne, Ishaan
