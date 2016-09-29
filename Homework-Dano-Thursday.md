@@ -99,11 +99,11 @@ function draw() {
 
 
 #### Homework Links
-  * Kar Rosen [Blog Post](http://www.karrosen.com/2016/09/25/icm-week-three/), ["March" Animation](https://alpha.editor.p5js.org/projects/BkoczhZa), [ICM Challenges](https://alpha.editor.p5js.org/projects/SJuBYRGp), [Final Filmstrip with For Loops](https://alpha.editor.p5js.org/projects/HJuVc2Ha)
-  * Sharif Hadidi [Blog Post](http://sharifhadidi.tumblr.com/post/151074437768/javascript-memory-game), [Memory Game](http://puppymatch.bitballoon.com/)
-  * Jina Jung [Blog Post](http://www.jinajungitp.com/category/com/),  [Top-bottom-1](https://alpha.editor.p5js.org/projects/rJ5kJ0Fp), [Ball-2](https://alpha.editor.p5js.org/projects/SyaqoRK6),[For-3] (https://alpha.editor.p5js.org/projects/ryRVLnKp)
-  * Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/Sklzt569a)
-* Elizabeth White All sketches can be found in my [blog post](http://www.elizabethwhiteitp.com/) 
+ * Kar Rosen [Blog Post](http://www.karrosen.com/2016/09/25/icm-week-three/), ["March" Animation](https://alpha.editor.p5js.org/projects/BkoczhZa), [ICM Challenges](https://alpha.editor.p5js.org/projects/SJuBYRGp), [Final Filmstrip with For Loops](https://alpha.editor.p5js.org/projects/HJuVc2Ha)
+ * Sharif Hadidi [Blog Post](http://sharifhadidi.tumblr.com/post/151074437768/javascript-memory-game), [Memory Game](http://puppymatch.bitballoon.com/)
+ * Jina Jung [Blog Post](http://www.jinajungitp.com/category/com/),  [Top-bottom-1](https://alpha.editor.p5js.org/projects/rJ5kJ0Fp), [Ball-2](https://alpha.editor.p5js.org/projects/SyaqoRK6),[For-3] (https://alpha.editor.p5js.org/projects/ryRVLnKp)
+ * Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/Sklzt569a)
+ * Elizabeth White All sketches can be found in my [blog post](http://www.elizabethwhiteitp.com/) 
  * Alex Fast [Baseball Game] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [Dan'oT.V!] (https://alpha.editor.p5js.org/projects/SyTF26Fa)
 
 
