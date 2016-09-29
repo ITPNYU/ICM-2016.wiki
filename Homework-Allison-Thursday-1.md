@@ -286,7 +286,7 @@ experience. Things to try:
 
 * Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
 
-* Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/)
+* Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/), [Chris' Blog Post] (http://www.chrissyelie.com/category/intro-to-computational-media/)
 
 * Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6), [Lindsey's Blog] (http://www.lindseydoes.com/2016/09/29/buttons-on-buttons/) 
 
