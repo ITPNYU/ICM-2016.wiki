@@ -1,6 +1,6 @@
 ## Week 5
 1. TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1HAyolFZyIMZaxZp6YDtqNBZ3BuFlf5Quj2F-r0GtwV4/edit?usp=sharing)
+   - Complete the [Quiz](https://docs.google.com/document/d/17gw6v2rpDd9xKfxWxJOCpsaE52O2Ok5yMOvesQ3wRvY/edit?usp=sharing)
 
 2. DO: 
    - Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
