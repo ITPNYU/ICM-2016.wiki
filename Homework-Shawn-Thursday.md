@@ -53,9 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa)
 * Scott and Marco -- [Our Stained Glass] (https://alpha.editor.p5js.org/projects/BkXUo99T), [Scott's Blog Post] (http://www.electricsleep.net/icm)
 * Ahmad and Swapna -- [rectangles and circles modern art] https://alpha.editor.p5js.org/projects/ryVrj__6 
-
-## Week 2
-
+*Marco --[Nice Surprise] (http://alpha.editor.p5js.org/full/HJ4q53Fa)
 0. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
