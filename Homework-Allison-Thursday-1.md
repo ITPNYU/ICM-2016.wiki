@@ -288,7 +288,7 @@ experience. Things to try:
 
 * Yueping Wang and Pilar Gomez - [Bauhaus Patterns] (https://alpha.editor.p5js.org/projects/SJmA92r6);[Pilar's post](http://pilargomezruiz.com/2016/09/29/first-collaborative-project-at-icm-bauhaus-pattern/);
 
-* Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);
+* Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);[Grau's post] (http://www.graupuche.info/blog/blog9_team.html);
 
 * Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/), [Chris' Blog Post] (http://www.chrissyelie.com/category/intro-to-computational-media/)
 
