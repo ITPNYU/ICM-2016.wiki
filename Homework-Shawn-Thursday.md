@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * your question here
+   * I've been having difficulty make "strokeWeight" affect certain drawings. And I'm not sure how to make certain drawings exclusively do different things. It seems like with the way i've been coding, the instructions are being applied to everything. - Ari
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
