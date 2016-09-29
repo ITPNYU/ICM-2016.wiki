@@ -202,3 +202,4 @@ experience. Things to try:
 * Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
 * Chester Dols + Dani Kim -- [Blog](http://www.chesterdols.com/2016/09/29/slider-grid-algorithm/), [GridyGridGrid](https://alpha.editor.p5js.org/projects/ry-kBycp)
 * Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
+* Nanou Dimachki -- [blog] (http://www.nanoud.com/?p=185&preview=true), [red] (https://alpha.editor.p5js.org/projects/SkaN1Wda)
