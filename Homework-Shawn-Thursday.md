@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jinhee and Jaycee -- [Jinhee's Blog](http://www.jinheeahn.com/category/icm/)--[Jaycee's Blog](http://www.holmesjaycee.com/2016/09/26/icm-algorithmic-design/)--[Stripes](https://alpha.editor.p5js.org/projects/H1bDJfw6)
 * Danni and Akmyrat -- [Cubes](https://alpha.editor.p5js.org/projects/BJlY5otp)
 * Alejandro and Nitish -- [crazy circles] (https://alpha.editor.p5js.org/projects/r1sMMhY6)
-* Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/full/HkgDlBOp) // [Ari's blog] (http://www.ariciano.com/introduction-to-computational-media/2016/9/28/create-a-button-with-a-partner-create-an-algorithmic-design-combine-the-two) & [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT)
+* Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/full/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT)
 
 ## Week 2
 
