@@ -275,7 +275,6 @@ experience. Things to try:
 
 * Jacquelyn Zen & Chris Hall - Is it possible to manipulate the individual elements within for loops?
 
-*Pilar Gómez- 
 
 ### Links
 
