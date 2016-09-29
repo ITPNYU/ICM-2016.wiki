@@ -193,6 +193,7 @@ experience. Things to try:
 * Put your questions here.
 * Kripchak: The editor keeps suggesting that we change the "true" check from "==" to "===", por que?
 * Kripchak: Why can't we declare variable "bgcol" as a 3 item array using color() at the top of our code, but we can in setup?
+* Kripchak: How do I create a new text line in GitHub without making a bullet??
 
 ### Links
 
