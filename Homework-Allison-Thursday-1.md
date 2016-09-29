@@ -294,7 +294,7 @@ experience. Things to try:
 
 * Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6), [Lindsey's Blog] (http://www.lindseydoes.com/2016/09/29/buttons-on-buttons/) 
 
-* Lindsey Piscitell & Dominic Barrett - [Mouse Cheese Trap] (https://alpha.editor.p5js.org/projects/HyymhZqT) , [Dominic's Blog Post] (http://www.dominicbarrett.com/itpblog/?p=83)
+* Lindsey Piscitell & Dominic Barrett - [Mouse Cheese Trap] (https://alpha.editor.p5js.org/projects/HyymhZqT) , [Dominic's Blog Post] (http://www.dominicbarrett.com/itpblog/?p=83)[Lindsey's Blog Post] ( http://www.lindseypiscitell.com/2016/09/29/icm-interactive-artwork/)
 
 * Siman Li & Mona Kim - [Clocks] (https://alpha.editor.p5js.org/projects/Sk-_-gq6) , [Siman's Blog Post] (http://www.simanly.com/2016/09/29/class-3-clocks/)
 
