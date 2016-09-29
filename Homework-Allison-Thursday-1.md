@@ -275,6 +275,8 @@ experience. Things to try:
 
 * Jacquelyn Zen & Chris Hall - Is it possible to manipulate the individual elements within for loops?
 
+* Laura Kerry & Lindsey Daniels - Is there a way to reference each elements in a loop after it has been drawn, even though the loop has continued on?
+
 
 ### Links
 
