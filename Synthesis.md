@@ -9,9 +9,9 @@
 
 The focus for today is a design challenge: **Physical Variable**.
 
-Create an experience using p5 that responds to a single physical interaction.  Think creatively about your physical interaction -- is there a switch, a sensor, attached to your body, invisible?  
+Create an experience using p5 that responds to a single physical interaction.  Think creatively about your physical interaction -- is it a switch, a sensor, attached to your body, invisible?  
 
-For the project you can create something new or build off of a previous sketch you or your partner made.  Take one variable in a sketch and control it with a physical sensor.
+You can create something new or build off of a previous sketch you or your partner made.  The approach we suggest is to take a single variable in the sketch and control its value with a physical sensor.
 
 You are randomly assigned a partner and should work together on this challenge (list below is not final, still testing the randomizer): 
 
@@ -20,10 +20,8 @@ You are randomly assigned a partner and should work together on this challenge (
 ## Get the Examples Working, 11:30am - 12:15pm
 
 1. Download [P5 Serial Control](https://github.com/vanevery/p5.serialcontrol/releases).  This application serves as a bridge between your arduino and your p5 sketch.
-
-2. Open the following example and get it running.  (You can "duplicate" it in the p5 editor to save it into your account.)   Make sure the editor is using **http** and not **https**. 
-
-* Example Coming Soon
+2. Open the following example, connect your arduino, and get it running.  (You can "duplicate" it in the p5 editor to save it into your account.)   Make sure the editor is using **http** and not **https**. 
+   * Example Coming Soon
 
 ## 12:15 Pizza!
 
