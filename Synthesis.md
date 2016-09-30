@@ -13,7 +13,7 @@ The focus for today is a design challenge: Create an experience in the browser u
 
 You are randomly assigned a partner and should work together on this challenge: 
 
-### Partners and Room Assignments -- COMING SOON
+### [Partners and Room Assignments](http://shiffman.github.io/randomizer/groups/?id=ljNsIAAQH7&seed=6)
 
 ## Build the Project, 11:30am - 1:15pm (w/ a break for pizza!)
 
