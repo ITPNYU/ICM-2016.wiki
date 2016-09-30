@@ -178,7 +178,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Shiffman -- [documentation](), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ishaan Chaudhary -- [documentation](http://ishaanchaudhary.com/category/itp-fall-2016/icm/), [zoog](https://alpha.editor.p5js.org/projects/HkYhLgrh)
 * Eric Wenqi Li -- [documentation](http://www.wenqili.com/blog/category/icm/), [Full Moon Portrait](https://alpha.editor.p5js.org/projects/B1TYWuw3)
-* Or Fleisher -- [documentation](http://itp.orfleisher.com/2016/09/14/icm-lesson1/), [SONIFY] (https://juniorxsound.github.io/sonify/)
+* Or Fleisher -- [documentation](http://itp.orfleisher.com/2016/09/14/icm-lesson1/), [Modo] (https://juniorxsound.github.io/Modo/)
 * Katie Takacs -- [documentation] (http://www.katattakacs.com/itp/2016/09/15/icm-and-self-portraits-week-1/), [Portrait] (https://alpha.editor.p5js.org/projects/B1f3-FP2)
 * Hayeon(Hayley)Hwang -- [documentation] (http://www.hhayley.com/2016/09/15/icm/), [My (Hair) Portrait] (https://alpha.editor.p5js.org/projects/ByhyLjw3)
 * Dorothy Lam; ZiHong -- [documentation] (http://www.dorothylamzihong.com/single-post/2016/09/15/Drawing-in-P5js-Life-as-Computation), [self-portrait] (https://alpha.editor.p5js.org/projects/BkylEGu3)
