@@ -36,7 +36,7 @@ Make your own "physical variable" experience.  You can divide the project into t
 If you are adapting a previous sketch made in the p5 editor, you'll need to upload [p5.serialport.js](https://raw.githubusercontent.com/vanevery/p5.serialport/master/lib/p5.serialport.js) to your sketch as well as add the following line to the `index.html` file.
 
 ```html
-<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.2/p5.min.js"></script>
+<script src="p5.serialport.js"></script>
 ```
 
 ## 1:45pm - 2:00pm
