@@ -33,6 +33,13 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
+#### Questions ([example questions](Example-Questions))
+   * your question
+
+#### Homework Links
+  * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+
 # Week 3
 
 #### Assignment
