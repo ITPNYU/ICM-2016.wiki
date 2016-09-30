@@ -8,7 +8,10 @@
 ## Introduction, 11am - 11:30am
 
 The focus for today is a design challenge: **Physical Variable**.
-Create an experience using p5 that responds to a single interaction -- the press of a button.  Think creatively about your button -- is it a switch, a sensor, attached to your body, invisible?  For the project you can create something new or build off of a previous sketch you or your partner made.  Take one variable that is part of your sketch and control it with a physical sensor.
+
+Create an experience using p5 that responds to a single physical interaction.  Think creatively about your physical interaction -- is there a switch, a sensor, attached to your body, invisible?  
+
+For the project you can create something new or build off of a previous sketch you or your partner made.  Take one variable in a sketch and control it with a physical sensor.
 
 You are randomly assigned a partner and should work together on this challenge (list below is not final, still testing the randomizer): 
 
@@ -20,8 +23,7 @@ You are randomly assigned a partner and should work together on this challenge (
 
 2. Open the following example and get it running.  (You can "duplicate" it in the p5 editor to save it into your account.)   Make sure the editor is using **http** and not **https**. 
 
-* Analog Sensor p5 and Arduino code -- coming soon
-* Digital Switch p5 and Arduino code -- coming soon
+* Example Coming Soon
 
 ## 12:15 Pizza!
 
@@ -30,6 +32,12 @@ You are randomly assigned a partner and should work together on this challenge (
 ## 12:45 - 1:45pm 
 
 Make your own "physical variable" experience.  You can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.
+
+If you are adapting a previous sketch made in the p5 editor, you'll need to upload [p5.serialport.js](https://raw.githubusercontent.com/vanevery/p5.serialport/master/lib/p5.serialport.js) to your sketch as well as add the following line to the `index.html` file.
+
+```html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.2/p5.min.js"></script>
+```
 
 ## 1:45pm - 2:00pm
 
