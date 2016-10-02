@@ -26,13 +26,13 @@ You are randomly assigned a partner and should work together on this challenge (
    * [p5.js code for reading digital value](http://alpha.editor.p5js.org/projects/Bk1eBI2a).  Works with DigitalReadSerial Arduino sketch, found in the Arduino IDE, File menu, Examples -> Basics —> DigitalReadSerial. Push a button, ball appears or disappears.
 
 
-## 12:15 Pizza!
+## 12:15 Pizza
 
-1. Take a break for pizza
+Take a break and eat!
 
-## 12:45 - 1:45pm 
+## 12:45 - 1:45pm. Make your own "physical variable" sketch.
 
-Make your own "physical variable" experience.  You can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.
+You can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.  You can create something new or build off of a previous sketch you or your partner made.  The approach we suggest is to take a single variable in the sketch and control its value with a physical sensor.
 
 If you are adapting a previous sketch made in the p5 editor, you'll need to upload [p5.serialport.js](https://raw.githubusercontent.com/vanevery/p5.serialport/master/lib/p5.serialport.js) to your sketch as well as add the following line to the `index.html` file.
 
