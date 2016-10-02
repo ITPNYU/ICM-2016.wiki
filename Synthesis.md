@@ -19,9 +19,12 @@ You are randomly assigned a partner and should work together on this challenge (
 
 ## Get the Examples Working, 11:30am - 12:15pm
 
-1. Download [P5 Serial Control](https://github.com/vanevery/p5.serialcontrol/releases).  This application serves as a bridge between your arduino and your p5 sketch.
+1. Download the [P5 Serial Control](https://github.com/vanevery/p5.serialcontrol/releases) application.  This application serves as a bridge between your arduino and your p5 sketch.
+
 2. Open the following example, connect your arduino, and get it running.  (You can "duplicate" it in the p5 editor to save it into your account.)   Make sure the editor is using **http** and not **https**. 
-   * Example Coming Soon
+   * [p5.js code for reading analog value](http://alpha.editor.p5js.org/projects/BJidS43T) --  works with AnalogReadSerial Arduino sketch, found in the Arduino IDE, File menu, Examples-> Basics —> AnalogReadSerial. Turn a potentiometer from 0 - 1023, the ball moves from 0-255 on the screen.
+   * [p5.js code for reading digital value](http://alpha.editor.p5js.org/projects/Bk1eBI2a) -- works with the DigitalReadSerial Arduino sketch, found in the Arduino IDE, File menu, Examples-> Basics —> DigitalReadSerial. Push a button, ball appears or disappears.
+
 
 ## 12:15 Pizza!
 
