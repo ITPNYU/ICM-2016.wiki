@@ -44,6 +44,3 @@ If you are adapting a previous sketch made in the p5 editor, you'll need to uplo
 
 User test the project with your neighbor.  Document your work with some photos and a short video.  You should include a discussion of Synthesis on your ICM blog post for this week's homework.
 
-Set up your project in your [room assignment].  For the first half hour, one of you will present your project and the other will float around other rooms and the lounge trying out other projects for 1-2 minutes each.  For the second half hour, you will switch.
-
-
