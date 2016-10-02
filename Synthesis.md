@@ -25,6 +25,23 @@ You are randomly assigned a partner and should work together on this challenge (
    * [p5.js code for reading analog value](http://alpha.editor.p5js.org/projects/BJidS43T).  Works with AnalogReadSerial Arduino sketch, found in the Arduino IDE, File menu, Examples-> Basics —> AnalogReadSerial. Turn a potentiometer from 0 - 1023, the ball moves from 0-255 on the screen.
    * [p5.js code for reading digital value](http://alpha.editor.p5js.org/projects/Bk1eBI2a).  Works with DigitalReadSerial Arduino sketch, found in the Arduino IDE, File menu, Examples -> Basics —> DigitalReadSerial. Push a button, ball appears or disappears.
 
+You might notice the above examples use a new concept called a "callback."  This is a concept we will examine in detail next week in ICM while looking at "DOM manipulation."  A quick explanation for how this relates to serial communication is as follows:
+
+There is an "event" each time your p5 sketch receives data from the serial port.  You get to decide what function is executed for that event.  In the case of the examples, that function is `serialEvent()`.
+
+```javascript
+// When there is data, run serialEvent  
+serial.on('data', serialEvent);
+```
+
+The above line of code then requires you write a function called `serialEvent()` to handle the data.
+
+```javascript
+function serialEvent() {
+  // Your code for reading the data goes here.
+}
+```
+
 
 ## 12:15 Pizza
 
