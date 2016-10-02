@@ -51,7 +51,11 @@ Take a break and eat!
 
 You can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.  You can create something new or build off of a previous sketch you or your partner made.  The approach we suggest is to take a single variable in the sketch and control its value with a physical sensor.
 
-If you are adapting a previous sketch made in the p5 editor, you'll need to upload [p5.serialport.js](https://raw.githubusercontent.com/vanevery/p5.serialport/master/lib/p5.serialport.js) to your sketch as well as add the following line to the `index.html` file.
+If you are adapting a previous sketch made in the p5 editor, you'll need to upload [p5.serialport.js](https://raw.githubusercontent.com/vanevery/p5.serialport/master/lib/p5.serialport.js) to your sketch as follows:
+
+!image to go here
+
+As well as add the following line to the `index.html` file.
 
 ```html
 <script src="p5.serialport.js"></script>
