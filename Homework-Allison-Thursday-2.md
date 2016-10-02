@@ -265,3 +265,4 @@ Add your questions here.
 ### Links
 
 Link to your homework assignments here.
+* Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
