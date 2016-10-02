@@ -19,7 +19,7 @@ You are randomly assigned a partner and should work together on this challenge (
 
 (If you cannot find your partner, come to the front of the lounge and we'll find you one.)
 
-## Get the Examples Working, 11:30am - 12:15pm
+## 11:30am - 12:15pm: Get the Examples Working
 
 1. Download the [P5 Serial Control](https://github.com/vanevery/p5.serialcontrol/releases) application.  This application serves as a bridge between your arduino and your p5 sketch.  For it to run you'll on a mac you either need to have "allow apps downloaded from anywhere" enabled or cntrl-click to open. [More info on apple's help pages](https://support.apple.com/kb/PH21769?locale=en_US).
 
