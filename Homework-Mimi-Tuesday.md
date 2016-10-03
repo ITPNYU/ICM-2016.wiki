@@ -189,4 +189,4 @@ http://www.samanthaschulman.com/2016/09/19/icm-week-2/)
 * Yihan -- [ICM_W1](http://www.yiiihan.com/itp/2016/09/12/week-1-assignment/), [Monster In the Wind](https://alpha.editor.p5js.org/full/BJVE_Nbh)
 * Nouf -- [Week 1](http://www.noufaljo.com/?p=5), [BlueWhale] (https://alpha.editor.p5js.org/projects/H1CeveH2)
 * Paula Leonvendagar -- [Sam and Stella] (http://www.paulaleonvendagar.com/2016/09/13/new-friends/), [Sam & Stella] (https://alpha.editor.p5js.org/projects/Hk2sfWHh. And my blog posts: http://www.paulaleonvendagar.com/category/introduction-to-computational-media/
-* SeungHwan(Sean)Kim -- [Genie Sean] (www.theseankim.com)
+* SeungHwan(Sean)Kim -- (http://www.theseankim.com/2016/09/20/week1/)
