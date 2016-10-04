@@ -48,8 +48,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Alex -- [week4code] (http://alpha.editor.p5js.org/projects/H1ffaBZR) - probably need to open this in desktop    editor [blog] (http://www.alexzimmer.com/itp/icm/w4)
 *Paula Leonvendagar- [Thomas himself. Creating Functions.] http://www.paulaleonvendagar.com/2016/10/04/thomas-himself-creating-functions/ (https://alpha.editor.p5js.org/projects/r1wE1Tl0).
    * Ziyu -- [Blog - Gradients](http://www.ziyuhe.info/icm/2016/10/3/class-004)
-   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Dizzy Triangle (
-https://alpha.editor.p5js.org/projects/SkK1Zqg0)]
+   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Dizzy Triangle] (
+https://alpha.editor.p5js.org/projects/SkK1Zqg0)
 
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
