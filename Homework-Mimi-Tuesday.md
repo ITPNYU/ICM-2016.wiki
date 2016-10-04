@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 - Contribute your question here!
    * Is it possible to iterate or move an object slower while generating part of its movement randomly?
+* I would like to understand better the easing function.
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
