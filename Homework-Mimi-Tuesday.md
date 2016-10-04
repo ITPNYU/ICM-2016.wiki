@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nouf Aljowaysir [Object == Diamond;](http://www.noufaljo.com/?cat=5), [Week4_Final](https://alpha.editor.p5js.org/projects/rJS0oagC) -- you need to open code in p5 desktop editor. Web will not support it
    * Yihan-- [W4_ICM](https://alpha.editor.p5js.org/projects/SyigJl-C)
    * Yuqiao -[ICM week_4](http://www.yuqiaoq.com/2016/10/04/icm-week_4/),[galaxy](https://alpha.editor.p5js.org/projects/rkc6LNZ0)
-   * Sean Kim-- [ICM WEEK4] - In Progress 
+   * Sean Kim-- [ICM WEEK4] (http://www.theseankim.com/2016/10/04/icm-week4-hw)[pin ball]
    * Dong Chan Kim -- [week4](https://alpha.editor.p5js.org/projects/SyWdBH-0)
 
 ## Week 3
