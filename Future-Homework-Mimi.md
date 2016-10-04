@@ -36,6 +36,8 @@ function draw() {
 
 4. Examples
    - In Class:
+      * [Samantha's Butterflies Rewrite](http://alpha.editor.p5js.org/projects/BkMNBF-A)
+      * [Array of Bouncing Balls](http://alpha.editor.p5js.org/projects/ByszOYZ0)
    - [Video Examples for 7.1-7.14](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
