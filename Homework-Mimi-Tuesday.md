@@ -36,6 +36,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Younho Lee - [[ICM_W4] Re-organizing the code with function](http://iunolee.cafe24.com/2016/10/03/icm_w4-re-organizing-the-code-with-function/), [Color rotation] (http://alpha.editor.p5js.org/projects/rkhAHtgA)
    * Luqian Chen - [Week4](http://alpha.editor.p5js.org/projects/S1aafcxA)-
    * Samantha Schulman - [Butterflies](https://alpha.editor.p5js.org/projects/rJfWqsxC)
+   * Chloe Gao - [Week4] (http://itp.cgao.me/itp/icm/2016/10/03/ICM-week4.html), [Candy balloon] (https://alpha.editor.p5js.org/projects/rJnqmHgC)
+
 
 
 ## Week 3
