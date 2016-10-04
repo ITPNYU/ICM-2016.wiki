@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan-- [W4_ICM](https://alpha.editor.p5js.org/projects/SyigJl-C)
    * Yuqiao -[ICM week_4](http://www.yuqiaoq.com/2016/10/04/icm-week_4/),[galaxy](https://alpha.editor.p5js.org/projects/rkc6LNZ0)
    * Sean Kim-- [ICM WEEK4] - In Progress 
-   * Dong Chan Kim -- [[week4]](https://alpha.editor.p5js.org/projects/SyWdBH-0)
+   * Dong Chan Kim -- [week4](https://alpha.editor.p5js.org/projects/SyWdBH-0)
 
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
