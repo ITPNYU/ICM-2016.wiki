@@ -355,3 +355,5 @@ Add your questions here.
 ### Links
 
 Link to your homework assignments here.
+
+* Jeff Park - [Burger munch] (https://alpha.editor.p5js.org/projects/HkrDjTAp), [Blog post] (http://www.jeff-park.com/2016/10/04/making-a-game-with-functions/)
