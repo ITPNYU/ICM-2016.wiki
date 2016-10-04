@@ -40,8 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Chloe Gao - [Week4] (http://itp.cgao.me/itp/icm/2016/10/03/ICM-week4.html), [Candy balloon] (https://alpha.editor.p5js.org/projects/rJnqmHgC)
    * Tiri Kananuruk [icm week 4: SAY MA NAME](http://xxx.tiri.xxx/say-ma-name/) , [SAY MY NAME](https://alpha.editor.p5js.org/projects/H1Rxy5xC)
    * Nouf Aljowaysir [Object == Diamond;](http://www.noufaljo.com/?cat=5), [Week4_Final](https://alpha.editor.p5js.org/projects/rJS0oagC) -- you need to open code in p5 desktop editor. Web will not support it
-
-
+   * Yihan-- [W4_ICM](https://alpha.editor.p5js.org/projects/SyigJl-C)
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
 
