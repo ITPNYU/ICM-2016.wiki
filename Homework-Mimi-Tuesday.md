@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Younho Lee - [[ICM_W4] Re-organizing the code with function](http://iunolee.cafe24.com/2016/10/03/icm_w4-re-organizing-the-code-with-function/), [Color rotation] (http://alpha.editor.p5js.org/projects/rkhAHtgA)
 
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
