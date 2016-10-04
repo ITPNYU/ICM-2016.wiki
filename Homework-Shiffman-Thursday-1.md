@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [implementing distance function example](https://alpha.editor.p5js.org/projects/HJgR7UcKa)
     - [recursion](https://alpha.editor.p5js.org/projects/Hyevi8ct6)
     - [bouncing ball object literal](https://alpha.editor.p5js.org/projects/HJlPnv9Ka)
-    - [bouncing ball constructor function](https://alpha.editor.p5js.org/projects/r15xwqt6)
+    - [bouncing ball constructor function](https://alpha.editor.p5js.org/projects/rJSKW4eA)
   - other
     - [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
