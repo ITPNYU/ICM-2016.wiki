@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Sean Kim-- [ICM WEEK4] (http://www.theseankim.com/2016/10/04/icm-week4-hw)[pin ball]
    * Dong Chan Kim -- [week4](https://alpha.editor.p5js.org/projects/SyWdBH-0)
    * Alex -- [week4code] (http://alpha.editor.p5js.org/projects/H1ffaBZR) - probably need to open this in desktop    editor [blog] (http://www.alexzimmer.com/itp/icm/w4)
+*Paula Leonvendagar- [Thomas himself. Creating Functions.] http://www.paulaleonvendagar.com/2016/10/04/thomas-himself-creating-functions/ (https://alpha.editor.p5js.org/projects/r1wE1Tl0).
 
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
