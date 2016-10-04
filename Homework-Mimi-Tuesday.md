@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Samantha Schulman - [Week 4 Blog](http://www.samanthaschulman.com/2016/10/04/week-4-functions/), [Butterflies](https://alpha.editor.p5js.org/projects/rJfWqsxC)
    * Chloe Gao - [Week4] (http://itp.cgao.me/itp/icm/2016/10/03/ICM-week4.html), [Candy balloon] (https://alpha.editor.p5js.org/projects/rJnqmHgC)
    * Tiri Kananuruk [icm week 4: SAY MA NAME](http://xxx.tiri.xxx/icm-week4-say-ma-name/) , [SAY MY NAME](https://alpha.editor.p5js.org/projects/H1Rxy5xC)
+   * Nouf Aljowaysir [Object == Diamond;](http://www.noufaljo.com/?cat=5), [Week4_Final](https://alpha.editor.p5js.org/projects/rJS0oagC) -- you need to open code in p5 desktop editor. Web will not support it
 
 
 ## Week 3
