@@ -1,6 +1,6 @@
 Cassie's office hours are held on Wednesdays, in the adjunct area by the resident's office, or if she is not there, in the resident's office. Walk ins also welcome. 
 
-## Wednesday, September 28, 2016
+## Wednesday, October 5, 2016
 add your name below
 * 11:00 AM - 11:30 AM:
 * 11:30 AM - 12:00 PM:
