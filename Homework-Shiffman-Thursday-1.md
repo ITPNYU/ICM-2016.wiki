@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
-   * your question
+   * What's the best way to have multiple sketches running on the same window?
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
