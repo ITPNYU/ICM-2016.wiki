@@ -1,14 +1,15 @@
 # Week 5
 
-1. Read / Watch
-  * [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
-  * Getting Started with p5.js chapters 10-11 also cover the same material.
-  * Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
-     * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-     * p5.dom section of Chapter 13 in Getting Started with P5.js
-     * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
-2. In your blog post this week, please include some thoughts on the synthesis workshop, what you liked or didn't like about it, and any documentation of what you made.
-3. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+###  Read / Watch
+* [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
+* Getting Started with p5.js chapters 10-11 also cover the same material.
+* Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
+   * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * p5.dom section of Chapter 13 in Getting Started with P5.js
+   * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+### Do
+1. In your blog post this week, please include some thoughts on the synthesis workshop, what you liked or didn't like about it, and any documentation of what you made.
+2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
    1. Make one single object with just variables.
    2. Put one or more functions in the object.
    3. Try manually making two objects.
@@ -31,5 +32,5 @@ function draw() {
   }
 }
 ```
-4. Example Code and Quiz
+### Example Code and Quiz
   * Coming soon
