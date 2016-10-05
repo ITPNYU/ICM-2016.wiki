@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * Example Question
+   * (Going from Dan's 6.4 video) Do you have to write "new Bubble" for every new constructor function object you draw?
 
 #### Homework Links
    1. My Name [My Project](http://)
