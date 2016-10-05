@@ -352,6 +352,8 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 
 Add your questions here.
 
+Working with objects, it seems like "this." gets used a lot. It seems repetitive, which Allison says should remind us of our inner "lazy programmer". Should we be using "this." frequently, or are there ways around it?
+
 ### Links
 
 Link to your homework assignments here.
