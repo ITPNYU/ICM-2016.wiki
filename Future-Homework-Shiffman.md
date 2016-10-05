@@ -31,5 +31,5 @@ function draw() {
   }
 }
 ```
-
-4. Examples
+4. Example Code and Quiz
+  * Coming soon
