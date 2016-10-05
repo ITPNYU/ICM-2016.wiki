@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * (Going from Dan's 6.4 video) Do you have to write "new Bubble" for every new constructor function object you draw?
 
 #### Homework Links
-   1. My Name [My Project](http://)
+   1. Roi Lev - [A Rat in New York](http://www.roilev.com/2016/09/22/a-rat-in-new-york/) and [the code](https://alpha.editor.p5js.org/projects/SyDzfWyA).
 
 # Week 3
 
