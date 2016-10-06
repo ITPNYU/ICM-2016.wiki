@@ -3,7 +3,7 @@
 * Friday, Oct 7th
 * 11am-2pm
 * Meet in the ITP Lounge
-* Bring your arduino!
+* Bring your arduino and any sensors or buttons you might have!
 
 ## Introduction, 11am - 11:30am
 
