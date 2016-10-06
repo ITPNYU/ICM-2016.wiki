@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * your question
    * If I want to make a lot of something, what are the benefits of making an object that contains a function v. a function that constructs objects?
+   * Is there a way to add .js file into the sketch.js file that I’m working on without having to download the file to my laptop then upload.
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
