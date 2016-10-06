@@ -390,3 +390,4 @@ Link to your homework assignments here.
 * Anne-Michelle Gallero - [clocks] (https://alpha.editor.p5js.org/projects/r1f7EJ4R), [blog] (http://www.a-m-gallero.com/2016/10/06/icm-session-4-functions/)
 
 * Pilar Gómez- [bouncing ball-rework with functions](https://alpha.editor.p5js.org/projects/HkGvlJ4A)
+* Chris Hall - [fire fox version 2] (https://alpha.editor.p5js.org/projects/SyJtrCmR0), [blog] (http://www.chrissyelie.com/2016/10/06/reworking-the-fire-fox/)
