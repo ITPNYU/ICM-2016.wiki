@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - annie [flower](https://alpha.editor.p5js.org/projects/Sy9PmrQC)
   - lin [flower (organize last week's code)](https://alpha.editor.p5js.org/projects/rk7QsMAa)
   - ellen [word game](https://alpha.editor.p5js.org/projects/Syg9Wecp)
-  - shivanku (https://alpha.editor.p5js.org/projects/S1nvVqTp)
+  - shivanku (https://alpha.editor.p5js.org/projects/BkMdBnrT)
   - sebastian [Color Gradients!!!!](http://www.adorevolution.com/itp?tag=icm)
   * diana [RevisedUndertheSea](https://alpha.editor.p5js.org/projects/rkE8cMmA)
 
