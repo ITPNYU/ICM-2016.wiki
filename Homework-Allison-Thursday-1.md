@@ -364,3 +364,5 @@ Link to your homework assignments here.
 * Jeff Park - [Burger munch] (https://alpha.editor.p5js.org/projects/HkrDjTAp), [Blog post] (http://www.jeff-park.com/2016/10/04/making-a-game-with-functions/)
 
 * Dominic Barrett - [Re-worked Circles and Lines sketch](http://alpha.editor.p5js.org/projects/rJw1Igja), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=101) 
+
+* Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [iPod](https://alpha.editor.p5js.org/projects/SyY272ga)
