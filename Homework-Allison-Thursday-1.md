@@ -365,6 +365,8 @@ Working with objects, it seems like "this." gets used a lot. It seems repetitive
 
 * Pilar- Can we try embedding an image to a sketch in class? I haven't been able to do this, and I have tried both loading from a local server and from a url :( 
 
+* Bryan - I'm having some trouble initializing arrays and objects as global variables. They only work if I declare them globally and then init them in setup().
+
 ### Links
 
 Link to your homework assignments here.
