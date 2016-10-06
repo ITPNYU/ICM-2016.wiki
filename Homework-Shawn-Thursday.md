@@ -38,6 +38,7 @@ Homework:
 * Nitish -- Spirals [documentation link;  ](http://www.nitishitp.com/icm#icmassignment4)[working(bad)code;](https://alpha.editor.p5js.org/projects/Sk0EdNL6) [broken(need help)code] (https://alpha.editor.p5js.org/projects/Bkz8vPX0)
 * Ari -- [New York Times] (http://alpha.editor.p5js.org/projects/ryCp3SQR)
 * Scott -- [Anthem] (https://alpha.editor.p5js.org/projects/ryYIZAG0), [documentation](http://www.electricsleep.net/icm/2016/10/6/week-5-anthem-objects-and-arrays)
+* Pan Pan -- [head data visualization] (https://alpha.editor.p5js.org/projects/ry1a-AQR)
 
 # Week 3
 
