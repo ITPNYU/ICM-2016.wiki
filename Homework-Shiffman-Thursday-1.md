@@ -104,7 +104,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - ariana, tong 
  - Ariana and Tong - http://www.arianavassilopoulou.com/2016/09/29/week-3/ https://alpha.editor.p5js.org/projects/BkBRdoST
   - rushali, miao - Rushali - [alpha](https://alpha.editor.p5js.org/projects/HJSqOhtp), Miao - [waving circle](https://alpha.editor.p5js.org/projects/Hy8om-w6) -- we have two versions of the same movements.
-  - cris, stephanie -- Cris: [Loom](http://itp.3laab.com/2016/09/28/loom/), [Digital Loom](3laab.com/digitalloom) and Steph: [Blog Post](http://anotheridea.co/2016/09/28/sketch-03-an-animated-loom/), [Loom Sketch](https://alpha.editor.p5js.org/projects/SJxJto8p)-- we made two codes based on the same idea.
+  - cris, stephanie -- Cris: [Loom](http://itp.3laab.com/2016/09/28/loom/), [Digital Loom](http://3laab.com/digitalloom) and Steph: [Blog Post](http://anotheridea.co/2016/09/28/sketch-03-an-animated-loom/), [Loom Sketch](https://alpha.editor.p5js.org/projects/SJxJto8p)-- we made two codes based on the same idea.
   - annie, lin [Annie and Lin](https://alpha.editor.p5js.org/projects/H17Vmzup)
   - ellen, shivanku-- [link](https://alpha.editor.p5js.org/projects/Sk1osyqa)
   - sebastian, diana -- [Points and particles](https://alpha.editor.p5js.org/full/rk_QI6Ia), [Sketch] (https://alpha.editor.p5js.org/projects/rJwiBW7a)
