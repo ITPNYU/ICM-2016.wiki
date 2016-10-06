@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - yuan [multiple monster](https://alpha.editor.p5js.org/projects/BJrXrN7C)
   - ariana - http://www.arianavassilopoulou.com/2016/10/05/week4/
   - tong [PONG with function](https://alpha.editor.p5js.org/projects/SkKjeVm0)
-  - rushali
+  - rushali code restructured from last week (https://alpha.editor.p5js.org/projects/HJ5DpCQ0)
   * miao [mesmerizing code](https://alpha.editor.p5js.org/projects/SJEB4gGR)
   - cris, [Modern Flags](http://modernflags.3laab.com/)
   - stephanie, [blog post](http://anotheridea.co/2016/10/05/sketch-04-refactoring-an-early-project/), [sketch](https://alpha.editor.p5js.org/projects/H1c6xe7A)
