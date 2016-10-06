@@ -1,0 +1,269 @@
+### Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do the assignment.
+2. Contribute a question.
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
+## Week 1
+
+* SET UP:
+   - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
+   - Sign up for a [Github Account](http://github.com). You need it to edit this wiki page.
+   - If you would like to be a member of Shiffman's Coding Rainbow slack channel, where there is a #help channel for questions, let him know via e-mail.
+
+* DO:
+   - Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/).  We'll be releasing one of these each week for self-study.  We'll discuss answers next week in class.  
+   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi)
+   - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2016/wiki/Inspiration). In the same post (or a new one), document the process of creating your sketches.  What pitfalls did you run into?  What could you not figure out how to do?  How was the experience of using the web editor?  Did you post any issues to github?
+
+* READ AND WATCH:
+   - [Videos 1.1 - 1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were recorded last year and reference the desktop editor which we are no longer using this semester.
+   - After you do your homework, watch 2.1 - 2.3 to preview next week's discussion.
+   - If the YouTube ads / format bother you, please contact daniel.shiffman@nyu.edu for a link to a shared google drive folder.
+   - If you prefer books, I suggest Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
+
+### Questions | [Examples](Example-Questions)
+* why is my blog not updating
+https://acitp.wordpress.com/
+
+* why does the p5js image show in the “visual” wordpress editor but not on the site?
+https://acitp.wordpress.com/2016/09/12/my-screen-drawing/
+
+* How do we get the nice gradient/spectrum in the first two examples here? 
+http://p5js.org/reference/#/p5/colorMode
+
+* What is the range of HSB? 
+http://p5js.org/reference/#/p5/colorMode
+
+* Please explain arch please!!?  
+
+* How do I rotate an arc?
+https://p5js.org/reference/#/p5/arc
+
+* Yes, how do I rotate? (I only was able to get 50 degrees to work...) 
+
+* Is there a way to join the base geometries into more complex ones? 
+
+* How to I create reference points that I can call on to be used by multiple geometries? 
+
+* Tips for keeping track of coordinates? Perhaps a grid view is possible? Particularly for drawing triangles.
+
+* How to use Push and Pop function?
+
+### Add Your Homework
+* Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
+* Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
+* Chester Dols --[Blog] (http://www.chesterdols.com/category/icm/), [Most Elegant...]
+(https://alpha.editor.p5js.org/projects/HykDlIP3)
+* David Temchulla--- http://www.temchulla.work/mcomp/2016/9/14/sept-14th-hw; [Suprematism for Malevich] 
+* Nate Padgett -- [Blog] (http://www.natepadgett.com/category/intro-to-computational-media/), [Nose cuts face] (https://alpha.editor.p5js.org/projects/B1voInv2)
+* Nanou dimachki --[Blog](http://www.nanoud.com/?p=113&preview=true), [abstract something] (https://alpha.editor.p5js.org/projects/B1noqVE3)
+* Dani Kim --- [Blog] (http://www.daniwhkim.com/2016/09/14/week-one-3/), [Editor] (https://alpha.editor.p5js.org/projects/S1iLVXw2)
+* Dimos Markopoulos -- [Blog] (http://www.dimosthenium.com),(https://alpha.editor.p5js.org/projects/B1uLlLd2)
+* Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/category/icm/),  [An Early Robot](https://alpha.editor.p5js.org/projects/BkLc2vG3)
+* Yuhan Zhang--[Blog](http://www.yuhanzhang.space/2016/09/15/week-1sketch/),[OH,FOOD!](https://alpha.editor.p5js.org/projects/SJhb988n)
+* Michael Kripchak -- [Blog] (http://www.kripchak.com/2016/09/15/icm-week-1-post/) , [SnakeMonsterThing] (https://alpha.editor.p5js.org/projects/r1mLFOw3)
+
+
+## Week 2
+
+0. REVIEW - If you haven't already...
+  * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
+  * `map()` and `random()` videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+1. DO: 
+  * Create a sketch that includes (all of these):
+    * One element controlled by the mouse.
+    * One element that changes over time, independently of the mouse.
+    * One element that is different every time you run the sketch.
+    * _(You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables.  See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.)_
+  * Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week2-variables/).
+2. READ AND WATCH:
+  * Videos
+    * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  * Getting Started with p5: 
+    * Read Chapters 5 (Response) and 8 (Motion).
+    * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+    * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+3. EXAMPLE CODE:
+  * Video Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
+  * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+  * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+  * in class examples from the editor coming soon
+
+### Questions ([example questions](Example-Questions))
+* question
+* Dols: How do we consolidate code? ... update, answered in video
+* How do I map background color to another function? For example, if I want the color of a shape that follows my cursor to match the color of the background, how do I do that? What if I wan to shape's color to match the background color when I click the mouse the the background color changes? 
+
+### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/18/w2-an-moving-sketch-by-p5js-icm/),  [help with the hair](https://alpha.editor.p5js.org/projects/Sy8K04on)
+   * Chester Dols -- [Blog] (http://www.chesterdols.com/category/icm/), [StrobeEye] (https://alpha.editor.p5js.org/projects/H1zz3ue6) -- WARNING: may induce epileptic seizures... :(
+   * Dimos Markopoulos -- [Blog] (https://alpha.editor.p5js.org/projects/r1XHk_b6)
+   * David Temchulla--- [Blog] (http://www.temchulla.work/mcomp/2016/9/22/week-2-hw), [Moving Mountain] (https://alpha.editor.p5js.org/projects/rJ16g7nn)
+   * Yuhan Zhang-- [Blog] (http://yuhanzhang.space/2016/09/22/icm-week-2/),  [Don't get stabbed](https://alpha.editor.p5js.org/projects/B1lwBD9O3)
+   * Nanou Dimachki -- [Blog](http://www.nanoud.com/2016/09/22/blowing-bubbles/?preview_id=141&preview_nonce=582cf18b1a&post_format=standard&_thumbnail_id=-1&preview=true), [blowing bubbles](https://alpha.editor.p5js.org/projects/SJdTJPZp)
+   * Nate Padgett - [Blog] (http://www.natepadgett.com/2016/09/22/flood-it/), [Flood It] (https://alpha.editor.p5js.org/projects/BJIlXSn3)
+   * Dani Kim --- [Editor] (https://alpha.editor.p5js.org/projects/SJO7-sea)
+
+## Week 3
+
+### Review
+
+Allison's notes:
+
+* [Expressions, variables and
+  loops](http://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+* [Interaction](http://creative-coding.decontextualize.com/interaction/)
+  (scroll down for relational expressions and conditionals)
+
+Re-watch Shiffman's [videos for loops and
+conditionals](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+(3.1 through 4.2) as needed.
+
+### Assignment
+
+Create an interactive artwork that implements the concept of repetition with
+variation. Use at least one `for` loop. Your artwork should also incorporate an
+interactive interface element of your own design. For this assignment, work in
+pairs. Write a blog post with a link to your sketch and a description of your
+experience. Things to try:
+
+* Make a rollover, a button, or a slider from scratch. Compare your code to
+  the examples in "Examples" below. Later we'll look at how this compare to
+  interface elements we'll get for free from the browser.
+* Create an algorithmic design with simple parameters. (One example is
+  [10 PRINT](htt://10print.org/), see: [10PRINT
+  example](https://alpha.editor.p5js.org/projects/rkHKL962)). Make your
+  interface element control the appearance or behavior of the algorithmic
+  design.
+* When working in teams, try working separately and then combining your work
+  together. Overlay your sketches, or have the interface element you created
+  control your partner's algorithmic design (and vice versa). Trade sketches
+  and riff on your partner's work. Or, sit next to each other at one keyboard
+  and take turns coding while looking over each other's shoulder.
+
+### Inspiration
+
+* [10 PRINT](https://www.youtube.com/watch?v=m9joBLOZVEo) ([Shiffman's sample
+  implementations in
+  p5.js](https://gist.github.com/shiffman/e683b93f5600dbb7495f)); ([video by
+  Casey Reas](http://reas.com/yesno_s2/))
+* [Casey Reas Process 6](http://reas.com/p6_images1_p/)
+* [Gerhard Richter Color
+  Charts](https://www.gerhard-richter.com/en/art/paintings/abstracts/colour-charts-12)
+* [Taroko Gorge by Nick Montfort](http://nickm.com/taroko_gorge/)
+* [Repetition with variation mood
+ board](https://www.google.com/search?q=repetition+with+variation&safe=off&source=lnms&tbm=isch).
+
+### Examples
+
+* [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
+* [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
+* [circle rollover](https://alpha.editor.p5js.org/projects/H1kCSqah)
+* [square rollover](https://alpha.editor.p5js.org/projects/rkLfL56h)
+* [button hold down](https://alpha.editor.p5js.org/projects/S16*H9pn)
+* [button switch](https://alpha.editor.p5js.org/projects/Sywrrqa2)
+* [quadrant rollover](https://alpha.editor.p5js.org/projects/Hki1I5ah)
+* [rollover with fade](https://alpha.editor.p5js.org/projects/SkPsHcph)
+* [draggable](https://alpha.editor.p5js.org/projects/B13wH5T3)
+* [knob](https://alpha.editor.p5js.org/projects/HkfFHcp2)
+* [slider](https://alpha.editor.p5js.org/projects/H1LXU9ah)
+* [Examples for Videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+* [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+### Quiz (optional)
+
+[Try this quiz](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/) if you want to test your knowledge.
+
+### Read and watch for next week
+
+* [Videos 5.1 through 5.4 on functions](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA).
+* Getting Started with p5.js chapters 9-10
+
+### Questions
+
+* Put your questions here.
+* Kripchak: The editor keeps suggesting that we change the "true" check from "==" to "===", por que? (+1 for Nate)
+* Kripchak: Why can't we declare variable "bgcol" as a 3 item array using color() at the top of our code, but we can in setup? (+1 for Nate)
+* Kripchak: How do I create a new text line in GitHub without making a bullet??
+* Dols: In the slider example, what is the pint of offsetX()?
+* Dols: If using a for loop, how do you control the translate/scale/rotate functions?
+* Dimos: Backgrounds overlapping ? solution ? 
+* David: How do we figure out the location of a button if the button is constantly moving on screen?
+
+
+### Links
+
+* Add a link to your blog post and sketch here.
+* Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/28/transparency-slider/), [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
+* Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
+* Nate -- [Blog] (http://www.natepadgett.com/2016/09/29/lofty-idea/)
+* Chester Dols + Dani Kim -- [Blog](http://www.chesterdols.com/2016/09/29/slider-grid-algorithm/), [GridyGridGrid](https://alpha.editor.p5js.org/projects/ry-kBycp)
+* Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
+* Nanou Dimachki -- [blog] (http://www.nanoud.com/?p=185&preview=true), [red] (https://alpha.editor.p5js.org/projects/SkaN1Wda)
+* Yuhan-- [Triangle](https://alpha.editor.p5js.org/projects/HJCWTR5p)
+* Dimos and David -- [Moving Mountain] (https://alpha.editor.p5js.org/projects/B1Sr8kjT)
+
+## Week 4
+
+### Review
+
+Allison's notes:
+
+* [Transformations and functions](http://creative-coding.decontextualize.com/transformations-and-functions/)
+* [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
+* [Functions](http://creative-coding.decontextualize.com/functions-continued/)
+
+From Shiffman: [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. ("Last year, I emphasized 'JavaScript object literals' over the 'JavaScript Constructor function' for making objects.  I think this was a mistake.  I'll discuss the distinction in class next week and might re-record these videos eventually, but keep that in mind as you watch.  [6.4: The Constructor Function](https://www.youtube.com/watch?v=F3GeM_KrGjI&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=23) might be the most useful."---Shiffman)
+
+### Assignment
+
+Re-work an existing assignment, using functions to compartmentalize your code. Write at least one function that takes parameters and one function that has a return value. If your existing assignments already make use of functions, or if you don't want to build on existing work, feel free to make a new experiment from scratch. Goals and things to try:
+
+- Break code out of `setup()` and `draw()` into functions.
+- Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
+- Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
+- Reorganize "groups of variables" into objects.
+- If you are feeling ambitious, try embedding a function into an object.
+
+### Examples
+
+- [bouncing ball with functions example](https://alpha.editor.p5js.org/projects/H1Oq4qta)
+- [dice no functions example](https://alpha.editor.p5js.org/projects/ryx70m5tT)
+- [dice w/ functions example](https://alpha.editor.p5js.org/projects/S1R44qtT)
+- [robots from Getting Started](https://alpha.editor.p5js.org/projects/rylf4S5K6)
+- [implementing distance function example](https://alpha.editor.p5js.org/projects/HJgR7UcKa)
+- [recursion](https://alpha.editor.p5js.org/projects/Hyevi8ct6)
+- [bouncing ball object literal](https://alpha.editor.p5js.org/projects/HJlPnv9Ka)
+- [bouncing ball constructor function](https://alpha.editor.p5js.org/projects/r15xwqt6)
+- [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
+- [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
+
+### Quiz
+
+[An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
+
+### Read and watch for next week
+
+Nothing required, read or watch what you find most helpful. Suggestions: 
+
+* Videos 6.1 through 6.11
+* Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
+
+### Questions
+
+Add your questions here.
+
+### Links
+
+Link to your homework assignments here.
+* Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
+* Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
