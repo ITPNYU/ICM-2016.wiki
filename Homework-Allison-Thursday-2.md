@@ -261,6 +261,7 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 ### Questions
 
 Add your questions here.
+* Dols: How do we use rot/trans/scale in a function?  Can you have a changing variable in a function?
 
 ### Links
 
