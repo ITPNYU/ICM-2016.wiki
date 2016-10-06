@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - yeseul
   * melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
   - teresa
-  - yuan
+  - yuan [multiple monster](https://alpha.editor.p5js.org/projects/BJrXrN7C)
   - ariana
   - tong 
   - rushali
