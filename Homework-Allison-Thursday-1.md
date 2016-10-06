@@ -373,4 +373,4 @@ Link to your homework assignments here.
 
 * Lindsey Piscitell -- [Blog] (http://www.lindseypiscitell.com/2016/10/06/week-4-city-cat-city-mouse-revisited/) , [CityCat CityMouse Refined] (https://alpha.editor.p5js.org/projects/rJehYYQ7R)
 
-*Hayeon (Mona) Kim - [festive pacman]https://alpha.editor.p5js.org/projects/SJi_1uXA
+* Hayeon (Mona) Kim - [festive pacman](https://alpha.editor.p5js.org/projects/SJi_1uXA)
