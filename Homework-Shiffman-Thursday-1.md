@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - tong 
   - rushali
   * miao [mesmerizing code](https://alpha.editor.p5js.org/projects/SJEB4gGR)
-  - cris, 
+  - cris, [Modern Flags](http://modernflags.3laab.com/)
   - stephanie
   - annie [flower](https://alpha.editor.p5js.org/projects/Sy9PmrQC)
   - lin
