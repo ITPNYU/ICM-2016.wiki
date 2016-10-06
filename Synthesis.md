@@ -13,9 +13,9 @@ Create an experience using p5 that responds to a single physical interaction.  T
 
 You can create something new or build off of a previous sketch you or your partner made.  The approach we suggest is to take a single variable in the sketch and control its value with a physical sensor.
 
-You are randomly assigned a partner and should work together on this challenge (list below is not final, still testing the randomizer):
+You are randomly assigned a partner and should work together on this challenge:
 
-### [Partners and Room Assignments](http://shiffman.github.io/randomizer/groups/?id=ljNsIAAQH7&seed=6)
+### [Partners and Room Assignments](http://shiffman.github.io/randomizer/groups/?id=ljNsIAAQH7&seed=6) -- not final, wait until Friday!
 
 (If you cannot find your partner, come to the front of the lounge and we'll find you one.)
 
