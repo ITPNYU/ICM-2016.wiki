@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * What's the best way to have multiple sketches running on the same window?
+   *How to make several elements rotate according to their own coordinate? 
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
