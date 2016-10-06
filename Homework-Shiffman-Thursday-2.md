@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Grant
   * Mint -- [Blog](https://alpha.editor.p5js.org/projects/ByRswwgA) -- [Code Clean Up](https://alpha.editor.p5js.org/projects/r1vlmOgR)
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
-  * Haley
+  * Haley -- [Blog](http://www.hhayley.com/2016/10/06/icm-weaving-generator-v03/)[weavingGenerator v03](https://alpha.editor.p5js.org/projects/r18e3M4A)
   * Roxanne -- [takashi murakami flower] (https://alpha.editor.p5js.org/projects/Sk7MUzV0)
   * Ishaan
 
