@@ -359,6 +359,8 @@ Working with objects, it seems like "this." gets used a lot. It seems repetitive
 
 * +1 Also frame rates within nested for loops. -Lindsey P.
 
+* Lindsey D - I'm having trouble storing color as a variable and I'm not sure why.... Example in hw
+
 ### Links
 
 Link to your homework assignments here.
@@ -378,3 +380,5 @@ Link to your homework assignments here.
 * Siman Li - [fishes](https://alpha.editor.p5js.org/projects/HkdXGuQ0)   [Blog] (http://www.simanly.com/2016/10/06/class-4-re-code-the-fishes/)
 
 * Laura Kerry - [Rubin Vase, Take 2] (https://alpha.editor.p5js.org/projects/HJufs5lA)
+
+*Lindsey Daniels - [Still Cheese Face] (https://alpha.editor.p5js.org/projects/ry8Ht8m0)
