@@ -41,7 +41,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
   *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/)
-  * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] (https://alpha.editor.p5js.org/projects/rJVU2km0)
+  * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
+(https://alpha.editor.p5js.org/projects/rJVU2km0)
+   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
 
 # Week 3
 
@@ -274,4 +276,3 @@ function draw() {
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
 16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/B1QKCFWp)
-
