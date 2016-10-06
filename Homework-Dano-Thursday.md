@@ -41,7 +41,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * How do you create a time-based sketch? I matched each "if" statement to a frame using the "frameCount" built-in variable, but there has to be a more efficient and effective way of doing this...
 
 #### Homework Links
-  * Roi Lev [a Rat in New York](https://alpha.editor.p5js.org/full/SyDzfWyA) and [the code](https://alpha.editor.p5js.org/projects/SyDzfWyA)  
+  
+* Roi Lev [a Rat in New York](https://alpha.editor.p5js.org/full/SyDzfWyA) and [the code](https://alpha.editor.p5js.org/projects/SyDzfWyA)  
   *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/) and [Blog Post] (http://www.elizabethwhiteitp.com/2016/10/05/lounge-visual/)
   * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
@@ -53,6 +54,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jixuan Sun [Sketch] (https://alpha.editor.p5js.org/projects/BJhX3SQR)
   * DANIELLA [blog] (http://www.0oda.com/bubble-drawing-with-p5/)
   * Shelley [Sketch "Party"](https://alpha.editor.p5js.org/full/B1DM3IgA)
+  * Alex [Sketch] (https://alpha.editor.p5js.org/projects/B1sxMW5a)
+
 
 
 
