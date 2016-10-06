@@ -369,4 +369,4 @@ Link to your homework assignments here.
 
 * Bryan Hsu -- [Kissboy](https://alpha.editor.p5js.org/projects/rJWa49hp)
 
-*Lindsey Piscitell -- [Blog] (http://www.lindseypiscitell.com/2016/10/06/week-4-city-cat-city-mouse-revisited/) , [CityCat CityMouse Refined] (https://alpha.editor.p5js.org/projects/rJehYYQ7R)
+* Lindsey Piscitell -- [Blog] (http://www.lindseypiscitell.com/2016/10/06/week-4-city-cat-city-mouse-revisited/) , [CityCat CityMouse Refined] (https://alpha.editor.p5js.org/projects/rJehYYQ7R)
