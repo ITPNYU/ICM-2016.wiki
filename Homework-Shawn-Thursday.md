@@ -37,7 +37,7 @@ Homework:
 * Regina -- [these silly flies](https://alpha.editor.p5js.org/projects/r142mrQ0)
 * Nitish -- Spirals [documentation link;  ](http://www.nitishitp.com/icm#icmassignment4)[working(bad)code;](https://alpha.editor.p5js.org/projects/Sk0EdNL6) [broken(need help)code] (https://alpha.editor.p5js.org/projects/Bkz8vPX0)
 * Ari -- [New York Times] (http://alpha.editor.p5js.org/projects/ryCp3SQR)
-
+* Scott -- [Anthem] (https://alpha.editor.p5js.org/projects/ryYIZAG0)
 
 # Week 3
 
