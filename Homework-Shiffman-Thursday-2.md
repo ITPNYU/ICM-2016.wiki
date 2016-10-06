@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Katie Takacs - [Rain] (http://www.katattakacs.com/itp/2016/10/06/raining/) - ...in progress...
   * Jade -- [Twisting Drawing] (https://alpha.editor.p5js.org/projects/HyT86I7R)
   * Eric Li -- [Week 4 - Trippy](http://www.wenqili.com/blog/2016/10/06/icm-week-4-trippy/), [Trippy](https://alpha.editor.p5js.org/projects/HJxVxVw7C)
-  *Jenny Lim -- [Blog] (http://jlimetc.tumblr.com/post/151421732237/two-steps-back) -- my sketch from last week is better
+  * Jenny Lim -- [Blog] (http://jlimetc.tumblr.com/post/151421732237/two-steps-back) -- my sketch from last week is better
 
 
 
