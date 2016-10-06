@@ -361,6 +361,8 @@ Working with objects, it seems like "this." gets used a lot. It seems repetitive
 
 * Lindsey D - I'm having trouble storing color as a variable and I'm not sure why.... Example in hw
 
+* Pilar- Can we try embedding an image to a sketch in class? I haven't been able to do this, and I have tried both loading from a local server and from a url :( 
+
 ### Links
 
 Link to your homework assignments here.
@@ -386,3 +388,5 @@ Link to your homework assignments here.
 * Richard Lapham - [golden flower] (https://alpha.editor.p5js.org/projects/BJT2-JNA), [blog] (http://www.richardlaphamblog.com/2016/10/06/not-quite-nature-of-code/)
 
 * Anne-Michelle Gallero - [clocks] (https://alpha.editor.p5js.org/projects/ryVsv270), [blog] (http://www.a-m-gallero.com/2016/10/06/icm-session-4-functions/)
+
+* Pilar Gómez- [bouncing ball-rework with functions](https://alpha.editor.p5js.org/projects/HkGvlJ4A)
