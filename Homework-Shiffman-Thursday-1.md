@@ -40,13 +40,13 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   - amanda
   - yeseul
-  - melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
+  * melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
   - teresa
   - yuan
   - ariana
   - tong 
   - rushali
-  - miao
+  * miao [mesmerizing code](https://alpha.editor.p5js.org/projects/SJEB4gGR)
   - cris, 
   - stephanie
   - annie
@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - ellen
   - shivanku
   - sebastian
-  - diana [RevisedUndertheSea](https://alpha.editor.p5js.org/projects/rkE8cMmA)
+  * diana [RevisedUndertheSea](https://alpha.editor.p5js.org/projects/rkE8cMmA)
 
 # Week 3
 
