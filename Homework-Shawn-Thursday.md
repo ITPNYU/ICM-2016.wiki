@@ -33,6 +33,8 @@ Homework:
  
 #### Homework Links
    * Shawn -- [ball functions](http://alpha.editor.p5js.org/projects/BydE4056), [ball object functions] (http://alpha.editor.p5js.org/projects/HkifF05T)
+   *Regina -- [these silly flies](https://alpha.editor.p5js.org/projects/r142mrQ0)
+
 
 # Week 3
 
