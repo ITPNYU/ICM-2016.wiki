@@ -1,5 +1,8 @@
 # Week 5
 
+###  Don't forget!
+* [Synthesis Friday, Oct 7 11am-2pm](https://github.com/ITPNYU/ICM-2016/wiki/Synthesis)
+
 ###  Read / Watch
 * [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
 * Getting Started with p5.js chapters 10-11 also cover the same material.
