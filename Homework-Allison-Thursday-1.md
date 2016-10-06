@@ -369,7 +369,7 @@ Link to your homework assignments here.
 
 * Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [iPod](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
 
-* Bryan Hsu -- [Kissboy](https://alpha.editor.p5js.org/projects/rJWa49hp)
+* Bryan Hsu -- [Blog] (http://www.bryanhsu.com/blog/2016/10/6/intro-to-comp-media-kissboy), [Kissboy](https://alpha.editor.p5js.org/projects/rJWa49hp)
 
 * Lindsey Piscitell -- [Blog] (http://www.lindseypiscitell.com/2016/10/06/week-4-city-cat-city-mouse-revisited/) , [CityCat CityMouse Refined] (https://alpha.editor.p5js.org/projects/rJehYYQ7R)
 
