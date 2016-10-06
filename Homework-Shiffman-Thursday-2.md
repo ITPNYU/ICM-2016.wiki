@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * your question
+   * If I want to make a lot of something, what are the benefits of making an object that contains a function v. a function that constructs objects?
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -42,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Katie Takacs - [Rain] (http://www.katattakacs.com/itp/2016/10/06/raining/) - ...in progress...
   * Jade -- [Twisting Drawing] (https://alpha.editor.p5js.org/projects/HyT86I7R)
   * Eric Li -- [Week 4 - Trippy](http://www.wenqili.com/blog/2016/10/06/icm-week-4-trippy/), [Trippy](https://alpha.editor.p5js.org/projects/HJxVxVw7C)
-  * Jenny Lim -- [Blog] (http://jlimetc.tumblr.com/post/151421732237/two-steps-back) -- my sketch from last week is better
+  * Jenny Lim -- [Blog] (http://jlimetc.tumblr.com/post/151421732237/two-steps-back) -- total failure but hey my [sketch from last week](https://alpha.editor.p5js.org/projects/HkLYjdY6) is pretty right?
 
 
 
