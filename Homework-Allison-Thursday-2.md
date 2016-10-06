@@ -261,10 +261,10 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 ### Questions
 
 Add your questions here.
-* Dols: How do we use rot/trans/scale in a function?  Can you have a changing variable in a function?
 
 ### Links
 
 Link to your homework assignments here.
 * Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
+* Nanou Dimachki -- [Blog] (http://www.nanoud.com/category/icm/)[Editor] (https://alpha.editor.p5js.org/projects/Sk14RE7R) (https://alpha.editor.p5js.org/projects/rkJyIE7R)
