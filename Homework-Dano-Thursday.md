@@ -44,6 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
+  * Jina Jung [Blog post] (http://www.jinajungitp.com/category/com/)
+
 
 # Week 3
 
