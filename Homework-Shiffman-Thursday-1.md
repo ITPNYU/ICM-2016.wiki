@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
   - teresa[Jigsaw Puzzletangram](http://www.tianrandesign.com/2016/10/06/icm-week3-jigsaw-puzzletangram/)--I lost my code...
   - yuan [multiple monster](https://alpha.editor.p5js.org/projects/BJrXrN7C)
-  - ariana
+  - ariana - http://www.arianavassilopoulou.com/2016/10/05/week4/
   - tong [PONG with function](https://alpha.editor.p5js.org/projects/SkKjeVm0)
   - rushali
   * miao [mesmerizing code](https://alpha.editor.p5js.org/projects/SJEB4gGR)
