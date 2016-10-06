@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-  - amanda
+  - amanda  [circle_1](https://alpha.editor.p5js.org/projects/B1DFbXh6),[circle_2](https://alpha.editor.p5js.org/projects/By12WSQC)
   - yeseul
   * melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
   - teresa
