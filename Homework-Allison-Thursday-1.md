@@ -365,4 +365,4 @@ Link to your homework assignments here.
 
 * Dominic Barrett - [Re-worked Circles and Lines sketch](http://alpha.editor.p5js.org/projects/rJw1Igja), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=101) 
 
-* Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [iPod](https://alpha.editor.p5js.org/projects/SyY272ga)
+* Steven Simon -- [Blog] (http://stevenraysimon.com/itp/compMedia.html), [iPod](https://alpha.editor.p5js.org/projects/Sy_4KXk3)
