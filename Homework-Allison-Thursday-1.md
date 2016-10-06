@@ -393,3 +393,5 @@ Link to your homework assignments here.
 
 * Pilar Gómez- [bouncing ball-rework with functions](https://alpha.editor.p5js.org/projects/HkGvlJ4A)
 * Chris Hall - [fire fox version 2] (https://alpha.editor.p5js.org/projects/SyJtrCmR0), [blog] (http://www.chrissyelie.com/2016/10/06/reworking-the-fire-fox/)
+
+* Jacquelyn Zen - [I TRIED] (https://alpha.editor.p5js.org/projects/B1uAsPd3)
