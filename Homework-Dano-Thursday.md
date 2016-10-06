@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * (Going from Dan's 6.4 video) Do you have to write "new Bubble" for every new constructor function object you draw?  **Yep, you have to call the constructor function by saying new Bubble() every time you want to make a new bubble.**
 
 #### Homework Links
-  *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/)
+  *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/) and [Blog Post] (http://www.elizabethwhiteitp.com/2016/10/05/lounge-visual/)
   * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
