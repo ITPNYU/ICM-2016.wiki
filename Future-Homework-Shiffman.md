@@ -14,9 +14,9 @@
 ### Do
 1. In your blog post this week, please include some thoughts on the synthesis workshop, what you liked or didn't like about it, and any documentation of what you made.
 2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
-   1. Make one single object with just variables.
-   2. Put one or more functions in the object.
-   3. Try manually making two objects.
+   1. Write a constructor function with just variables and generate one single object.
+   2. Put one or more functions in the constructor function and call them on the object.
+   3. Try making two objects without an array.  Can you make them different?
    4. Duplicate the object using an array and make as many as you like!
 
 In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
