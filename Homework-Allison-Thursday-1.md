@@ -387,6 +387,6 @@ Link to your homework assignments here.
 
 * Richard Lapham - [golden flower] (https://alpha.editor.p5js.org/projects/BJT2-JNA), [blog] (http://www.richardlaphamblog.com/2016/10/06/not-quite-nature-of-code/)
 
-* Anne-Michelle Gallero - [clocks] (https://alpha.editor.p5js.org/projects/ryVsv270), [blog] (http://www.a-m-gallero.com/2016/10/06/icm-session-4-functions/)
+* Anne-Michelle Gallero - [clocks] (https://alpha.editor.p5js.org/projects/r1f7EJ4R), [blog] (http://www.a-m-gallero.com/2016/10/06/icm-session-4-functions/)
 
 * Pilar Gómez- [bouncing ball-rework with functions](https://alpha.editor.p5js.org/projects/HkGvlJ4A)
