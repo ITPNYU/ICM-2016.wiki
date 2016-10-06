@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - lin
   - ellen
   - shivanku
-  - sebastian
+  - sebastian [Color Gradients!!!!](http://www.adorevolution.com/itp?tag=icm)
   * diana [RevisedUndertheSea](https://alpha.editor.p5js.org/projects/rkE8cMmA)
 
 # Week 3
