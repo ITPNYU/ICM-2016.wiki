@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - cris, [Modern Flags](http://modernflags.3laab.com/)
   - stephanie
   - annie [flower](https://alpha.editor.p5js.org/projects/Sy9PmrQC)
-  - lin [flower](https://alpha.editor.p5js.org/projects/rk7QsMAa)
+  - lin [flower(re-organize last week's)](https://alpha.editor.p5js.org/projects/rk7QsMAa)
   - ellen
   - shivanku
   - sebastian [Color Gradients!!!!](http://www.adorevolution.com/itp?tag=icm)
