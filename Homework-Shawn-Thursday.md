@@ -42,7 +42,7 @@ Homework:
 * Jesal -- [Neon Drips] (https://alpha.editor.p5js.org/projects/HyhKsy7R)
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 * Alejandro -- [Loops and Functions] (https://alpha.editor.p5js.org/projects/SJcg8lNR);
-
+* Swapna--tried to organise last weeks code (https://alpha.editor.p5js.org/projects/HybVjU7C)
 
 ##Week 3
 
