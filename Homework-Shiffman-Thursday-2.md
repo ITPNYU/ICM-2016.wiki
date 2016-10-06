@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Yanlin -- [~~~](https://alpha.editor.p5js.org/projects/SyH0p2Q0)
   * Or
   * Grant
-  * Mint
+  * Mint -- [Blog](https://alpha.editor.p5js.org/projects/ByRswwgA) -- [Code Clean Up](https://alpha.editor.p5js.org/projects/r1vlmOgR)
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
   * Haley
   * Roxanne
