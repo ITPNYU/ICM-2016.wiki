@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
   * Haley -- [Blog](http://www.hhayley.com/2016/10/06/icm-weaving-generator-v03/)[weavingGenerator v03](https://alpha.editor.p5js.org/projects/r18e3M4A)
   * Roxanne -- [takashi murakami flower] (https://alpha.editor.p5js.org/projects/Sk7MUzV0)
-  * Ishaan
+  * Ishaan -- [snake](https://alpha.editor.p5js.org/projects/H1jlzoG0)
 
 # Week 3
 
