@@ -382,3 +382,5 @@ Link to your homework assignments here.
 * Laura Kerry - [Rubin Vase, Take 2] (https://alpha.editor.p5js.org/projects/HJufs5lA)
 
 * Lindsey Daniels - [Still Cheese Face] (https://alpha.editor.p5js.org/projects/ry8Ht8m0)
+
+* Richard Lapham - [golden flower] (https://alpha.editor.p5js.org/projects/BJT2-JNA) [blog] (http://www.richardlaphamblog.com/2016/10/06/not-quite-nature-of-code/)
