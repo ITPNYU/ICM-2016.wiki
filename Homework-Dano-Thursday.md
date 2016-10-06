@@ -45,6 +45,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
   * Jina Jung [Blog post] (http://www.jinajungitp.com/category/com/)
+  * Vesna Djokic [Blog post] (http://vgdjokic.dreamhosters.com/ITP/2016/10/06/week-34/)
+
 
 
 # Week 3
