@@ -375,4 +375,4 @@ Link to your homework assignments here.
 
 * Hayeon (Mona) Kim - [festive pacman](https://alpha.editor.p5js.org/projects/SJi_1uXA)
 
-* Siman Li - [fishes](https://alpha.editor.p5js.org/projects/HkdXGuQ0)[Blog] (http://www.simanly.com/2016/10/06/class-4-re-code-the-fishes/)
+* Siman Li - [fishes](https://alpha.editor.p5js.org/projects/HkdXGuQ0)   [Blog] (http://www.simanly.com/2016/10/06/class-4-re-code-the-fishes/)
