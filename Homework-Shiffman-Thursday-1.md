@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   - amanda
   - yeseul
-  - melissa
+  - melissa [rain drop], (http://alpha.editor.p5js.org/projects/Bk9UQHxR)
   - teresa
   - yuan
   - ariana
