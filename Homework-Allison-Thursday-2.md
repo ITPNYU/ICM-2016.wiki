@@ -267,4 +267,4 @@ Add your questions here.
 Link to your homework assignments here.
 * Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
-* Nanou Dimachki -- [Blog] (http://www.nanoud.com/category/icm/)[Editor] (https://alpha.editor.p5js.org/projects/Sk14RE7R) (https://alpha.editor.p5js.org/projects/rkJyIE7R)
+* Nanou Dimachki -- [Blog] (http://www.nanoud.com/category/icm/),[Editor] (https://alpha.editor.p5js.org/projects/Sk14RE7R)
