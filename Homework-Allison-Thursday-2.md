@@ -262,6 +262,7 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 
 * Dols: Can a function put out multiple returns?
 * Dols: How do we have changing variables in a function?  Also related, how do we control the trans/rot/scale in a function?
+* Dimos: How can we get different results through text on an interactive object? For example: Each time a bouncing ball hits a rail (and different values for each rail or specific point on rail) ?
 
 ### Links
 
