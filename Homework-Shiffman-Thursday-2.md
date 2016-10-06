@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jenny Lim -- [Blog] (http://jlimetc.tumblr.com/post/151421732237/two-steps-back) -- [Kitties and Mice II](https://alpha.editor.p5js.org/projects/SJsVuWoT)
   * Alexia
   * Ji Young -- [#4 Monster Game] (http://www.jiyoungchun.com/2016/10/06/4-monster-game/), [MonsterGame](https://alpha.editor.p5js.org/projects/rJA2gbVR)
-  * Dorothy
+  * Dorothy -- [updated] (http://www.dorothylamzihong.com/single-post/2016/10/04/People-walking-experiment)
   * Yanlin -- [hkdfekw~~](https://alpha.editor.p5js.org/projects/H1BG2GVC)
   * Or
   * Grant
