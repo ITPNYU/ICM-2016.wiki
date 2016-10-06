@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Alexia
   * Ji Young
   * Dorothy
-  * Yanlin
+  * Yanlin -- [~~~](https://alpha.editor.p5js.org/projects/SyH0p2Q0)
   * Or
   * Grant
   * Mint
