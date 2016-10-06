@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Yun Choi -- [](), [Moon, Clouds, Rain](https://alpha.editor.p5js.org/projects/ByliCvWA) -- lower speed than local server
+  * Katie Takacs - [Rain] (http://www.katattakacs.com/itp/2016/10/06/raining/) - ...in progress...
 
 
 # Week 3
