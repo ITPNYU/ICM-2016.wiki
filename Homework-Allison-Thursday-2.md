@@ -274,3 +274,54 @@ Link to your homework assignments here.
 * Yuhan-- [Radio] (https://alpha.editor.p5js.org/projects/rypseQEC)
 * Dols -- [NotDone] (https://alpha.editor.p5js.org/projects/ryYpkxVC)
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
+
+## Week 5
+
+### Review
+
+Allison's notes:
+
+* [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
+* [Objects with methods](http://creative-coding.decontextualize.com/objects-with-methods/) 
+
+See also:
+
+* [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
+* Getting Started with p5.js, chapters 10 and 11.
+
+### Assignment
+
+Arrays and objects allow you to do something new with your programs: keep track
+of user action over the course of your sketch's execution. For this week's
+assignment, create a sketch that takes advantage of your new skills. The sketch
+should allow the user to use clicks, keypresses, etc. to add new elements to
+the scene (and potentially to remove them later). Your sketch should use (1) at
+least one array and (2) a constructor function that creates objects.
+
+Additionally, in your blog post this week, please include some thoughts on the
+synthesis workshop, what you liked or didn't like about it, and any
+documentation of what you made.
+
+### Examples
+
+* [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
+* [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
+
+Here's [an index of my sketches in the p5.js web
+editor](http://alpha.editor.p5js.org/allison.parrish/sketches). Examples from
+class can be found here.
+
+### Read and watch for next week
+
+* [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* p5.dom section of Chapter 13 in Getting Started with P5.js
+* [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
+### Questions
+
+Add your questions here.
+
+### Homework links
+
+Add links to your homework (blog post and sketch) here.
