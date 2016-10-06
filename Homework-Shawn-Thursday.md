@@ -43,7 +43,7 @@ Homework:
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 
 
-#＃ Week 3
+##Week 3
 
 #### Assignment
 1. This week, you’ll want to work with rule-based animation, motion, and interaction. Start the the below assignments by working with your partner as a team.  Try out pair programming where you come up with an idea (keep it simple to start), decide how to implement it together, then have one person type while the other person keeps a birdseye view.  Following that, you are welcome to continue working together, or divide the idea into two parts and combine those parts or swap sketches and riff of of your partner's work or continue on individually.
