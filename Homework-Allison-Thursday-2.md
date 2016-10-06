@@ -260,7 +260,8 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 
 ### Questions
 
-Add your questions here.
+* Dols: Can a function put out multiple returns?
+* Dols: How do we have changing variables in a function?  Also related, how do we control the trans/rot/scale in a function?
 
 ### Links
 
