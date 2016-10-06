@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
   
-* Roi Lev [a Rat in New York](https://alpha.editor.p5js.org/full/SyDzfWyA) and [the code](https://alpha.editor.p5js.org/projects/SyDzfWyA)  
+  * Roi Lev [a Rat in New York](https://alpha.editor.p5js.org/full/SyDzfWyA) and [the code](https://alpha.editor.p5js.org/projects/SyDzfWyA)  
   *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/) and [Blog Post] (http://www.elizabethwhiteitp.com/2016/10/05/lounge-visual/)
   * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
