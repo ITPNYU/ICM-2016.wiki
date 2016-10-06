@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Zhuoxi Song [Sketch] (https://alpha.editor.p5js.org/projects/SJgLBfV0)
   * Jixuan Sun [Sketch] (https://alpha.editor.p5js.org/projects/BJhX3SQR)
   * DANIELLA [blog] (http://www.0oda.com/bubble-drawing-with-p5/)
+  * Shelley [Sketch "Party"](https://alpha.editor.p5js.org/full/B1DM3IgA)
 
 
 
