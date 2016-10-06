@@ -35,7 +35,7 @@ Homework:
    * Shawn -- [ball functions](http://alpha.editor.p5js.org/projects/BydE4056), [ball object functions] (http://alpha.editor.p5js.org/projects/HkifF05T)
    
 * Regina -- [these silly flies](https://alpha.editor.p5js.org/projects/r142mrQ0)
-* Nitish -- Spirals - Need help [documentation link;  ](http://www.nitishitp.com/icm#icmassignment4)[working code (not neat);  ](https://alpha.editor.p5js.org/projects/Sk0EdNL6) [broken code (trying to be neat)] (https://alpha.editor.p5js.org/projects/Bkz8vPX0)
+* Nitish -- Spirals[documentation link;  ](http://www.nitishitp.com/icm#icmassignment4)[working code (not neat);  ](https://alpha.editor.p5js.org/projects/Sk0EdNL6) [broken code (trying to be neat)] (https://alpha.editor.p5js.org/projects/Bkz8vPX0) Need Help
 
 
 # Week 3
