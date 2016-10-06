@@ -357,7 +357,7 @@ Working with objects, it seems like "this." gets used a lot. It seems repetitive
 
 * Jacquelyn Zen - Can push() and pop() within nested for loops be explained a bit?
 
-* +1 -Lindsey P.
+* +1 Also frame rates within nested for loops. -Lindsey P.
 
 ### Links
 
