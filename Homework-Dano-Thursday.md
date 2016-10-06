@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/)
   * Kar Rosen, [Blog post](http://www.karrosen.com/2016/10/05/icm-week-four/), [Hydrogen Atom] 
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
-   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
+  * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
 
 # Week 3
 
