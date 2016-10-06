@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * Example Question
    * (Going from Dan's 6.4 video) Do you have to write "new Bubble" for every new constructor function object you draw?  **Yep, you have to call the constructor function by saying new Bubble() every time you want to make a new bubble.**
+   * How do you create a time-based sketch? I matched each "if" statement to a frame using the frameCount built-in variable, but there has to be a more efficient and effective way of doing this?
 
 #### Homework Links
   *  Elizabeth White [Lounge Sketch](http://elizabeth-caroline-white.bitballoon.com/) and [Blog Post] (http://www.elizabethwhiteitp.com/2016/10/05/lounge-visual/)
