@@ -381,4 +381,4 @@ Link to your homework assignments here.
 
 * Laura Kerry - [Rubin Vase, Take 2] (https://alpha.editor.p5js.org/projects/HJufs5lA)
 
-*Lindsey Daniels - [Still Cheese Face] (https://alpha.editor.p5js.org/projects/ry8Ht8m0)
+* Lindsey Daniels - [Still Cheese Face] (https://alpha.editor.p5js.org/projects/ry8Ht8m0)
