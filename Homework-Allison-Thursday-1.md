@@ -443,7 +443,7 @@ class can be found here.
 
 ### Questions
 
-
+* Can we go over the code for video capture as laid out in the p5.js book? My camera turns on but no image turns up...
 
 ### Homework links
 
