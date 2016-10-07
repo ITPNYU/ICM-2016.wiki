@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Dorothy -- [updated] (http://www.dorothylamzihong.com/single-post/2016/10/04/People-walking-experiment)
   * Yanlin -- [hkdfekw~~](https://alpha.editor.p5js.org/projects/H1BG2GVC)
   * Or
-  * Grant -- [Blog](http://www.grantalanhenry.com/2016/10/06/mickey-warhol/), [Mickey Warhol](https://alpha.editor.p5js.org/projects/HydgYJV0)
+  * Grant -- [Blog](http://www.grantalanhenry.com/2016/10/06/mickey-warhol/), [Mickey Warhol](https://alpha.editor.p5js.org/projects/SkAhZKEA)
   * Mint -- [Blog](https://alpha.editor.p5js.org/projects/ByRswwgA) -- [Code Clean Up](https://alpha.editor.p5js.org/projects/r1vlmOgR)
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
   * Haley -- [Blog](http://www.hhayley.com/2016/10/06/icm-weaving-generator-v03/)[weavingGenerator v03](https://alpha.editor.p5js.org/projects/r18e3M4A)
