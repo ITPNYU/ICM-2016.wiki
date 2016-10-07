@@ -443,7 +443,7 @@ class can be found here.
 
 ### Questions
 
-* Can we go over the code for video capture as illustrated in the p5.dom section of the book? I can't seem to get my camera working. Is there a library that I have to import? 
+
 
 ### Homework links
 
