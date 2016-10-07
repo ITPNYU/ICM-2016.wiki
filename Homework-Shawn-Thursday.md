@@ -133,7 +133,7 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Jinhee and Jaycee -- [Jinhee's Blog](http://www.jinheeahn.com/category/icm/)--[Jaycee's Blog](http://www.holmesjaycee.com/2016/09/26/icm-algorithmic-design/)--[Stripes](https://alpha.editor.p5js.org/projects/H1bDJfw6)
+* Jinhee and Jaycee -- [Jinhee's Blog](http://www.jinheeahn.com/category/icm/)--[Jaycee's Blog](http://www.holmesjaycee.com/2016/10/07/icm-algorithmic/)--[Stripes](https://alpha.editor.p5js.org/projects/H1bDJfw6)-- [Jaycee's Design](https://alpha.editor.p5js.org/projects/HyenFO9EC)
 * Danni and Akmyrat -- [Cubes](https://alpha.editor.p5js.org/projects/BJlY5otp)
 * Alejandro and Nitish -- [crazy circles] (https://alpha.editor.p5js.org/projects/r1sMMhY6)
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/projects/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT) [Jesal's Gears of War] (https://alpha.editor.p5js.org/projects/rJjSDcFp)
