@@ -15,7 +15,7 @@ You can create something new or build off of a previous sketch you or your partn
 
 You are randomly assigned a partner and should work together on this challenge:
 
-### [Partners and Room Assignments](http://shiffman.github.io/randomizer/groups/?id=ljNsIAAQH7&seed=6) -- not final, wait until Friday!
+### [Partners and Room Assignments](http://shiffman.github.io/randomizer/groups/?id=2HNRNuquFv&seed=6)
 
 (If you cannot find your partner, come to the front of the lounge and we'll find you one.)
 
