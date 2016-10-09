@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - amanda  [circle_1](https://alpha.editor.p5js.org/projects/B1DFbXh6),[circle_2](https://alpha.editor.p5js.org/projects/By12WSQC)
   - yeseul [Harmonograph](http://yeseul-itp.tumblr.com/post/151277958587/harmonograph), [Flowing Dots](http://yeseul-itp.tumblr.com/post/151182720042/lissajous-curve)
   * melissa [Rain Drop](http://alpha.editor.p5js.org/projects/Bk9UQHxR)
-  - teresa[Jigsaw Puzzletangram](https://alpha.editor.p5js.org/projects/S1Skr8PC)
+  - teresa[Jigsaw Puzzletangram_hover to change](https://alpha.editor.p5js.org/projects/S1Skr8PC)[Jigsaw Puzzletangram_press to change](https://alpha.editor.p5js.org/projects/S1gp-S3LC)
   - yuan [multiple monster](https://alpha.editor.p5js.org/projects/BJrXrN7C)
   - ariana - http://www.arianavassilopoulou.com/2016/10/05/week4/
   - tong [PONG with function](https://alpha.editor.p5js.org/projects/SkKjeVm0)
