@@ -272,7 +272,7 @@ Link to your homework assignments here.
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
 * Nanou Dimachki -- [Blog] (http://www.nanoud.com/category/icm/),[Editor] (https://alpha.editor.p5js.org/projects/Sk14RE7R)
 * Yuhan-- [Radio] (https://alpha.editor.p5js.org/projects/rypseQEC)
-* Dols -- [NotDone] (https://alpha.editor.p5js.org/projects/ryYpkxVC)
+* Dols -- [Blog] (http://www.chesterdols.com/2016/10/10/harmonograph-elliptical-geometry/), [Harmonograph] (https://alpha.editor.p5js.org/projects/rJiVSKu0)
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
 
 ## Week 5
