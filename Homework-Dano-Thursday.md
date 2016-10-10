@@ -227,9 +227,9 @@ function draw() {
  * Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HydoYCcp) 
  * Jixuan Sun [Sketch1](https://alpha.editor.p5js.org/projects/SylU8h8T),[Sketch2](https://alpha.editor.p5js.org/projects/SkoaWp8p),[Sketch3](https://alpha.editor.p5js.org/projects/SJxQWJva),[Sketch4](https://alpha.editor.p5js.org/projects/ryzxyem6),[Sketch5](https://alpha.editor.p5js.org/projects/rkKnW1ip)
  * Shelley Hu [A Project for Practice AKA I did not spend enough time on this :( ](https://alpha.editor.p5js.org/projects/ByCJLlcT)
-* Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
-* Oriana Neidecker [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp), [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
-* Kenzo Nakamura [Blog Post](http://www.mxkznk.com/2016/09/29/do-you-even-nest-broe-week-4/)
+ * Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
+ * Oriana Neidecker [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp), [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
+ * Kenzo Nakamura [Blog Post](http://www.mxkznk.com/2016/09/29/do-you-even-nest-broe-week-4/)
 
 
 *For anyone having issues with the p5.js editor sign up for a codepen account and fork this pen. [p5.js Editor CodePen](http://codepen.io/sharifh/pen/LRxBjd)
