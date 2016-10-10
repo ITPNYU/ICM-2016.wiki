@@ -111,7 +111,7 @@ function draw() {
   * Ji Young -- [#4 Monster Game] (http://www.jiyoungchun.com/2016/10/06/4-monster-game/), [MonsterGame](https://alpha.editor.p5js.org/projects/rJA2gbVR)
   * Dorothy -- [updated] (http://www.dorothylamzihong.com/single-post/2016/10/04/People-walking-experiment)
   * Yanlin -- [hkdfekw~~](https://alpha.editor.p5js.org/projects/H1BG2GVC)
-  * Or
+  * Or [5 Tones of Emotion](https://github.com/juniorxsound/ICM-Fall-2016/tree/master/5_Tones_of_Emotion)
   * Grant -- [Blog](http://www.grantalanhenry.com/2016/10/06/mickey-warhol/), [Mickey Warhol](https://alpha.editor.p5js.org/projects/SkAhZKEA)
   * Mint -- [Blog](https://alpha.editor.p5js.org/projects/ByRswwgA) -- [Code Clean Up](https://alpha.editor.p5js.org/projects/r1vlmOgR)
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
