@@ -300,7 +300,7 @@ function draw() {
 * Elizabeth White -- [Gemini](https://alpha.editor.p5js.org/full/BJIlAqxT), [and my blog post.] (http://www.elizabethwhiteitp.com/intro-to-computational-media/)
 * Daniella Garcia-Rosales-- animaaation (http://www.0oda.com/)
 * Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/B1QKCFWp)
- Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
+* Oriana Neidecker -- [sketch] (https://alpha.editor.p5js.org/projects/SJy1Odxp)
 
 
 ***
