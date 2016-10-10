@@ -7,6 +7,55 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Web Editor Link] (https://alpha.editor.p5js.org/)
 
+
+
+## Week 5
+
+###  Read / Watch
+* [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
+* Getting Started with p5.js chapters 10-11 also cover the same material.
+* Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
+   * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * p5.dom section of Chapter 13 in Getting Started with P5.js
+   * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
+### Do
+1. In your blog post this week, please include some thoughts on the synthesis workshop, what you liked or didn't like about it, and any documentation of what you made.
+2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+   1. Write a constructor function with just variables and generate one single object.
+   2. Put one or more functions in the constructor function and call them on the object.
+   3. Try making two objects without an array.  Can you make them different?
+   4. Duplicate the object using an array and make as many as you like!
+
+In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+### Example Code and Quiz
+  * [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
+  * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
+
+#### Questions ([example questions](Example-Questions))
+   * your question here
+
+#### Homework Links
+  * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Break code out of `setup()` and `draw()` into functions.
