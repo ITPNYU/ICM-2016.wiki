@@ -56,7 +56,7 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Luqian Chen -- [Week5](http://alpha.editor.p5js.org/projects/BJ-Q2pt0),
    * Yuqiao -- [unlimited](https://alpha.editor.p5js.org/projects/Sy5ImRKC)
-
+   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Fly Triangle] (http://alpha.editor.p5js.org/projects/SkfCjaFC)
 ## Week 4
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1HAyolFZyIMZaxZp6YDtqNBZ3BuFlf5Quj2F-r0GtwV4/edit?usp=sharing)
