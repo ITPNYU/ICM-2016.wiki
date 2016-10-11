@@ -65,6 +65,7 @@ function draw() {
    * Tiri Kananuruk -- [ICM w5 : Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [gelatin mami](https://alpha.editor.p5js.org/projects/H1P-pP5C)
    * Alex Zimmer -- [flying objects w5, amz] (http://alpha.editor.p5js.org/projects/HJR3ZO9C)
    * Dong Chan Kim -- [Week5](https://alpha.editor.p5js.org/projects/SJflbK5R)
+   * Ziyu -- [one object](https://alpha.editor.p5js.org/projects/ryw_i9FA)
 
 ## Week 4
 1. TEST YOURSELF
