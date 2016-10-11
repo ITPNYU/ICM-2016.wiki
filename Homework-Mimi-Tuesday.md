@@ -51,6 +51,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * If ball1 and ball2 are closing, how to make only these two balls change color?
+   * Nouf - Can you help me figure out why it deletes that first balloon attached to a string if i click on another balloon in my sketch?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
