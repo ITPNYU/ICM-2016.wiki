@@ -113,6 +113,7 @@ function draw() {
    * Ziyu -- [Blog - Gradients](http://www.ziyuhe.info/icm/2016/10/3/class-004)
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Dizzy Triangle] (
 https://alpha.editor.p5js.org/projects/SkK1Zqg0)
+*Paula Leonvendagar _ <iframe src="https://alpha.editor.p5js.org/embed/Syte2F5C"></iframe>
 
 ## Week 3
 1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1nDnYC7yV_ovJL_fwcwAHHJohIUuOGLFqh6YioyrzXxk/edit?usp=sharing)
