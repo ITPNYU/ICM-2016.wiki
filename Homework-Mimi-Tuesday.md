@@ -63,6 +63,7 @@ function draw() {
    * Chloe Gao - [Puzzle Time] (http://itp.cgao.me/itp/icm/2016/10/10/ICM-week5.html), [Week5_Puzzle Time] (https://alpha.editor.p5js.org/projects/Byg24W5C)
    * Yihan - [Week5_ICM](https://alpha.editor.p5js.org/projects/H1CE9G50)
    * Tiri Kananuruk -- [ICM w5 : Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [gelatin mami](https://alpha.editor.p5js.org/projects/H1P-pP5C)
+   * Alex Zimmer -- [flying objects w5, amz] (http://alpha.editor.p5js.org/projects/HJR3ZO9C)
 
 ## Week 4
 1. TEST YOURSELF
