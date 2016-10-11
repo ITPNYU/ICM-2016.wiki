@@ -46,7 +46,7 @@ function draw() {
   * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
 
 #### Questions ([example questions](Example-Questions))
-   * your question here
+   * Is there a way to change the 'Loading' text that appears when using the preload() function?
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
