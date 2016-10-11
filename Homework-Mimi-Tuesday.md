@@ -56,7 +56,8 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Luqian Chen -- [Week5](http://alpha.editor.p5js.org/projects/BJ-Q2pt0),
    * Yuqiao -- [unlimited](https://alpha.editor.p5js.org/projects/Sy5ImRKC)
-   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Fly Triangle] (http://alpha.editor.p5js.org/projects/SkfCjaFC) 
+   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Fly Triangle] (http://alpha.editor.p5js.org/projects/SkfCjaFC)
+   * Samantha Schulman -- [Week 5 Blog](http://www.samanthaschulman.com/2016/10/11/icm-week-5-hw/), [Butterflies update sketch](https://alpha.editor.p5js.org/projects/S1h9FrY0)
 
 ## Week 4
 1. TEST YOURSELF
