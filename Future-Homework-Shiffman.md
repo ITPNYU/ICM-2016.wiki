@@ -41,5 +41,14 @@ function draw() {
   * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
   * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
   * Examples
-    * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SyNeazcR)
+    * Objects
+      * [Single Zoog Object](http://alpha.editor.p5js.org/projects/HJ3DSm9A)
+      * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SyNeazcR)
+    * Arrays
+      * [A Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
+      * [Two Snake Objects](http://alpha.editor.p5js.org/projects/ry8kMm9A)
+      * [Multiple Zoog objects in an array](http://alpha.editor.p5js.org/projects/ByjDZX5R)
+      * [Interactive Stripes](http://alpha.editor.p5js.org/projects/SJRI1mqC)
+      * [MousePressed Adding a New Object](http://alpha.editor.p5js.org/projects/SJysg7c0)
+      * [An Array of Buttons](http://alpha.editor.p5js.org/projects/ByLFGX5R)
   * Optional take-home quiz coming soon
