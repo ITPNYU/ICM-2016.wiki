@@ -61,7 +61,7 @@ function draw() {
    * Younho Lee - [Week 5 Blog] (http://iunolee.cafe24.com/2016/10/11/icm_w5-vote-for-president/),  [Vote for president] (http://alpha.editor.p5js.org/projects/rJ2LoJ9C)
    * Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
    * Chloe Gao - [Puzzle Time] (http://itp.cgao.me/itp/icm/2016/10/10/ICM-week5.html), [Week5_Puzzle Time] (https://alpha.editor.p5js.org/projects/Byg24W5C)
- * Yihan -- [W5_Sun](https://alpha.editor.p5js.org/projects/H1CE9G50)
+  * Yihan -- [W5_Sun](https://alpha.editor.p5js.org/projects/H1CE9G50)
 
 ## Week 4
 1. TEST YOURSELF
