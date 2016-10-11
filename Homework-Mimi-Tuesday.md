@@ -67,6 +67,8 @@ function draw() {
    * Dong Chan Kim -- [Week5](https://alpha.editor.p5js.org/projects/SJflbK5R)
    * Ziyu -- [one object](https://alpha.editor.p5js.org/projects/ryw_i9FA)
    * Sean Kim --[flying ET]In Progress (http://www.theseankim.com/2016/10/08/icm-5th-week-hw)
+* paula Leonvendagar  [Worms as objetcs/ words in array]. http://www.paulaleonvendagar.com/2016/10/11/worms-as-objetcs/
+- https://alpha.editor.p5js.org/projects/Syte2F5C
 
 ## Week 4
 1. TEST YOURSELF
