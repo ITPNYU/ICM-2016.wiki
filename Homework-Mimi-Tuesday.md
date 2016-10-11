@@ -59,7 +59,7 @@ function draw() {
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [Fly Triangle] (http://alpha.editor.p5js.org/projects/SkfCjaFC)
    * Samantha Schulman -- [Week 5 Blog](http://www.samanthaschulman.com/2016/10/11/icm-week-5-hw/), [Butterflies update sketch](https://alpha.editor.p5js.org/projects/S1h9FrY0)
    * Younho Lee - [Week 5 Blog] (http://iunolee.cafe24.com/2016/10/11/icm_w5-vote-for-president/),  [Vote for president] (http://alpha.editor.p5js.org/projects/rJ2LoJ9C)
-* Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
+   * Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
 
 ## Week 4
 1. TEST YOURSELF
