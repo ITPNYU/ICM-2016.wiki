@@ -54,6 +54,7 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Luqian Chen -- [Week5](http://alpha.editor.p5js.org/projects/BJ-Q2pt0),
 
 ## Week 4
 1. TEST YOURSELF
