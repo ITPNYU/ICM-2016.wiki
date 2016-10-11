@@ -119,7 +119,7 @@ function draw() {
   * DANIELLA [blog] (http://www.0oda.com/bubble-drawing-with-p5/)
   * Shelley [Sketch "Party"](https://alpha.editor.p5js.org/projects/B1DM3IgA)
   * Alex [Baseball] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [cracked screen] (https://alpha.editor.p5js.org/projects/BkeI46MR)
-  * Oriana [Sketch] (https://alpha.editor.p5js.org/projects/ry0Iw0YA)
+  * Oriana [Sketch] (https://alpha.editor.p5js.org/projects/ry0Iw0YA) [Blog] (http://www.orianan.com/2016/10/11/the-lovers/)
 
 
 
