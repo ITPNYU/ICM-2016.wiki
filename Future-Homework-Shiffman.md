@@ -53,4 +53,4 @@ function draw() {
       * [MousePressed Adding New Images](http://alpha.editor.p5js.org/projects/HJvzCr90)
       * [An Array of Buttons](http://alpha.editor.p5js.org/projects/ByLFGX5R)
       * [Checking Objects Intersection](http://alpha.editor.p5js.org/projects/BJEYSU90)
-  * Optional take-home quiz coming soon
+  * Optional take-home [quiz](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
