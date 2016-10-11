@@ -135,7 +135,7 @@ https://alpha.editor.p5js.org/projects/SkK1Zqg0)
    * Younho Lee -- [ICM_W3_Collaboration w/Lucie] (http://iunolee.cafe24.com/2016/09/26/icm_w3-collaboration-wlucie/)  
    * Luqian Chen -- [Teamwork w/Younho] (https://alpha.editor.p5js.org/projects/BJyBx_vT)
    * Ziyu + Paula -- [Blog site](http://www.ziyuhe.info/icm/2016/9/26/class-003) and [Sketch - We Pause Between Orbits](https://alpha.editor.p5js.org/projects/HJ0xFDDp)
-   * Yihan -- [Week 3_ICM BLOG](https://docs.google.com/a/nyu.edu/document/d/1d-gX6Jro_aJ1AThp1XpIUTnpDl3ct-1fVVhRRBHGXTE/edit?usp=sharing) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
+   * Yihan -- [Week 3_ICM BLOG](http://www.yiiihan.com/blog/2016/09/30/week-3_-icm_-alex-yihan/) and [ Alex&Yihan ](https://alpha.editor.p5js.org/projects/ryGLitDT)
    * Nouf + Chloe -- [Motion Detection Animation](http://www.noufaljo.com/?p=42) and [Animation Circles](https://alpha.editor.p5js.org/projects/ryv1fbwa) -- you need to open code in p5 desktop editor. Web will not support it
    * Yuqiao -- [ICM week3](http://www.yuqiaoq.com/2016/09/27/icm-week_3/),c(http://alpha.editor.p5js.org/projects/By1SUzO6),with Sean
    * Sean -- [ICM HW Week3] (http://www.theseankim.com/category/icm/) [The Universe] with Yuqiao (http://alpha.editor.p5js.org/projects/By1SUzO6)
