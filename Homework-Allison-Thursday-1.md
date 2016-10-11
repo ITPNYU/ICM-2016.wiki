@@ -72,7 +72,7 @@ Based on the fill() usage, I would expect only the shapes after the strokeWeight
 
 * Bryan Hsu - [documentation] (http://www.bryanhsu.com/blog?category=Intro+to+Comp+Media), [Tetrigo] (https://alpha.editor.p5js.org/projects/SybNJPI3) 
 
-* Jacquelyn Zen -- [Documentation] (http://jackiezen.com/ICM/), [Hot Dog Cart] (https://alpha.editor.p5js.org/projects/SkgtDoXyn)
+* Jacquelyn Zen -- [Documentation] (http://jackiezen.com/ICM/#week1), [Hot Dog Cart] (https://alpha.editor.p5js.org/projects/SkgtDoXyn)
 
 * Laura Kerry - [Blog] (http://www.laurakerry.com/category/icm/), [Rubin Vase] (https://alpha.editor.p5js.org/projects/ByBIpLDn)
 
@@ -161,7 +161,7 @@ I have this, and right now it picks the same background every time I run the cod
 
 * Dominic Barrett [ICM Homework 2: Movement](http://www.dominicbarrett.com/itpblog/?p=55), [Circles-Lines-Size-Time](https://alpha.editor.p5js.org/projects/HkTF0Khh)
 
-* Jacquelyn Zen --  [Documentation](http://jackiezen.com/ICM/), [Animated Hot Dog Cart](https://alpha.editor.p5js.org/projects/SkgtDoXyn)
+* Jacquelyn Zen --  [Documentation](http://jackiezen.com/ICM/#week2), [Animated Hot Dog Cart](https://alpha.editor.p5js.org/projects/SkgtDoXyn)
 
 * Jeff Park - [Documentation](http://www.jeff-park.com/2016/09/21/animation-with-variables/), [UFO crash] (https://alpha.editor.p5js.org/projects/r1f5d8lp)
 
@@ -290,7 +290,7 @@ experience. Things to try:
 
 * Bryan Hsu and Grau Puche Recarens - [Breathe In and Out] (https://alpha.editor.p5js.org/projects/SyZG0BV6);[Grau's post] (http://www.graupuche.info/blog/blog9_team.html);
 
-* Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/), [Chris' Blog Post] (http://www.chrissyelie.com/category/intro-to-computational-media/)
+* Jacquelyn Zen & Chris Hall - [Cats Galore] (https://alpha.editor.p5js.org/projects/HJWFwcKa), [Jackie's Documentation] (http://jackiezen.com/ICM/#week3), [Chris' Blog Post] (http://www.chrissyelie.com/category/intro-to-computational-media/)
 
 * Laura Kerry & Lindsey Daniels - [Button Factory] (https://alpha.editor.p5js.org/projects/HJvinnt6), [Lindsey's Blog] (http://www.lindseydoes.com/2016/09/29/buttons-on-buttons/) 
 
@@ -396,7 +396,7 @@ Link to your homework assignments here.
 * Pilar Gómez- [bouncing ball-rework with functions](https://alpha.editor.p5js.org/projects/HkGvlJ4A)
 * Chris Hall - [fire fox version 2] (https://alpha.editor.p5js.org/projects/SyJtrCmR), [blog] (http://www.chrissyelie.com/2016/10/06/reworking-the-fire-fox/)
 
-* Jacquelyn Zen - [I TRIED] (https://alpha.editor.p5js.org/projects/B1uAsPd3)
+* Jacquelyn Zen - [I TRIED] (https://alpha.editor.p5js.org/projects/B1uAsPd3), [Documentation](http://jackiezen.com/ICM/#week4)
 
 ## Week 5
 
@@ -449,3 +449,5 @@ class can be found here.
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
+
+* Jacquelyn Zen - [Camping in the Woods](https://alpha.editor.p5js.org/projects/Byvb_UuA), [Documentation](http://jackiezen.com/ICM/#week5)
