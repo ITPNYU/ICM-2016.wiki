@@ -49,6 +49,6 @@ function draw() {
       * [Two Snake Objects](http://alpha.editor.p5js.org/projects/ry8kMm9A)
       * [Multiple Zoog objects in an array](http://alpha.editor.p5js.org/projects/ByjDZX5R)
       * [Interactive Stripes](http://alpha.editor.p5js.org/projects/SJRI1mqC)
-      * [MousePressed Adding a New Gravity ball Object](http://alpha.editor.p5js.org/projects/SJysg7c0)
+      * [MousePressed Adding a New Gravity Ball Object](http://alpha.editor.p5js.org/projects/SJysg7c0)
       * [An Array of Buttons](http://alpha.editor.p5js.org/projects/ByLFGX5R)
   * Optional take-home quiz coming soon
