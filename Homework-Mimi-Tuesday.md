@@ -62,7 +62,7 @@ function draw() {
    * Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
    * Chloe Gao - [Puzzle Time] (http://itp.cgao.me/itp/icm/2016/10/10/ICM-week5.html), [Week5_Puzzle Time] (https://alpha.editor.p5js.org/projects/Byg24W5C)
    * Yihan - [Week5_ICM](https://alpha.editor.p5js.org/projects/H1CE9G50)
-   * Tiri Kananuruk -- [Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [mami](https://alpha.editor.p5js.org/projects/H1P-pP5C)
+   * Tiri Kananuruk -- [Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [gelatin mami](https://alpha.editor.p5js.org/projects/H1P-pP5C)
 
 ## Week 4
 1. TEST YOURSELF
