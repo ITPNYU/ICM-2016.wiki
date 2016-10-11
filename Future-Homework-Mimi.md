@@ -1,4 +1,4 @@
-## Week 5
+## Week 6
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/12CfWe5ukLe4rtzl0kODFsNekhNliwVIiEQCoMp6IQ6Y/edit?usp=sharing)
 
@@ -20,11 +20,8 @@
 
 4. Examples
    - In Class:
-      * [Array of Balls](http://alpha.editor.p5js.org/projects/ByszOYZ0)
-      * [Generate Elements](http://alpha.editor.p5js.org/projects/HyzXtAf0)
-      * [Select Elements](http://alpha.editor.p5js.org/projects/HynV7JXR)
-      * [Callback on Elements](http://alpha.editor.p5js.org/projects/Sy9chRGR)
-      * [Slider](http://alpha.editor.p5js.org/projects/SJyE1ym0)
+      * [Array of Balls: isNear, isClicked](http://alpha.editor.p5js.org/projects/SJeeyiqR)
+      * [Manipulating Webpages](http://alpha.editor.p5js.org/projects/ByzUvY5C)
    - [Video Examples for Video Chapter 8](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 12](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
 
