@@ -20,12 +20,17 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
    - Chapter 12 in Getting Started with P5.js
    - Additional Resources
+      * In class
+         * [List of Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+         * [Element Reference Page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+         * [element.animate()](https://developer.mozilla.org/en-US/docs/Web/API/Element/animate)
+         * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
       - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
       - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
       - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
       - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
-4. Examples
+4. Examples + Resources
    - In Class:
       * [Array of Balls: isNear, isClicked](http://alpha.editor.p5js.org/projects/SJeeyiqR)
       * [Manipulating Webpages](http://alpha.editor.p5js.org/projects/ByzUvY5C)
