@@ -62,7 +62,7 @@ function draw() {
    * Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
    * Chloe Gao - [Puzzle Time] (http://itp.cgao.me/itp/icm/2016/10/10/ICM-week5.html), [Week5_Puzzle Time] (https://alpha.editor.p5js.org/projects/Byg24W5C)
    * Yihan - [Week5_ICM](https://alpha.editor.p5js.org/projects/H1CE9G50)
-   * Tiri Kananuruk -- [ICM w5 : Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [gelatin mami](https://alpha.editor.p5js.org/projects/H1P-pP5C)
+   * Tiri Kananuruk -- [ICM w5 : Gelatin Mami](http://xxx.tiri.xxx/gelatin-mami/) , [gelatin mami new](http://alpha.editor.p5js.org/projects/H1Wgjs5A)
    * Alex Zimmer -- [flying objects w5, amz] (http://alpha.editor.p5js.org/projects/HJR3ZO9C)
    * Dong Chan Kim -- [Week5](https://alpha.editor.p5js.org/projects/SJflbK5R)
    * Ziyu -- [one object](https://alpha.editor.p5js.org/projects/ryw_i9FA)
