@@ -60,6 +60,8 @@ function draw() {
    * Samantha Schulman -- [Week 5 Blog](http://www.samanthaschulman.com/2016/10/11/icm-week-5-hw/), [Butterflies update sketch](https://alpha.editor.p5js.org/projects/S1h9FrY0)
    * Younho Lee - [Week 5 Blog] (http://iunolee.cafe24.com/2016/10/11/icm_w5-vote-for-president/),  [Vote for president] (http://alpha.editor.p5js.org/projects/rJ2LoJ9C)
    * Nouf Aljowaysir - [Balloon Game Weeeeeeeeeeeeee] (http://www.noufaljo.com/?p=67), [Week5_Balloon Game] (https://alpha.editor.p5js.org/projects/r1mB-g9A)
+   * Chloe Gao - [Puzzle Time] (http://itp.cgao.me/itp/icm/2016/10/10/ICM-week5.html), [Week5_Puzzle Time] (https://alpha.editor.p5js.org/projects/Byg24W5C)
+
 
 ## Week 4
 1. TEST YOURSELF
