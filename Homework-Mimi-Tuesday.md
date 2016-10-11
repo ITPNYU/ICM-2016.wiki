@@ -66,6 +66,7 @@ function draw() {
    * Alex Zimmer -- [flying objects w5, amz] (http://alpha.editor.p5js.org/projects/HJR3ZO9C)
    * Dong Chan Kim -- [Week5](https://alpha.editor.p5js.org/projects/SJflbK5R)
    * Ziyu -- [one object](https://alpha.editor.p5js.org/projects/ryw_i9FA)
+   * Sean Kim --[flying ET]In Progress (http://www.theseankim.com/2016/10/08/icm-5th-week-hw)
 
 ## Week 4
 1. TEST YOURSELF
