@@ -40,5 +40,6 @@ function draw() {
   * [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
   * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
-  * in editor code examples coming soon
+  * Examples
+    * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SyNeazcR)
   * Optional take-home quiz coming soon
