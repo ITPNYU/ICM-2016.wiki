@@ -67,7 +67,7 @@ function draw() {
    - Oriana Neidecker
    - Roi Lev
    - Sharif Al-hadidi
-   - Vesna Gamez-Djokic
+   - Vesna Djokic
    - Shelley Hu" 
    - Zhuoxi Song"
 
