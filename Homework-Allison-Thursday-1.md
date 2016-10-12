@@ -454,4 +454,4 @@ Add links to your homework (blog post and sketch) here.
 
 * Steven Simon - [Pop the Balloons](https://alpha.editor.p5js.org/projects/rJsZYSoC), [Documentation](http://stevenraysimon.com/itp/compMedia.html)
 
-* Dominic Barrett - [Sound Balls](http://alpha.editor.p5js.org/projects/SkcYoLKR),[Blog Post](http://www.dominicbarrett.com/itpblog/?p=112)
+* Dominic Barrett - [Sound Balls](http://alpha.editor.p5js.org/projects/SkcYoLKR), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=112)
