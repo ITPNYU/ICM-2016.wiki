@@ -64,7 +64,7 @@ function draw() {
   * Katie -- [Branching Out: ICM PComp Synthesis] (http://www.katattakacs.com/itp/2016/10/12/branching-out-icm-and-pcomp-synthesis-workshop/), [Raining: The Re-Return] (http://www.katattakacs.com/itp/2016/10/12/raining-the-re-return/), [The Rains Sketch] (https://alpha.editor.p5js.org/projects/SJ5HJUE0) 
   * Jade -- 
   * Eric -- 
-  * Jenny -- [Synthesis: Push-Button Mickeys] (https://alpha.editor.p5js.org/projects/Bkn53DFR), [Synthesis Blog Post] (jlimetc.tumblr.com/post/151666259747/push-button-mickeys)
+  * Jenny -- [Synthesis: Push-Button Mickeys] (https://alpha.editor.p5js.org/projects/Bkn53DFR), [Video of Mickeys] (https://www.youtube.com/watch?v=bW1l1A28Vxo&feature=youtu.be)
   * Alexia -- 
   * Ji Young --
   * Dorothy --
