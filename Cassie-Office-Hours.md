@@ -8,5 +8,5 @@ add your name below
 * 12:30 PM - 1:00 PM:
 * 1:30 PM - 2:00 PM:
 * 2:00 PM - 2:30 PM:
-* 2:30 PM - 3:00 PM:
+* 2:30 PM - 3:00 PM:Stephanie again-A question re: objects and objects constructors within other objects? i.e. can I make a new oscillator within an object?
 * 3:30 PM - 4:00 PM: 
