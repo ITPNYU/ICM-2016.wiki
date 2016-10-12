@@ -72,7 +72,7 @@ function draw() {
   - cris
   - stephanie
   - annie
-  - lin 
+  - lin [Blog - Bird in Rainy Day](http://www.linyang.info/2016/10/11/bird-in-rainy-day/#more-363), [Sketch - Bird in Rainy Day](https://alpha.editor.p5js.org/projects/B1WvPkdR)
   - ellen
   - shivanku 
   - sebastian
