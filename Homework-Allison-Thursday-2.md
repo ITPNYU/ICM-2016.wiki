@@ -320,9 +320,12 @@ class can be found here.
 
 ### Questions
 
-Add your questions here.
+* Kriphcak - Is there an easy way to draw a line pointing at the mouse but keeping it's own, unique length?
+* Kripchak - Can you do a splice command within an object? Is that a frowned upon practice??
+* Kripchak - Methods for doing delays, timers, etc.
 
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50)
+* Michael Kripchak - [Alien Fuz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
