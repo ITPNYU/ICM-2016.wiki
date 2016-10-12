@@ -453,3 +453,5 @@ Add links to your homework (blog post and sketch) here.
 * Jacquelyn Zen - [Camping in the Woods](https://alpha.editor.p5js.org/projects/Byvb_UuA), [Documentation](http://jackiezen.com/ICM/#week5)
 
 * Steven Simon - [Pop the Balloons](https://alpha.editor.p5js.org/projects/rJsZYSoC), [Documentation](http://stevenraysimon.com/itp/compMedia.html)
+
+* Dominic Barrett - [Sound Balls](http://alpha.editor.p5js.org/projects/SkcYoLKR),[Blog Post](http://www.dominicbarrett.com/itpblog/?p=112)
