@@ -44,6 +44,16 @@ function draw() {
   * [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
   * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
+  * examples (in editor)
+      * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SyNeazcR)
+      * [A Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
+      * [Two Snake Objects](http://alpha.editor.p5js.org/projects/ry8kMm9A)
+      * [Interactive Stripes](http://alpha.editor.p5js.org/projects/SJRI1mqC)
+      * [MousePressed Adding New Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SJysg7c0)
+      * [MousePressed Adding New Images](http://alpha.editor.p5js.org/projects/HJvzCr90)
+      * [An Array of Buttons](http://alpha.editor.p5js.org/projects/ByLFGX5R)
+      * [Checking Objects Intersection](http://alpha.editor.p5js.org/projects/BJEYSU90)
+  * [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
 
 #### Questions ([example questions](Example-Questions))
    * your question here
