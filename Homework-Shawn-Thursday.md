@@ -57,6 +57,7 @@ function draw() {
  
 #### Homework Links
    * Shawn -- [Ball Object](http://alpha.editor.p5js.org/projects/rye05zZER), [Ball Object Array] (http://alpha.editor.p5js.org/projects/HkaI7GVA)
+   * Alejandro -- [Objects Array Sketch](https://alpha.editor.p5js.org/projects/H1cGfQ3R) --   
 
 ## Week 4
 1. DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
