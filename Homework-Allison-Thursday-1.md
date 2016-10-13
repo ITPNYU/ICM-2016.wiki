@@ -473,3 +473,5 @@ Add links to your homework (blog post and sketch) here.
 * Grau Puche - [I think I know how it works...] (http://alpha.editor.p5js.org/projects/HyPNb7TC), [blogpost] (graupuche.info/blog/blog14_object.html)
 
 * Lindsey Daniels- [Non-working Drop Flowers :(] (https://alpha.editor.p5js.org/projects/r1B_i-aA)
+
+* Richard Lapham - [Spinny Flower](https://alpha.editor.p5js.org/projects/B17Z9LSR), [blog](http://www.richardlaphamblog.com/?p=392)
