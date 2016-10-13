@@ -21,6 +21,7 @@
   - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
   - worksheet/quiz coming soon
   - editor and in-class examples coming soon
+  - [slider dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
 
 #### Questions ([example questions](Example-Questions))
 * question
