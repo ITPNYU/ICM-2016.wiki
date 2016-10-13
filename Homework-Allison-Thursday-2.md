@@ -327,6 +327,8 @@ class can be found here.
 * Carlie - Also more info about time, especially when you want to do the function in certain kind of condition and clear some earlier function at the same time.
 * Dols - Can we review multiple .js files and how to reference functions from those files?
 * Dols - What are the differences in prototype and constructor functions?  When is one used over another?
+* David - How can we upload a different typeface to P5js and be rid of the "communist" Helvetica?  
+* David- If I copy and paste code does that still mean I am coding?      
 
 ### Homework links
 
@@ -334,3 +336,4 @@ Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50)
 * Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
 * Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R), [Constellation] (https://alpha.editor.p5js.org/projects/SyQUCzTC)
+* David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
