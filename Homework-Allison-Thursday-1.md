@@ -457,3 +457,5 @@ Add links to your homework (blog post and sketch) here.
 * Dominic Barrett - [Sound Balls](http://alpha.editor.p5js.org/projects/SkcYoLKR), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=112)
 
 * Jeff Park - [Snowflakes] (https://alpha.editor.p5js.org/full/rJe5ToIn0), [Blog post] (http://www.jeff-park.com/2016/10/13/snowflakes-and-synthesis/)
+
+* Chris Hall - [Autumn in New York] (https://alpha.editor.p5js.org/projects/SyHISvhC)
