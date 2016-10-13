@@ -73,7 +73,7 @@ function draw() {
   * Grant -- 
   * Mint --
   * Patrick -- 
-  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[Synthesis : blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/)
+  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/)
   * Roxanne -- 
   * Ishaan -- 
 
