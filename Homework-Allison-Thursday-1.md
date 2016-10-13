@@ -459,3 +459,5 @@ Add links to your homework (blog post and sketch) here.
 * Jeff Park - [Snowflakes] (https://alpha.editor.p5js.org/full/rJe5ToIn0), [Blog post] (http://www.jeff-park.com/2016/10/13/snowflakes-and-synthesis/)
 
 * Chris Hall - [Autumn in New York] (https://alpha.editor.p5js.org/projects/SyHISvhC)
+
+* Bryan Hsu - [Kissboy 2] (https://alpha.editor.p5js.org/projects/BJltko3R), [Blog] (http://www.bryanhsu.com/blog/2016/10/13/intro-to-comp-media-kissboy-2)
