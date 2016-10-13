@@ -445,6 +445,7 @@ class can be found here.
 
 * Can we go over the code for video capture as laid out in the p5.js book? My camera turns on but no image turns up...
 * Jacquelyn Zen - How can I give varying random speeds to each new object that is created? +1 for this comment - Chris Hall
+* Can we time how long an action has been happening? if the user has been doing this specific thing for x amount of time, do this...
 
 ### Homework links
 
