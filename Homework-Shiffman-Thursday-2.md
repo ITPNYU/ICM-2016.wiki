@@ -66,7 +66,7 @@ function draw() {
   * Eric -- [Trippy 3rd](https://alpha.editor.p5js.org/projects/r1gZE7rEC),[Synthesis Blog:Trippy 2nd](http://www.wenqili.com/blog/2016/10/07/icm-synthesis/)
   * Jenny -- [Synthesis: Push-Button Mickeys] (https://alpha.editor.p5js.org/projects/Bkn53DFR), [Video of Mickeys] (https://www.youtube.com/watch?v=bW1l1A28Vxo&feature=youtu.be)
   * Alexia -- 
-  * Ji Young --
+  * Ji Young -- [Synthesis Workshop](http://www.jiyoungchun.com/2016/10/08/synthesis-workshop-extended-mario-monster-game-project/), [Apple Pick](https://alpha.editor.p5js.org/projects/HyWDuSp0)
   * Dorothy --
   * Yanlin -- 
   * Or [Synthesis](http://itp.orfleisher.com/2016/10/10/synthesis-icm-physcomp-%E2%99%A5/), [Serial Drum Machine](http://itp.orfleisher.com/2016/10/10/physical-computing-lesson6/), [leapo](http://itp.orfleisher.com/2016/10/13/icm-lesson-6/)
