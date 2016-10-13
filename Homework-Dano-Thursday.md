@@ -6,7 +6,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 [Web Editor Link] (https://alpha.editor.p5js.org/)
-
 # Week 7
 
 * READ / REVIEW
@@ -28,8 +27,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * EXAMPLE CODE
   - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+  - worksheet/quiz coming soon
+  - editor and in-class examples coming soon
+  - [slider dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
   - [worksheet/quiz coming soon](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-  - 
 
 #### Questions ([example questions](Example-Questions))
 * question
@@ -39,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add Homework Here
 * homework
+
 
 
 ## Week 5
