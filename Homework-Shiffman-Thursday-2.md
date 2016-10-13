@@ -69,7 +69,7 @@ function draw() {
   * Ji Young --
   * Dorothy --
   * Yanlin -- 
-  * Or --
+  * Or [Synthesis](http://itp.orfleisher.com/2016/10/10/synthesis-icm-physcomp-%E2%99%A5/), [Serial Drum Machine](http://itp.orfleisher.com/2016/10/10/physical-computing-lesson6/), [leapo](http://itp.orfleisher.com/2016/10/13/icm-lesson-6/)
   * Grant -- 
   * Mint --
   * Patrick -- 
