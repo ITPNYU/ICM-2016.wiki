@@ -74,7 +74,7 @@ function draw() {
   * Mint --
   * Patrick -- 
   * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/)
-  * Roxanne -- 
+  * Roxanne -- [Pop Flowers](https://alpha.editor.p5js.org/projects/BkuRlLn0)
   * Ishaan -- 
 
 ## Week 4
