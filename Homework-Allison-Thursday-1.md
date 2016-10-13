@@ -467,3 +467,5 @@ Add links to your homework (blog post and sketch) here.
 * Laura Kerry - [Tree-ish] (http://alpha.editor.p5js.org/projects/r1qgkO2R)
 
 *Pilar Gomez- [Synthesis blog post] (http://itp.pilargomezruiz.com/2016/10/12/synthesis-etch-a-sketch-potentiometers/)
+
+* Anne-Michelle Gallero - [ Election 2016 ] (https://alpha.editor.p5js.org/projects/r1dxVfaC), [Blog](http://www.a-m-gallero.com/2016/10/13/icm-week-5-arrays-and-objects/), [Synthesis](http://www.a-m-gallero.com/2016/10/12/icm-pcom-synthesis-week-5/)
