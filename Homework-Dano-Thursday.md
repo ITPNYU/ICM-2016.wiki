@@ -58,7 +58,7 @@ function draw() {
    - Chetan Hasabnis [Blog: Shooting Game] (http://www.chetanhasabnis.com/intro-to-physical-computing), [shooting code](https://alpha.editor.p5js.org/projects/S14Vnz3R), [joystick controller](https://alpha.editor.p5js.org/projects/HJcf6zs0) 
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
-   - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/)
+   - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/2016/10/13/leather-nun/)
    - Jina Jung [Painting](http://www.jinajungitp.com/category/com/),[Code](https://alpha.editor.p5js.org/projects/HJD4lm3C)
    - Jingru Yin
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
