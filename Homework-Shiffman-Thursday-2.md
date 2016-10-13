@@ -60,7 +60,7 @@ function draw() {
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-  * Yun -- 
+  * Yun -- [Synthesis](http://www.seetheunseen.xyz/2016/10/07/phycompicm-synthesis-raindrop-with-a-moisture-sensor/), [Dot Movements using Math](https://alpha.editor.p5js.org/projects/r1PQTBTR)
   * Katie -- [Branching Out: ICM PComp Synthesis] (http://www.katattakacs.com/itp/2016/10/12/branching-out-icm-and-pcomp-synthesis-workshop/), [Raining: The Re-Return] (http://www.katattakacs.com/itp/2016/10/12/raining-the-re-return/), [The Rains Sketch] (https://alpha.editor.p5js.org/projects/SJ5HJUE0) 
   * Jade -- 
   * Eric -- 
