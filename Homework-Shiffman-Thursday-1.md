@@ -63,7 +63,7 @@ function draw() {
   - amanda
   - yeseul 
   * melissa 
-  - teresa
+  - teresa-- [Synthesis](http://www.tianrandesign.com/2016/10/11/icm-week5-magnetic-circle/), [Magnetic circle](https://alpha.editor.p5js.org/projects/Sk_pwFKR)
   - yuan 
   - ariana - http://www.arianavassilopoulou.com/2016/10/13/synthesis-week5/
   - tong [synthesis](http://www.xitongxu.com/2016/10/11/synthesis-pong/),[Falling balls](http://www.xitongxu.com/2016/10/13/falling-balls/),[code] (http://alpha.editor.p5js.org/projects/ryH4jK2A)
