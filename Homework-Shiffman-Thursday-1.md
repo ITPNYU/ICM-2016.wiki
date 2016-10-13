@@ -65,7 +65,7 @@ function draw() {
   * melissa 
   - teresa
   - yuan 
-  - ariana 
+  - ariana - http://www.arianavassilopoulou.com/2016/10/13/synthesis-week5/
   - tong
   - rushali 
   * miao 
