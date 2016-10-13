@@ -343,3 +343,4 @@ Add links to your homework (blog post and sketch) here.
 * Yuhan - [shooting balls] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
 * dimos - [Blog] (https://alpha.editor.p5js.org/projects/rk3b6IpC)
 * Dani --- [Pop My Bubbles (Work in Progress!)] (https://alpha.editor.p5js.org/projects/rJ1igt30)
+* Nanou-- [trump&Hillary] (https://alpha.editor.p5js.org/projects/rkQ4dSaR)
