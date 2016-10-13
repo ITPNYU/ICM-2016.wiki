@@ -57,7 +57,7 @@ function draw() {
    - Alex Fast
    - Chetan Hasabnis
    - Daniella Garcia
-   - Dror Dov Ayalon
+   - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White
    - Jina Jung
    - Jingru Yin
@@ -121,6 +121,8 @@ function draw() {
   * Alex [Baseball] (https://alpha.editor.p5js.org/projects/B1sxMW5a) [cracked screen] (https://alpha.editor.p5js.org/projects/BkeI46MR)
   * Oriana [Sketch] (https://alpha.editor.p5js.org/projects/ry0Iw0YA) [Blog] (http://www.orianan.com/2016/10/11/the-lovers/)
   * Sharif Hadidi [My app design](http://sharifhadidi.tumblr.com/post/151665147353/roommate-sanity-application)
+  * Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/10/device-motion-and-orientation-data/)
+
 
 
 
@@ -232,6 +234,8 @@ function draw() {
  * Daniella [ A PALM TREE! (maybe?] http://www.0oda.com/palmera-looopa/
  * Oriana Neidecker [Praise sketch](https://alpha.editor.p5js.org/projects/rJeUHMcp), [Blog](http://www.orianan.com/2016/09/29/in-praise-of-loops/)
  * Kenzo Nakamura [Blog Post](http://www.mxkznk.com/2016/09/29/do-you-even-nest-broe-week-4/)
+ * Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
+
 
 
 *For anyone having issues with the p5.js editor sign up for a codepen account and fork this pen. [p5.js Editor CodePen](http://codepen.io/sharifh/pen/LRxBjd)
