@@ -60,6 +60,7 @@ function draw() {
    * Alejandro -- [Objects Array Sketch](https://alpha.editor.p5js.org/projects/H1cGfQ3R) --   
    * Nitish -- Catch the Greens [, Mouse version](https://alpha.editor.p5js.org/full/SkThw62R)[, Potentiometer version](https://alpha.editor.p5js.org/projects/rkBsD6h0) [, Documentation](http://www.nitishitp.com/icm#icmassignment5)
    * Jesal -- [Blog Post on Mixing Two Worlds] (http://jesaltrivedi.com/2016/10/10/compliation-day-digital-and-physical-become-one/)
+   * Regina -- [Almost there-Sketch] (https://alpha.editor.p5js.org/projects/BkX_muY0) [I gotta keep on...-Blog](https://regina-cantu.squarespace.com/lola-does-itp/2016/10/13/im-gettingsomewhere)
 
 ## Week 4
 1. DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
