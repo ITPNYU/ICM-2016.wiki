@@ -63,7 +63,7 @@ function draw() {
    - Jingru Yin
    - Jixuan Sun
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
-   - Kenzo Nakamura
+   - Kenzo Nakamura [Post] (http://www.mxkznk.com/2016/10/12/synthesis-hw-week-6/)
    - Oriana Neidecker
    - Roi Lev
    - Sharif Al-hadidi [Roommate Sanity pt. 2] (http://sharifhadidi.tumblr.com/post/151754874703/roommate-sanity-pt-2)
