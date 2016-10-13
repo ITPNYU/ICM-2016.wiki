@@ -58,7 +58,7 @@ function draw() {
    - Chetan Hasabnis [Shooting gameDevelopment 1. Joystick control] (https://alpha.editor.p5js.org/projects/HJcf6zs0) ,    [2.hit test] (https://alpha.editor.p5js.org/projects/S14Vnz3R) 
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
-   - Elizabeth White [All Good Things](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/),[Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/)
+   - Elizabeth White [All Good Things](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/), [Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/), [Leather Nun](https://www.bitballoon.com/sites/leathernun)
    - Jina Jung
    - Jingru Yin
    - Jixuan Sun
