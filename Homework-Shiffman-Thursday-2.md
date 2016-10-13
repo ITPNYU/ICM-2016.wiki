@@ -70,7 +70,7 @@ function draw() {
   * Dorothy --
   * Yanlin -- 
   * Or [Synthesis](http://itp.orfleisher.com/2016/10/10/synthesis-icm-physcomp-%E2%99%A5/), [Serial Drum Machine](http://itp.orfleisher.com/2016/10/10/physical-computing-lesson6/), [leapo](http://itp.orfleisher.com/2016/10/13/icm-lesson-6/)
-  * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/13/rbsmoke/), [rbSmoke] (https://alpha.editor.p5js.org/projects/SJcUVSTA) 
+  * Grant -- [rbSmoke] (https://alpha.editor.p5js.org/projects/SJcUVSTA), [Blog] (http://www.grantalanhenry.com/2016/10/13/rbsmoke/) 
   * Mint --
   * Patrick -- [Sketch] (https://alpha.editor.p5js.org/projects/BkKs2JnA)| [Blog] (http://www.letspresto.com/2016/10/13/visualizing-sleep-sound-by-jamie-xx/)
   * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/)
