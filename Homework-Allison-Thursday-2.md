@@ -339,7 +339,7 @@ Add links to your homework (blog post and sketch) here.
 * Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
 * Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R), [Constellation] (https://alpha.editor.p5js.org/projects/SyQUCzTC)
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
-* NateDog - [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
+* NateDog - [Blog] ( http://www.natepadgett.com/2016/10/13/dots/), [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
 * Yuhan - [shooting balls] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
 * dimos - [Blog] (https://alpha.editor.p5js.org/projects/rk3b6IpC)
 * Dani --- [Pop My Bubbles (Work in Progress!)] (https://alpha.editor.p5js.org/projects/rJ1igt30)
