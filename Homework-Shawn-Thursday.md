@@ -63,6 +63,7 @@ function draw() {
    * Regina -- [Almost there-Sketch] (https://alpha.editor.p5js.org/projects/BkX_muY0) [I gotta keep on...-Blog](https://regina-cantu.squarespace.com/lola-does-itp/2016/10/13/im-gettingsomewhere)
    * Scott -- [Synthesis day blog](http://www.electricsleep.net/icm/2016/10/12/synthesis-day), [Kick n Snare balls](https://alpha.editor.p5js.org/projects/rJ_acf30)
    * Danni -- [Synthesis](http://www.dannihuang.com/2016/10/13/synthesis-icm-pcomp/)
+   * Pan Pan---[Synthesis](http://www.panpanstudio.com/2016/10/12/icmpcom-lung-function-tests/)
 
 
 ## Week 4
