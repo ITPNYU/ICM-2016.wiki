@@ -60,7 +60,7 @@ function draw() {
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-  - amanda [blog](http://www.amandamj-lee.com/2016/10/13/icmpcomp_synthesis/) , [sketch](https://alpha.editor.p5js.org/projects/HJNnuE2R)
+  - amanda [blog](http://www.amandamj-lee.com/2016/10/13/icmpcomp_synthesis/) , [sketch](https://alpha.editor.p5js.org/projects/ry_Zp_pR)
   - yeseul [synthesis: etch-a-sketch](http://yeseul-itp.tumblr.com/post/151689984467/etch-a-sketch-synthesis)
   * melissa [rain drop constructors](http://alpha.editor.p5js.org/projects/HyxiL14A)
   - teresa-- [Synthesis](http://www.tianrandesign.com/2016/10/11/icm-week5-magnetic-circle/), [Magnetic circle](https://alpha.editor.p5js.org/projects/Sk_pwFKR)
