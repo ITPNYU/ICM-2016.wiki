@@ -341,5 +341,5 @@ Add links to your homework (blog post and sketch) here.
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
 * NateDog - [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
 * Yuhan - [shooting balls] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
-*dimos - (https://alpha.editor.p5js.org/projects/rk3b6IpC)
+* dimos - (https://alpha.editor.p5js.org/projects/rk3b6IpC)
 * Dani --- [Pop My Bubbles (Work in Progress!)] (https://alpha.editor.p5js.org/projects/rJ1igt30)
