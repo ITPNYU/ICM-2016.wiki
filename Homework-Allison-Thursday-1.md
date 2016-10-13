@@ -463,3 +463,5 @@ Add links to your homework (blog post and sketch) here.
 * Bryan Hsu - [Kissboy 2] (https://alpha.editor.p5js.org/projects/BJltko3R), [Blog] (http://www.bryanhsu.com/blog/2016/10/13/intro-to-comp-media-kissboy-2)
 
 * Mona Kim - [moving pattern] (https://alpha.editor.p5js.org/projects/rk0WP23A), [Blog] (http://www.hayeonkimdesigns.com/2016/10/13/icm/)
+
+* Laura Kerry - [Tree-ish] (http://alpha.editor.p5js.org/projects/r1qgkO2R)
