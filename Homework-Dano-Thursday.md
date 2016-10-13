@@ -61,7 +61,7 @@ function draw() {
    - Elizabeth White [All Good Things](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/), [Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/), [Leather Nun](http://leathernun.bitballoon.com/)
    - Jina Jung
    - Jingru Yin
-   - Jixuan Sun
+   - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
    - Kenzo Nakamura [Post] (http://www.mxkznk.com/2016/10/12/synthesis-hw-week-6/)
    - Oriana Neidecker
