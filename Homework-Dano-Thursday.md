@@ -64,7 +64,7 @@ function draw() {
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
    - Kenzo Nakamura [Post] (http://www.mxkznk.com/2016/10/12/synthesis-hw-week-6/)
-   - Oriana Neidecker [sketch] (https://alpha.editor.p5js.org/projects/ry2cfShA) [Sketch blog] (http://www.orianan.com/2016/10/13/the-breakup-lovers-pt-2/) [Synthesis blog](http://www.orianan.com/2016/10/13/synthesis/)
+   - Oriana Neidecker [sketch] (https://alpha.editor.p5js.org/projects/B1sdxKaC) [Sketch blog] (http://www.orianan.com/2016/10/13/the-breakup-lovers-pt-2/) [Synthesis blog](http://www.orianan.com/2016/10/13/synthesis/)
    - Roi Lev [Synthesis] (http://www.roilev.com/2016/10/12/synthesis-connecting-the-virtual-to-the-physical/) and [Starry Night] (http://www.roilev.com/2016/10/12/starry-night/)
    - Sharif Al-hadidi [Roommate Sanity pt. 2] (http://sharifhadidi.tumblr.com/post/151754874703/roommate-sanity-pt-2)
    - Vesna Djokic [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/13/week-5/), [OOP Fractal] (https://alpha.editor.p5js.org/projects/r1XqVG2A)
