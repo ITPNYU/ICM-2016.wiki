@@ -62,7 +62,7 @@ function draw() {
    - Jina Jung
    - Jingru Yin
    - Jixuan Sun
-   - Kar Rosen
+   - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
    - Kenzo Nakamura
    - Oriana Neidecker
    - Roi Lev
