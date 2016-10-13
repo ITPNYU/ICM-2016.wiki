@@ -59,7 +59,7 @@ function draw() {
    - Daniella Garcia [blogpost] (http://www.0oda.com/synthesis/)
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/)
-   - Jina Jung [Paintings](http://www.jinajungitp.com/category/com/),[Code](https://alpha.editor.p5js.org/projects/HJD4lm3C)
+   - Jina Jung [Painting](http://www.jinajungitp.com/category/com/),[Code](https://alpha.editor.p5js.org/projects/HJD4lm3C)
    - Jingru Yin [balls](https://alpha.editor.p5js.org/projects/rJpBTL6R)
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
@@ -69,7 +69,7 @@ function draw() {
    - Sharif Al-hadidi [Roommate Sanity pt. 2] (http://sharifhadidi.tumblr.com/post/151754874703/roommate-sanity-pt-2)
    - Vesna Djokic [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/13/week-5/), [OOP Fractal] (https://alpha.editor.p5js.org/projects/r1XqVG2A)
    - Shelley Hu" 
-   - Zhuoxi Song"
+   - Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/H1giyevpC)
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
