@@ -62,7 +62,7 @@ function draw() {
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Yun -- [Synthesis](http://www.seetheunseen.xyz/2016/10/07/phycompicm-synthesis-raindrop-with-a-moisture-sensor/), [Dot Movements using Math](https://alpha.editor.p5js.org/projects/r1PQTBTR)
   * Katie -- [Branching Out: ICM PComp Synthesis] (http://www.katattakacs.com/itp/2016/10/12/branching-out-icm-and-pcomp-synthesis-workshop/), [Raining: The Re-Return] (http://www.katattakacs.com/itp/2016/10/12/raining-the-re-return/), [The Rains Sketch] (https://alpha.editor.p5js.org/projects/SJ5HJUE0) 
-  * Jade -- 
+  * Jade -- [Synthesis blog] (http://www.jingfei-lin.com/2016/10/12/icm-synthesis/), [serial drawing] (https://alpha.editor.p5js.org/projects/rkBlxwBA)
   * Eric -- [Trippy 3rd](https://alpha.editor.p5js.org/projects/r1gZE7rEC),[Synthesis Blog:Trippy 2nd](http://www.wenqili.com/blog/2016/10/07/icm-synthesis/)
   * Jenny -- [Synthesis: Push-Button Mickeys] (https://alpha.editor.p5js.org/projects/Bkn53DFR), [Video of Mickeys] (https://www.youtube.com/watch?v=bW1l1A28Vxo&feature=youtu.be)
   * Alexia -- [under_the_sea] (https://alpha.editor.p5js.org/projects/ry77ro5C)
