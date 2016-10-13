@@ -58,7 +58,7 @@ function draw() {
    - Chetan Hasabnis [Blog: Shooting Game] (http://www.chetanhasabnis.com/intro-to-physical-computing) 
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
-   - Elizabeth White [All Good Things](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/), [Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/)
+   - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/)
    - Jina Jung
    - Jingru Yin
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
