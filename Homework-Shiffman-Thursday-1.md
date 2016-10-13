@@ -69,7 +69,7 @@ function draw() {
   - tong
   - rushali 
   * miao 
-  - cris
+  - cris Nutrition Facts: [Blog](http://itp.3laab.com/2016/10/13/nutrition-facts/), [Code](https://github.com/cvalenzuela/nutritionfacts)
   - stephanie
   - annie
   - lin   [Bird in Rainy Day (Blog)](http://www.linyang.info/2016/10/11/bird-in-rainy-day/#more-363), [Bird in Rainy Day (Sketch)](https://alpha.editor.p5js.org/projects/B1WvPkdR)
