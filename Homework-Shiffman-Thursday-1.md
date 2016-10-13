@@ -62,7 +62,7 @@ function draw() {
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   - amanda [blog](http://www.amandamj-lee.com/2016/10/13/icmpcomp_synthesis/) , [sketch](https://alpha.editor.p5js.org/projects/HJNnuE2R)
   - yeseul 
-  * melissa 
+  * melissa [rain drop constructors](http://alpha.editor.p5js.org/projects/HyxiL14A)
   - teresa-- [Synthesis](http://www.tianrandesign.com/2016/10/11/icm-week5-magnetic-circle/), [Magnetic circle](https://alpha.editor.p5js.org/projects/Sk_pwFKR)
   - yuan 
   - ariana - http://www.arianavassilopoulou.com/2016/10/13/synthesis-week5/
