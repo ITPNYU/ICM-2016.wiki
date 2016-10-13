@@ -56,7 +56,7 @@ function draw() {
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    - Alex Fast [Dano's Rollercoaster] (https://alpha.editor.p5js.org/projects/r194JK2C) and my [Blog Post on Synth Day/Sketch] (http://www.alexfast.net/2016/10/13/synthesis-day-and-sketch/) 
    - Chetan Hasabnis [Blog: Shooting Game] (http://www.chetanhasabnis.com/intro-to-physical-computing), [shooting code](https://alpha.editor.p5js.org/projects/S14Vnz3R), [joystick controller](https://alpha.editor.p5js.org/projects/HJcf6zs0) 
-   - Daniella Garcia (https://alpha.editor.p5js.org/projects/HkCVoS6R) [blogpost] (http://www.0oda.com/synthesis/)
+   - Daniella Garcia [blogpost] (http://www.0oda.com/synthesis/)
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/)
    - Jina Jung [Painting](http://www.jinajungitp.com/category/com/),[Code](https://alpha.editor.p5js.org/projects/HJD4lm3C)
