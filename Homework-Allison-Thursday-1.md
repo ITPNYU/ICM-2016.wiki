@@ -471,3 +471,5 @@ Add links to your homework (blog post and sketch) here.
 * Anne-Michelle Gallero - [Election 2016] (https://alpha.editor.p5js.org/projects/r1dxVfaC), [Blog] (http://www.a-m-gallero.com/2016/10/13/icm-week-5-arrays-and-objects/), [Synthesis] (http://www.a-m-gallero.com/2016/10/12/icm-pcom-synthesis-week-5/)
 
 * Grau Puche - [I think I know how it works...] (http://alpha.editor.p5js.org/projects/HyPNb7TC), [blogpost] (graupuche.info/blog/blog14_object.html)
+
+* Lindsey Daniels- [Non-working Drop Flowers :(] (https://alpha.editor.p5js.org/projects/r1B_i-aA)
