@@ -60,7 +60,7 @@ function draw() {
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/)
    - Jina Jung [Painting](http://www.jinajungitp.com/category/com/),[Code](https://alpha.editor.p5js.org/projects/HJD4lm3C)
-   - Jingru Yin
+   - Jingru Yin [balls](https://alpha.editor.p5js.org/projects/rJpBTL6R)
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
    - Kenzo Nakamura [Post] (http://www.mxkznk.com/2016/10/12/synthesis-hw-week-6/)
