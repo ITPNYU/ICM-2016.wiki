@@ -57,7 +57,7 @@ function draw() {
  
 #### Homework Links
    * Shawn -- [Ball Object](http://alpha.editor.p5js.org/projects/rye05zZER), [Ball Object Array] (http://alpha.editor.p5js.org/projects/HkaI7GVA)
-   * Alejandro -- [Objects Array Sketch](https://alpha.editor.p5js.org/projects/H1cGfQ3R) --   
+   * Alejandro -- [Objects Array Sketch](https://alpha.editor.p5js.org/projects/H1cGfQ3R) --  [Synthesis] (http://itp.matamala.info/blog/arduino-and-p5js-serial-port-synthesis-week) 
    * Nitish -- Catch the Greens [, Mouse version](https://alpha.editor.p5js.org/full/SkThw62R)[, Potentiometer version](https://alpha.editor.p5js.org/projects/rkBsD6h0) [, Documentation](http://www.nitishitp.com/icm#icmassignment5)
    * Jesal -- [Blog Post on Mixing Two Worlds] (http://jesaltrivedi.com/2016/10/10/compliation-day-digital-and-physical-become-one/) [Simple Constuctor/Array Sketch] (https://alpha.editor.p5js.org/projects/rkSh5zpA)
    * Regina -- [Almost there-Sketch] (https://alpha.editor.p5js.org/projects/BkX_muY0), [I gotta keep on...-Blog](https://regina-cantu.squarespace.com/lola-does-itp/2016/10/13/im-gettingsomewhere), [Synthesis] (http://regina-cantu.squarespace.com/lola-does-itp/2016/10/8/synthesis)
