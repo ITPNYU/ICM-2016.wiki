@@ -66,7 +66,7 @@ function draw() {
   - teresa
   - yuan 
   - ariana - http://www.arianavassilopoulou.com/2016/10/13/synthesis-week5/
-  - tong
+  - tong [synthesis](http://www.xitongxu.com/2016/10/11/synthesis-pong/),[Falling balls](http://www.xitongxu.com/2016/10/13/falling-balls/),[code] (http://alpha.editor.p5js.org/projects/ryH4jK2A)
   - rushali 
   * miao 
   - cris Nutrition Facts [Blog](http://itp.3laab.com/2016/10/13/nutrition-facts/), [Code](https://github.com/cvalenzuela/nutritionfacts)
