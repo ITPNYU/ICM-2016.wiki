@@ -15,7 +15,6 @@
       - Do you write CSS styles into `index.html` or `style.css`?
       - Do you apply styles in code with the `style()` function?
   - Next week we will look at working with data and APIs in class.  If you feel so inclined you can [take a look at some of the video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) in advance.  Please add a link to a data set or "API" that interests you.  You don't have to know anything about how to use it, but having a list of examples we can examine in class next week will add to the discussion.  You can also [contribute to this wiki list of data sources](https://github.com/ITPNYU/ICM-2016/wiki/Data-Sources).
-  - take-home "worksheet/quiz" coming soon.
 
 * EXAMPLE CODE
   - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
