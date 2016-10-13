@@ -344,3 +344,59 @@ Add links to your homework (blog post and sketch) here.
 * dimos - [Blog] (https://alpha.editor.p5js.org/projects/rk3b6IpC)
 * Dani --- [Pop My Bubbles (Work in Progress!)] (https://alpha.editor.p5js.org/projects/rJ1igt30)
 * Nanou-- [trump&Hillary] (https://alpha.editor.p5js.org/projects/rkQ4dSaR)
+
+## Week 7
+
+### Review
+
+Allison's notes:
+
+* [Browser controls](http://creative-coding.decontextualize.com/browser-controls/)
+* [The Elements of HTML](http://hypertext.decontextualize.com/elementary/)
+* [CSS with Style](http://hypertext.decontextualize.com/css-with-style/)
+* [Your position is clear](http://hypertext.decontextualize.com/your-position-is-clear/)
+
+See also:
+
+* [Tutorial: Intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
+* [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+* [p5.js DOM library videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* Chapter 13 in Getting Started with P5.js
+* [p5.js dom reference](http://p5js.org/reference/#/libraries/p5.dom)
+* [CSS reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+
+### Assignment
+
+Create a sketch that it uses HTML controls (like buttons, sliders, text input
+fields) as a means of modifying the sketch's behavior in real time. (You can
+adapt a previous homework assignment for this if you'd like.) BONUS:
+Incorporate an HTML control from p5.dom that we didn't talk about in class.
+Alternatively or in addition, use p5.dom to modify other elements on the page
+(these elements could be added by hand in index.html or dynamically added by
+your code.)
+
+### Examples
+
+* [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+### Read and watch for next week
+
+Please [watch the video
+tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+for working with APIs in p5.js. Review and [contribute to this wiki list of
+data sources](https://github.com/ITPNYU/ICM-2016/wiki/Data-Sources) in
+anticipation of in-class exercises next week.
+
+To read:
+
+* [p5.js tutorial on loading external data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+* [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+
+### Questions
+
+Add your questions here.
+
+### Homework links
+
+Add links to your homework (blog post and sketch) here.
