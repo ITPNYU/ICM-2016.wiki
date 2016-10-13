@@ -60,7 +60,7 @@ function draw() {
    * Alejandro -- [Objects Array Sketch](https://alpha.editor.p5js.org/projects/H1cGfQ3R) --   
    * Nitish -- Catch the Greens [, Mouse version](https://alpha.editor.p5js.org/full/SkThw62R)[, Potentiometer version](https://alpha.editor.p5js.org/projects/rkBsD6h0) [, Documentation](http://www.nitishitp.com/icm#icmassignment5)
    * Jesal -- [Blog Post on Mixing Two Worlds] (http://jesaltrivedi.com/2016/10/10/compliation-day-digital-and-physical-become-one/) [Simple Constuctor/Array Sketch] (https://alpha.editor.p5js.org/projects/rkSh5zpA)
-   * Regina -- [Almost there-Sketch] (https://alpha.editor.p5js.org/projects/BkX_muY0) [I gotta keep on...-Blog](https://regina-cantu.squarespace.com/lola-does-itp/2016/10/13/im-gettingsomewhere)
+   * Regina -- [Almost there-Sketch] (https://alpha.editor.p5js.org/projects/BkX_muY0), [I gotta keep on...-Blog](https://regina-cantu.squarespace.com/lola-does-itp/2016/10/13/im-gettingsomewhere), [Synthesis] (http://regina-cantu.squarespace.com/lola-does-itp/2016/10/8/synthesis)
    * Scott -- [Synthesis day blog](http://www.electricsleep.net/icm/2016/10/12/synthesis-day), [Kick n Snare balls](https://alpha.editor.p5js.org/projects/rJ_acf30)
    * Danni -- [Synthesis](http://www.dannihuang.com/2016/10/13/synthesis-icm-pcomp/)
    * Pan Pan---[Synthesis](http://www.panpanstudio.com/2016/10/12/icmpcom-lung-function-tests/);
