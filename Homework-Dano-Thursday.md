@@ -67,7 +67,7 @@ function draw() {
    - Oriana Neidecker
    - Roi Lev
    - Sharif Al-hadidi
-   - Vesna Djokic
+   - Vesna Djokic [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/13/week-5/), [OOP Fractal] (https://alpha.editor.p5js.org/projects/r1XqVG2A)
    - Shelley Hu" 
    - Zhuoxi Song"
 
