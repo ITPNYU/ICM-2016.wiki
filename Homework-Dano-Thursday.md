@@ -50,7 +50,7 @@ function draw() {
   * [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code): Chapters 10-11
 
 #### Questions ([example questions](Example-Questions))
-   * your question here
+   * Why is the Dan-O imagine pre loading in the top left hand corner? It's not appearing in the setup in the code so I'm confused why it's there before "mouseDragged" happens.
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
