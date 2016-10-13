@@ -323,6 +323,8 @@ class can be found here.
 * Kripchak - Is there an easy way to draw a line pointing at the mouse but keeping it's own, unique length?
 * Kripchak - Can you do a splice command within an object? Is that a frowned upon practice??
 * Kripchak - Methods for doing delays, timers, etc.
+* Carlie - When you save functions to other js files, some of them may cause problem. What kind of function is better to be in a different file? What should we avoid?(like using variables from other files maybe?)
+* Carlie - Also more info about time, especially when you want to do the function in certain kind of condition and clear some earlier function at the same time. 
 
 ### Homework links
 
