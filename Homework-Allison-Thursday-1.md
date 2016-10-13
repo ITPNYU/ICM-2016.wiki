@@ -444,7 +444,7 @@ class can be found here.
 ### Questions
 
 * Can we go over the code for video capture as laid out in the p5.js book? My camera turns on but no image turns up...
-* Jacquelyn Zen - How can I give varying random speeds to each new object that is created?
+* Jacquelyn Zen - How can I give varying random speeds to each new object that is created? +1 for this comment - Chris Hall
 
 ### Homework links
 
