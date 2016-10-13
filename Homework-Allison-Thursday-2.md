@@ -324,10 +324,12 @@ class can be found here.
 * Kripchak - Can you do a splice command within an object? Is that a frowned upon practice??
 * Kripchak - Methods for doing delays, timers, etc.
 * Carlie - When you save functions to other js files, some of them may cause problem. What kind of function is better to be in a different file? What should we avoid?(like using variables from other files maybe?)
-* Carlie - Also more info about time, especially when you want to do the function in certain kind of condition and clear some earlier function at the same time. 
+* Carlie - Also more info about time, especially when you want to do the function in certain kind of condition and clear some earlier function at the same time.
+* Dols - Can we review multiple js files and how to reference functions from those files?  I get really lost in DS's videos
 
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50)
 * Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
+* Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R)
