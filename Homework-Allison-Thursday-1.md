@@ -465,7 +465,7 @@ Add links to your homework (blog post and sketch) here.
 
 * Mona Kim - [moving pattern] (https://alpha.editor.p5js.org/projects/rk0WP23A), [Blog] (http://www.hayeonkimdesigns.com/2016/10/13/icm/)
 
-* Laura Kerry - [Tree-ish] (http://alpha.editor.p5js.org/projects/r1qgkO2R)
+* Laura Kerry - [Tree-ish] (http://alpha.editor.p5js.org/projects/r1qgkO2R), [Blog] (http://www.laurakerry.com/2016/10/13/tree-ish/)
 
 * Pilar Gomez- [Synthesis blog post] (http://itp.pilargomezruiz.com/2016/10/12/synthesis-etch-a-sketch-potentiometers/), [HALP] (https://alpha.editor.p5js.org/projects/B1v8EmpA)
 
