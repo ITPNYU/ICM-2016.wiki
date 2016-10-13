@@ -55,7 +55,7 @@ function draw() {
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    - Alex Fast
-   - Chetan Hasabnis [Something] (https://alpha.editor.p5js.org/projects/HJcf6zs0) ,  [Shooting gameDevelopment 1. Joystick control 2. hit test] (https://alpha.editor.p5js.org/projects/S14Vnz3R) 
+   - Chetan Hasabnis [Shooting gameDevelopment 1. Joystick control] (https://alpha.editor.p5js.org/projects/HJcf6zs0) ,   2. [2.hit test] (https://alpha.editor.p5js.org/projects/S14Vnz3R) 
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White
