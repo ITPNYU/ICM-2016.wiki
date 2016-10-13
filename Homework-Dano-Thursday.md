@@ -55,7 +55,7 @@ function draw() {
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    - Alex Fast [Dano's Rollercoaster] (https://alpha.editor.p5js.org/projects/r194JK2C) and my [Blog Post on Synth Day/Sketch] (http://www.alexfast.net/2016/10/13/synthesis-day-and-sketch/) 
-   - Chetan Hasabnis [Shooting gameDevelopment 1. Joystick control] (https://alpha.editor.p5js.org/projects/HJcf6zs0) ,    [2.hit test] (https://alpha.editor.p5js.org/projects/S14Vnz3R) 
+   - Chetan Hasabnis [Shooting gameDevelopment 1. Joystick control] (http://www.chetanhasabnis.com/intro-to-physical-computing) 
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White [All Good Things](http://www.elizabethwhiteitp.com/2016/10/13/all-good-things-come-to-an-end/), [Lounge Visual Cont'd] (http://www.elizabethwhiteitp.com/2016/10/13/210/), [Leather Nun](http://leathernun.bitballoon.com/)
