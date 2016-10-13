@@ -329,7 +329,8 @@ class can be found here.
 * Dols - What are the differences in prototype and constructor functions?  When is one used over another?
 * David - How can we upload a different typeface to P5js and be rid of the "communist" Helvetica?  
 * David- If I copy and paste code does that still mean I am coding?     
-* Nate - How can I create a randomized condition for deleting (splicing?) an object?  
+* Nate - How can I create a randomized condition for deleting (splicing?) an object? 
+* Nate - Can we haz autosave?  
 
 ### Homework links
 
