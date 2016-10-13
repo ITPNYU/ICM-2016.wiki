@@ -23,10 +23,10 @@
   - editor and in-class examples coming soon
 
 #### Questions ([example questions](Example-Questions))
-* 
+* question
 
 #### Add data set that interests you here
-*
+* link to data set
 
 #### Add Homework Here
-*
+* homework
