@@ -328,7 +328,8 @@ class can be found here.
 * Dols - Can we review multiple .js files and how to reference functions from those files?
 * Dols - What are the differences in prototype and constructor functions?  When is one used over another?
 * David - How can we upload a different typeface to P5js and be rid of the "communist" Helvetica?  
-* David- If I copy and paste code does that still mean I am coding?      
+* David- If I copy and paste code does that still mean I am coding?     
+* Nate - How can I create a randomized condition for deleting (splicing?) an object?  
 
 ### Homework links
 
@@ -337,3 +338,4 @@ Add links to your homework (blog post and sketch) here.
 * Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
 * Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R), [Constellation] (https://alpha.editor.p5js.org/projects/SyQUCzTC)
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
+* NateDog - [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
