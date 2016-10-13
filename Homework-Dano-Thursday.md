@@ -59,7 +59,7 @@ function draw() {
    - Daniella Garcia
    - Dror Ayalon [Blog Post](http://www.itp.drorayalon.com/2016/10/12/canvas-duel/)
    - Elizabeth White [All Good Things](http://allgoodthings.bitballoon.com/), [Lounge Visual Cont'd] (http://loungevisualwakeup.bitballoon.com/), [Leather Nun](http://leathernun.bitballoon.com/), [Blog Posts for each](http://www.elizabethwhiteitp.com/)
-   - Jina Jung
+   - Jina Jung[painting](http://www.jinajungitp.com/category/com/)
    - Jingru Yin
    - Jixuan Sun [Stripes] (https://alpha.editor.p5js.org/projects/HyCLBN2R)
    - Kar Rosen [Oxygen Atom] (https://alpha.editor.p5js.org/projects/H14b5SEC), [Blog Post] (http://www.karrosen.com/2016/10/12/icm-week-5/)
