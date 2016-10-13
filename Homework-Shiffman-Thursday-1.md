@@ -67,7 +67,7 @@ function draw() {
   - yuan --[workshop blog](http://www.yuan12.com/blog/2016/10/13/synthesis-workshop-balloon)
   - ariana - http://www.arianavassilopoulou.com/2016/10/13/synthesis-week5/
   - tong [synthesis](http://www.xitongxu.com/2016/10/11/synthesis-pong/),[Falling balls](http://www.xitongxu.com/2016/10/13/falling-balls/),[code] (http://alpha.editor.p5js.org/projects/ryH4jK2A)
-  - rushali 
+  - rushali [hw](http://rushaliparatey.com/functions-objects-constructors/)
   * miao [HW5] (https://alpha.editor.p5js.org/projects/rkzsJFOR)
   - cris Nutrition Facts [Blog](http://itp.3laab.com/2016/10/13/nutrition-facts/), [Code](https://github.com/cvalenzuela/nutritionfacts)
   - stephanie [Terry Riley's "In C" - with serial](https://alpha.editor.p5js.org/projects/B1P51X3A), [Terry Riley's "In C" - with the keyboard](https://alpha.editor.p5js.org/projects/rkKEMz20) - blog TBA
