@@ -325,7 +325,8 @@ class can be found here.
 * Kripchak - Methods for doing delays, timers, etc.
 * Carlie - When you save functions to other js files, some of them may cause problem. What kind of function is better to be in a different file? What should we avoid?(like using variables from other files maybe?)
 * Carlie - Also more info about time, especially when you want to do the function in certain kind of condition and clear some earlier function at the same time.
-* Dols - Can we review multiple js files and how to reference functions from those files?  I get really lost in DS's videos
+* Dols - Can we review multiple .js files and how to reference functions from those files?
+* Dols - What are the differences in prototype and constructor functions?  When is one used over another?
 
 ### Homework links
 
