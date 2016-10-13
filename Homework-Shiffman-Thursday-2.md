@@ -73,7 +73,7 @@ function draw() {
   * Grant -- 
   * Mint --
   * Patrick -- 
-  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/)
+  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/)
   * Roxanne -- 
   * Ishaan -- 
 
@@ -125,7 +125,7 @@ function draw() {
   * Grant -- [Blog](http://www.grantalanhenry.com/2016/10/06/mickey-warhol/), [Mickey Warhol](https://alpha.editor.p5js.org/projects/SkAhZKEA)
   * Mint -- [Blog](https://alpha.editor.p5js.org/projects/ByRswwgA) -- [Code Clean Up](https://alpha.editor.p5js.org/projects/r1vlmOgR)
   * Patrick -- [Particles](https://alpha.editor.p5js.org/projects/r1vwbJmA)
-  * Haley -- [Blog](http://www.hhayley.com/2016/10/06/icm-weaving-generator-v03/)[weavingGenerator v03](https://alpha.editor.p5js.org/projects/r18e3M4A)
+  * Hayley -- [Blog](http://www.hhayley.com/2016/10/06/icm-weaving-generator-v03/), [weavingGenerator v03](https://alpha.editor.p5js.org/projects/r18e3M4A)
   * Roxanne -- [takashi murakami flower] (https://alpha.editor.p5js.org/projects/Sk7MUzV0)
   * Ishaan -- [snake](https://alpha.editor.p5js.org/projects/H1jlzoG0)
 
