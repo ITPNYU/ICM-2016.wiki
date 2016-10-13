@@ -477,4 +477,4 @@ Add links to your homework (blog post and sketch) here.
 
 * Richard Lapham - [Spinny Flower](https://alpha.editor.p5js.org/projects/B17Z9LSR), [blog](http://www.richardlaphamblog.com/?p=392)
 
-* Siman Li - [Spinny Flower](http://alpha.editor.p5js.org/projects/rJpPL-cR), [blog](http://www.simanly.com/2016/10/13/class-5-smash-that-mac/)
+* Siman Li - [Smash that Mac](http://alpha.editor.p5js.org/projects/rJpPL-cR), [blog](http://www.simanly.com/2016/10/13/class-5-smash-that-mac/)
