@@ -335,7 +335,7 @@ class can be found here.
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
-* Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50)
+* Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50), [PacmanEatingGame blog](http://www.carlieyz.com/2016/10/13/w5-pacman-eating-game/), [ICM SYNTHESIS blog](http://www.carlieyz.com/2016/10/11/w5-icm-synthesis/)
 * Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
 * Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R), [Constellation] (https://alpha.editor.p5js.org/projects/SyQUCzTC)
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
