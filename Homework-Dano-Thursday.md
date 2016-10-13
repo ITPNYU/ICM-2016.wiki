@@ -66,7 +66,7 @@ function draw() {
    - Kenzo Nakamura
    - Oriana Neidecker
    - Roi Lev
-   - Sharif Al-hadidi
+   - Sharif Al-hadidi [Roommate Sanity pt. 2] (http://sharifhadidi.tumblr.com/post/151754874703/roommate-sanity-pt-2)
    - Vesna Djokic [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/13/week-5/), [OOP Fractal] (https://alpha.editor.p5js.org/projects/r1XqVG2A)
    - Shelley Hu" 
    - Zhuoxi Song"
