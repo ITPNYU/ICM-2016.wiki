@@ -22,6 +22,7 @@
   - worksheet/quiz coming soon
   - editor and in-class examples
     * [Button, Slider, Input with mousePressed mouseOver and mouseOut](http://alpha.editor.p5js.org/projects/SyzbgJ0C)
+    * [Callbacks on Multiple DOM Elements](http://alpha.editor.p5js.org/projects/HyrB8y0A)
     * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
     * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
 
