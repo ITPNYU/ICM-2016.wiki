@@ -21,8 +21,9 @@
   - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
   - worksheet/quiz coming soon
   - editor and in-class examples
-    * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
+    * [Button, Slider, Input with mousePressed mouseOver and mouseOut](http://alpha.editor.p5js.org/projects/SyzbgJ0C)
     * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
+    * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
 
 #### Questions ([example questions](Example-Questions))
 * question
