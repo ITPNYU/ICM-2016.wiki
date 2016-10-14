@@ -20,8 +20,9 @@
   - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
   - worksheet/quiz coming soon
-  - editor and in-class examples coming soon
-  - [slider dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
+  - editor and in-class examples
+    * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
+    * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
 
 #### Questions ([example questions](Example-Questions))
 * question
