@@ -73,7 +73,7 @@ function draw() {
   * Grant -- [rbSmoke] (https://alpha.editor.p5js.org/projects/SJcUVSTA), [Blog] (http://www.grantalanhenry.com/2016/10/13/rbsmoke/) 
   * Mint --
   * Patrick -- [Sketch] (https://alpha.editor.p5js.org/projects/BkKs2JnA)| [Blog] (http://www.letspresto.com/2016/10/13/visualizing-sleep-sound-by-jamie-xx/)
-  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/)
+  * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/) , [Object : Pistachio] (https://alpha.editor.p5js.org/projects/Sy9GxUlJe)
   * Roxanne -- [Pop Flowers](https://alpha.editor.p5js.org/projects/BkuRlLn0), [Object: Pistachio!] (https://alpha.editor.p5js.org/projects/Sy9GxUlJe)
   * Ishaan --  [Pizza Munch Game] (https://alpha.editor.p5js.org/projects/SyXj5U6A)
 
