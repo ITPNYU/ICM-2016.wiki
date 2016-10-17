@@ -105,6 +105,7 @@ function draw() {
 
 * Jaycee -- [Print](https://alpha.editor.p5js.org/projects/HyenFO9EC) -- 
 * Manning Qu [Synthesis:Sun by horizon]( http://www.manningqu.com/2016/10/13/synthesis/ );  [Night Sky](https://alpha.editor.p5js.org/projects/SyZuPx60)
+* Swapna --[Synthesis]http://www.swapna.net/2016/10/12/pcomp-icm-synthesis/ ; [arrays]
 
 
 ## Week 4
