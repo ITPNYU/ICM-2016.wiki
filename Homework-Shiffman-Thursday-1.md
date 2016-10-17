@@ -34,6 +34,14 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
     * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
 
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Add data set that interests you here
+* link to data set
+
+#### Add Homework Here
+* homework
 
 ## Week 5
 
