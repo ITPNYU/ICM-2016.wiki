@@ -141,6 +141,10 @@ function draw() {
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 * Alejandro -- [Loops and Functions] (https://alpha.editor.p5js.org/projects/SJcg8lNR);
 * Swapna-- tried to organise last weeks code (https://alpha.editor.p5js.org/projects/SJw5cgER)
+* Manning Qu [Bouncing ball object practice](https://alpha.editor.p5js.org/projects/rkKAcmzkg)
+
+
+
 ##Week 3
 
 #### Assignment
