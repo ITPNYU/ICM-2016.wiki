@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Getting Started with p5.js Chapters 12](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
 
 #### Questions ([example questions](Example-Questions))
+     * Nouf - I dont get the difference between parent() and class() usage in sketch 
 
  
 #### Homework Links
