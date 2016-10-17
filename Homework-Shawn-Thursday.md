@@ -237,7 +237,7 @@ function draw() {
    * Jinhee Ahn -- [sketch](https://alpha.editor.p5js.org/projects/SJZfNZW6)
    * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6) , [Documentation] (https://regina-cantu.squarespace.com/lola-does-itp/2016/9/22/3s8v55s9w4o2w6l01mxhd282hy3q96)
    * Pan Pan-- [Documentation] (ikea.com/us/en/catalog/categories/departments/bedroom/) , [flying bee] (https://alpha.editor.p5js.org/projects/BJAHU1W6)
-* Swapna Joshi --https://alpha.editor.p5js.org/projects/B1F2z3lT
+* Swapna Joshi --[dartboard and arrows] https://alpha.editor.p5js.org/projects/S1Ax3LH0
 * Jesal Trivedi -- [Penquin](https://alpha.editor.p5js.org/projects/Hy_8o_dh)
 * Marco Guarino -- [Bird and Sun] (https://alpha.editor.p5js.org/projects/Skw_nFxT)
 * Akmyrat Tuyliyev -- [Shapes] (https://alpha.editor.p5js.org/projects/ryNzYUjh)  [collaborated project] (https://alpha.editor.p5js.org/projects/ByxkxHoh)
