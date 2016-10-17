@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
      * Nouf - I dont get the difference between parent() and class() usage in sketch 
+     * How to find the pic address in the creatImg <"address">
 
  
 #### Homework Links
