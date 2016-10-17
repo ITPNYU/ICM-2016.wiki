@@ -104,6 +104,8 @@ function draw() {
    *Marco -- [PUNK DOG](https://alpha.editor.p5js.org/projects/B1xecPE0)
 
 * Jaycee -- [Print](https://alpha.editor.p5js.org/projects/HyenFO9EC) -- 
+  
+   * Manning Qu [Synthesis]()[Night Sky](https://alpha.editor.p5js.org/projects/SyZuPx60)
 
 
 ## Week 4
