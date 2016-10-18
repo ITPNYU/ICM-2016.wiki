@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan -- [W7_ICM](https://alpha.editor.p5js.org/projects/ByYHmDQJg)
    * Tiri Kananuruk [ICM w7: I love everyone](http://xxx.tiri.xxx/icm-w7-i-love-everyone/) , [week7](http://alpha.editor.p5js.org/projects/B1EYZo7ke)
    * Yuqiao -- [changing it](https://alpha.editor.p5js.org/projects/H1tUz-71l)
+   * Luqian --[Create Art](http://alpha.editor.p5js.org/projects/ryAgzA-Jl)
 
 ## Week 5
 1. TEST YOURSELF
