@@ -40,6 +40,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
      * Nouf - I dont get the difference between parent() and class() usage in sketch 
      * How to find the pic address in the creatImg <"address">
+     * Can we control all the elements in HTML from P5? Can we time them to appear from P5?
+     * How can we style the font style from P5 instead of CSS?
 
  
 #### Homework Links
@@ -55,6 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Younho - [W7_blog](http://iunolee.cafe24.com/2016/10/18/w6_icm_emoji-yourself/), [Emoji Yourself](http://alpha.editor.p5js.org/projects/r1jgL3myl)
    * Dong Chan Kim -- [week7](https://alpha.editor.p5js.org/projects/BJ68Inmkg)
    * Nouf Aljowaysir -- [Website](https://alpha.editor.p5js.org/projects/BJBbazXye)
+   * Ziyu -- [Blog redesigned with P5](http://alpha.editor.p5js.org/full/Hy5wulXJe)
 
 ## Week 5
 1. TEST YOURSELF
