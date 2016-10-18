@@ -59,6 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nouf Aljowaysir -- [Website](https://alpha.editor.p5js.org/projects/BJBbazXye)
    * Ziyu -- [Blog redesigned with P5](http://alpha.editor.p5js.org/full/Hy5wulXJe)
    * Sean Kim -- [In progress]http://www.theseankim.com/2016/10/18/icm-week6-hw/
+   * Alex Zimmer -- [bouncing poem](http://alpha.editor.p5js.org/projects/SkXcFTX1e)
 
 ## Week 5
 1. TEST YOURSELF
