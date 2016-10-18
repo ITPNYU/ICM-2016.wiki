@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Dong Chan Kim -- [week7](https://alpha.editor.p5js.org/projects/BJ68Inmkg)
    * Nouf Aljowaysir -- [Website](https://alpha.editor.p5js.org/projects/BJBbazXye)
    * Ziyu -- [Blog redesigned with P5](http://alpha.editor.p5js.org/full/Hy5wulXJe)
-   * Sean Kim -- [In progress]http://www.theseankim.com/2016/10/18/icm-week6-hw/
+   * Sean Kim -- [In progress]http://www.theseankim.com/2016/10/18/icm-week7-hw/
    * Alex Zimmer -- [bouncing poem](http://alpha.editor.p5js.org/projects/SkXcFTX1e)
 
 ## Week 5
