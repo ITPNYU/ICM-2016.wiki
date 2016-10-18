@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Paula Leonvendagar [Playing with words] http://www.paulaleonvendagar.com/2016/10/18/playing-with-words/[Game of words] http://alpha.editor.p5js.org/projects/BypnKxQ1g
    * Chloe Gao [Week 7 Interactive Reading Board] (http://itp.cgao.me/itp/icm/2016/10/18/ICM-week7.html), 
    * Yihan -- [W7_ICM](https://alpha.editor.p5js.org/projects/ByYHmDQJg)
-   * Tiri Kananuruk [week7](http://alpha.editor.p5js.org/projects/B1EYZo7ke)
+   * Tiri Kananuruk [ICM w7: I love everyone](http://xxx.tiri.xxx/icm-w7-i-love-everyone/)[week7](http://alpha.editor.p5js.org/projects/B1EYZo7ke)
 
 ## Week 5
 1. TEST YOURSELF
