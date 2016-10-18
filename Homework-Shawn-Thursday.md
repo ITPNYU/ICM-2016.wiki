@@ -142,7 +142,7 @@ function draw() {
 * Jesal -- [Neon Drips] (https://alpha.editor.p5js.org/projects/HyhKsy7R)
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 * Alejandro -- [Loops and Functions] (https://alpha.editor.p5js.org/projects/SJcg8lNR);
-* Swapna-- tried to organise last weeks code (https://alpha.editor.p5js.org/projects/SJw5cgER)
+* Swapna-- tried to organise last weeks code (https://alpha.editor.p5js.org/projects/SJw5cgER),[documentation link](http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/)
 * Manning Qu [Bouncing ball object practice](https://alpha.editor.p5js.org/projects/rkKAcmzkg);
 * Ye Lu [spring flowers](https://alpha.editor.p5js.org/projects/rymg-bXkg) - still debugging;
 
@@ -195,7 +195,7 @@ function draw() {
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/projects/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT) [Jesal's Gears of War] (https://alpha.editor.p5js.org/projects/rJjSDcFp)
 * Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa)
 * Scott and Marco -- [Our Stained Glass] (https://alpha.editor.p5js.org/projects/BkXUo99T),http://alpha.editor.p5js.org/full/HJ4q53Fa) [Scott's Blog Post] (http://www.electricsleep.net/icm) (http://alpha.editor.p5js.org/projects/HJ4q53Fa)
-* Ahmad and Swapna -- [rectangles and circles modern art] https://alpha.editor.p5js.org/projects/ryVrj__6 
+* Ahmad and Swapna -- [rectangles and circles modern art] https://alpha.editor.p5js.org/projects/ryVrj__6 [Swapna's post]http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/
 * Manning and Stella --[Mondrian colors]https://alpha.editor.p5js.org/projects/BJqvpLmR
 
 0. REVIEW - If you haven't already...
@@ -239,7 +239,7 @@ function draw() {
    * Jinhee Ahn -- [sketch](https://alpha.editor.p5js.org/projects/SJZfNZW6)
    * Regina C -- [The flies with the weird wings] (https://alpha.editor.p5js.org/projects/B106Lf-6) , [Documentation] (https://regina-cantu.squarespace.com/lola-does-itp/2016/9/22/3s8v55s9w4o2w6l01mxhd282hy3q96)
    * Pan Pan-- [Documentation] (ikea.com/us/en/catalog/categories/departments/bedroom/) , [flying bee] (https://alpha.editor.p5js.org/projects/BJAHU1W6)
-* Swapna Joshi --[dartboard and arrows] https://alpha.editor.p5js.org/projects/S1Ax3LH0
+* Swapna Joshi --[dartboard and arrows] https://alpha.editor.p5js.org/projects/S1Ax3LH0 , [documentation]http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/
 * Jesal Trivedi -- [Penquin](https://alpha.editor.p5js.org/projects/Hy_8o_dh)
 * Marco Guarino -- [Bird and Sun] (https://alpha.editor.p5js.org/projects/Skw_nFxT)
 * Akmyrat Tuyliyev -- [Shapes] (https://alpha.editor.p5js.org/projects/ryNzYUjh)  [collaborated project] (https://alpha.editor.p5js.org/projects/ByxkxHoh)
