@@ -142,7 +142,8 @@ function draw() {
 * Jesal -- [Neon Drips] (https://alpha.editor.p5js.org/projects/HyhKsy7R)
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 * Alejandro -- [Loops and Functions] (https://alpha.editor.p5js.org/projects/SJcg8lNR);
-* Swapna-- tried to organise last weeks code (https://alpha.editor.p5js.org/projects/SJw5cgER),[documentation link](http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/)
+* Swapna-- tried to organise last weeks code (https://alpha.editor.p5js.org/projects/SJw5cgER);
+,[documentation](http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/);
 * Manning Qu [Bouncing ball object practice](https://alpha.editor.p5js.org/projects/rkKAcmzkg);
 * Ye Lu [spring flowers](https://alpha.editor.p5js.org/projects/rymg-bXkg) - still debugging;
 
