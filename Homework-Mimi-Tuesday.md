@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [HTML GLISTENING] (http://alpha.editor.p5js.org/projects/rJKxQZQyl)  
    * Samantha Schulman -- [Week 7 Blog](http://www.samanthaschulman.com/2016/10/18/week-7-html-hw/), [HTML HW](https://alpha.editor.p5js.org/projects/rk3BWsWke)
+   * Paula Leonvendagar [Playing with words] http://www.paulaleonvendagar.com/2016/10/18/playing-with-words/[Game of words] http://alpha.editor.p5js.org/projects/BypnKxQ1g
 
 ## Week 5
 1. TEST YOURSELF
