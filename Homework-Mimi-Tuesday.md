@@ -54,6 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Luqian --[Create Art](http://alpha.editor.p5js.org/projects/ryAgzA-Jl)
    * Younho - [W7_blog](http://iunolee.cafe24.com/2016/10/18/w6_icm_emoji-yourself/), [Emoji Yourself](http://alpha.editor.p5js.org/projects/r1jgL3myl)
    * Dong Chan Kim -- [week7](https://alpha.editor.p5js.org/projects/BJ68Inmkg)
+   * Nouf Aljowaysir -- [Website](https://alpha.editor.p5js.org/projects/BJBbazXye)
 
 ## Week 5
 1. TEST YOURSELF
