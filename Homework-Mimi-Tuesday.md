@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Samantha Schulman -- [Week 7 Blog](http://www.samanthaschulman.com/2016/10/18/week-7-html-hw/), [HTML HW](https://alpha.editor.p5js.org/projects/rk3BWsWke)
    * Paula Leonvendagar [Playing with words] http://www.paulaleonvendagar.com/2016/10/18/playing-with-words/[Game of words] http://alpha.editor.p5js.org/projects/BypnKxQ1g
    * Chloe Gao [Week 7 Interactive Reading Board] (http://itp.cgao.me/itp/icm/2016/10/18/ICM-week7.html), 
-
+ * Yihan -- [W7_ICM](https://alpha.editor.p5js.org/projects/ByYHmDQJg)
 ## Week 5
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/17gw6v2rpDd9xKfxWxJOCpsaE52O2Ok5yMOvesQ3wRvY/edit?usp=sharing)
