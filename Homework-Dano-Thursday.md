@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add data set that interests you here
 * link to data set
 * Kar Rosen [Perdiodic Table](https://github.com/diniska/chemistry/blob/master/PeriodicalTable/periodicTable.json)
+* Dror Ayalon - [NASA's APIs](https://api.nasa.gov/) | [DuckDuckGo Answers (is this a dataset?)](https://duckduckgo.com/api)
 
 #### Add Homework Here
 * homework
