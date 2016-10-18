@@ -33,6 +33,11 @@
 
 4. Examples
    - In Class:
+      - [Google-Eyed Squid HTML](http://alpha.editor.p5js.org/projects/Hy4WM0Qkg)
+      - [Napoleon's March Into Russia](https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png)
+      - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+      - [Basic NYT API](http://alpha.editor.p5js.org/projects/ByknujX1e)
+      - [Trumped up NYT API](http://alpha.editor.p5js.org/projects/SyvFexNJx)
    - [Video & Sound Examples](https://github.com/ITPNYU/ICM-2015/tree/master/09_video_sound)
    - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
 
