@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * link to data set
 
 #### Add Homework Here
-* homework
+ * Jenny -- [Blog Post] (http://jlimetc.tumblr.com/post/152044353982/outside-the-sandbox), [Code in Progress] (https://alpha.editor.p5js.org/projects/HkBpjNrA)
 
 ## Week 5
 
