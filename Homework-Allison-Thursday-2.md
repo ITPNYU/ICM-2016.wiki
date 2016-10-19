@@ -397,7 +397,7 @@ To read:
 
 * Carlie - How can we upload font file, like ttf file, and use them in p5js instead of embed the google link?
 * Carlie - What is the difference between using child() and parent()? Like I have div1 and div2, div1.child(div2) and div2.parent(div1) is the same thing right? Any example to show which one is better to be used in certain condition?
-* Carlie - Is it possible that we can select one of the attributes of an object, save it in a variable and change it with p5js so that we can controlling CSS animation?
+* Carlie - Is it possible that we can select one of the attributes of an object, get its value, save it in a variable and change it with p5js so that we can controlling CSS animation?
 
 ### Homework links
 
