@@ -117,7 +117,7 @@ function draw() {
   - cris Nutrition Facts [Blog](http://itp.3laab.com/2016/10/13/nutrition-facts/), [Code](https://github.com/cvalenzuela/nutritionfacts)
   - stephanie [Terry Riley's "In C" - with serial](https://alpha.editor.p5js.org/projects/B1P51X3A), [Terry Riley's "In C" - with the keyboard](https://alpha.editor.p5js.org/projects/rkKEMz20) - blog TBA
   - annie [sketch](https://alpha.editor.p5js.org/projects/SkiskGTR)
-  - lin   [Bird in Rainy Day (Blog)](http://www.linyang.info/2016/10/11/bird-in-rainy-day/#more-363), [Bird in Rainy Day (Sketch)](https://alpha.editor.p5js.org/projects/B1WvPkdR)
+  - lin   [Bird in Rainy Day (Blog)](http://www.linyang.info/2016/10/11/bird-in-rainy-day/#more-363), [Bird in Rainy Day (Sketch)](https://alpha.editor.p5js.org/projects/S1QaLGTC)
   - ellen
   - shivanku 
   - sebastian
