@@ -20,3 +20,5 @@
 * [USA DATA](https://datausa.io/)
 * [Pokemon API](http://pokeapi.co/)
 * [Star Wars API](https://swapi.co/)
+* [Soundcloud API] (https://developers.soundcloud.com/docs/api/guide)
+* [IBM Watson] (https://watson-api-explorer.mybluemix.net/)
