@@ -529,7 +529,7 @@ To read:
 
 ### Questions
 
-Add your questions here.
+* If you have an array of p5 objects (like Triangles, Rects, Ellipses), how do you iterate through these arrays and show these shapes? - Jeff P
 
 ### Homework links
 
