@@ -36,6 +36,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * Made a button with createButton, when you push it an animation is supposed to happen. However, the animation is static when the button pushes. Any workarounds from that?
 * Also similar issue with sound. Tries to use an if statement to get it to pause [taken from another ITP blog](https://itp.nyu.edu/classes/cc-f16/sound/), but if you press the button again it does nothing. (The explanation on sound in the DOM library is seriously lacking).
+* How can I make the slider reset to it's highest value when I click the mouse? A.k.a, can "button.mousePressed" be used more than once? Because that isn't working for me.
+* How can I make an image or an <h1> appear when the slider reaches a certain value? I've tried setting the middle argument in CreateSlider to a variable and making an if statement so that if the slider goes below that amount something changes but it doesn't work. When I put that variable in the println nothing shows up but what the variable is set to
 
 
 #### Add data set that interests you here
