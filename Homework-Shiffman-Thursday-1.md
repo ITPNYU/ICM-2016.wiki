@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Data.gov
 * Zomato (https://developers.zomato.com/api)
 * [MoMA Collection] (https://github.com/MuseumofModernArt/collection)
+* [A List of Various Museums' APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
 
 #### Add Homework Here
 * homework
