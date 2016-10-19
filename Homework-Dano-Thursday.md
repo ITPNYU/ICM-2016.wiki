@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add Homework Here
 * homework
+* Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
 
 
 
