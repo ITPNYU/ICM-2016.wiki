@@ -194,7 +194,7 @@ function draw() {
 * Danni and Akmyrat -- [Cubes](https://alpha.editor.p5js.org/projects/BJlY5otp)
 * Alejandro and Nitish -- [crazy circles] (https://alpha.editor.p5js.org/projects/r1sMMhY6)
 * Jesal and Ari -- [Our Circles] (https://alpha.editor.p5js.org/projects/HkgDlBOp) // [Ari's Algorithmic design] (https://alpha.editor.p5js.org/projects/rkYOR6tp) [and other button + sound interactive circles] (https://alpha.editor.p5js.org/projects/SyXGCouT) [Jesal's Gears of War] (https://alpha.editor.p5js.org/projects/rJjSDcFp)
-* Pan and Regina  -- [Pan & Lola magic circles] (https://alpha.editor.p5js.org/projects/SyrHBzqa), [Regina's documentation](http://www.reginacantu.com/lola-does-itp/2016/10/19/some-stories-untold)
+* Pan and Regina  -- [Pan & Lola magic circles] (http://alpha.editor.p5js.org/projects/SJgpUT9p), [Regina's documentation](http://www.reginacantu.com/lola-does-itp/2016/10/19/some-stories-untold)
 * Scott and Marco -- [Our Stained Glass] (https://alpha.editor.p5js.org/projects/BkXUo99T),http://alpha.editor.p5js.org/full/HJ4q53Fa) [Scott's Blog Post] (http://www.electricsleep.net/icm) (http://alpha.editor.p5js.org/projects/HJ4q53Fa)
 * Ahmad and Swapna -- [rectangles and circles modern art] https://alpha.editor.p5js.org/projects/ryVrj__6 [Swapna's post]http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/
 * Manning and Stella --[Mondrian colors]https://alpha.editor.p5js.org/projects/BJqvpLmR
