@@ -52,6 +52,7 @@ Homework:
    * Danni -- [Pixel Mirror] (https://alpha.editor.p5js.org/projects/SyenTNUkl)
    * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg)
    * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
+   * Pan -- [Fall in NYC] (https://alpha.editor.p5js.org/projects/SkDslVB1e)
 
 # Week 5
 
