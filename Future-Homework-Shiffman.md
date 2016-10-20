@@ -42,4 +42,6 @@ Note that half of you will present this week, the other half next. You should co
 * Presenters
   * name1
   * name2
-* 
+* Non-presenters
+  * name1
+  * name2
