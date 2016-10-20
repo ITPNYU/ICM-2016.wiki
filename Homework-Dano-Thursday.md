@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
 * Oriana [Sketch] (https://alpha.editor.p5js.org/projects/SJmpH4Hyg)
 * Dror Ayalon: [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
+* Roi Lev [sketch](https://alpha.editor.p5js.org/projects/rkELl3mkl)
 
 
 
