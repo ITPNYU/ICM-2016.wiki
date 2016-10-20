@@ -44,7 +44,7 @@ Homework:
 
 #### Add Homework Here
    * Shawn -- [HTML Fun](https://alpha.editor.p5js.org/projects/ry1XrH6A)
-   * Alejandro -- [Dom and Api](http://alpha.editor.p5js.org/projects/rydccjr1g)
+   * Alejandro -- [DOM and API - WEATHER INFO ](http://alpha.editor.p5js.org/projects/rydccjr1g)
 
 
 # Week 5
