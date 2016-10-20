@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add data set that interests you here
 * Sport Stats - [ESPN] (http://www.espn.com/static/apis/devcenter/docs/scores.html#using-the-api) - mostly baseball stats because they are so specific and sortable (I think that's a useful thing, right?) - Katie
 * Facebook/twitter data - Ishaan
+* spotify/itunes/shazzam data sets - Ishaan
 * US gov API ([Catalog](https://www.whitehouse.gov/digitalgov/apis))| (https://www.whitehouse.gov/digitalgov/apis) - Patrick
 * Futbol/Soccer data (https://www.jokecamp.com/blog/guide-to-football-and-soccer-data-and-apis/) - Patrick
 * [Panama Papers] (https://offshoreleaks.icij.org/pages/database) - Jenny
