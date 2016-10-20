@@ -53,6 +53,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yun -- [Blog Post](http://www.seetheunseen.xyz/2016/10/20/icm-w7_message-network-dom-p5-js/), [Message Network] (https://alpha.editor.p5js.org/full/ByrcGQL1e)
 * Ishaan -- [Fire Dance] (https://alpha.editor.p5js.org/projects/SyZAdPUkl)
 * Mint -- [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/), [code](https://alpha.editor.p5js.org/projects/rJDThdIyg)
+*Hayley -- [GOMOKU game](https://alpha.editor.p5js.org/projects/By1IdKIkx) , [blog](http://www.hhayley.com/2016/10/20/icm-omok-game-five-in-a-row-with-dom/)
+
 ## Week 5
 
 ###  Read / Watch
