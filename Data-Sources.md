@@ -24,3 +24,4 @@
 * [IBM Watson] (https://watson-api-explorer.mybluemix.net/)
 * [Instagram] (https://www.instagram.com/developer/)
 * [UN] (https://www.undata-api.org/)
+* [CDC] (https://tools.cdc.gov/syndication/api.aspx)
