@@ -148,6 +148,7 @@ function draw() {
 ,[documentation](http://www.swapna.net/2016/10/10/variablesbuttonsslidersanimation/);
 * Manning Qu [Bouncing ball object practice](https://alpha.editor.p5js.org/projects/rkKAcmzkg);
 * Ye Lu [spring flowers](https://alpha.editor.p5js.org/projects/rymg-bXkg) - still debugging;
+* Akmyrat Tuyliyev [Cubes with functions](https://alpha.editor.p5js.org/projects/B17ZoqHkx);
 
 
 
