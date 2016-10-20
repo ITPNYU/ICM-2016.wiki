@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mint -- [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/), [code](https://alpha.editor.p5js.org/projects/rJDThdIyg)
 * Hayley -- [OMOK(GOMOKU)game](https://alpha.editor.p5js.org/projects/By1IdKIkx) , [blog](http://www.hhayley.com/2016/10/20/icm-omok-game-five-in-a-row-with-dom/)
 * Roxanne -- [html/css](https://alpha.editor.p5js.org/full/B1A23M1Jx), [Video] (https://player.vimeo.com/video/187439511)           
-Alexia -- [optical illusion](https://alpha.editor.p5js.org/projects/S1Txw9xyl)
+* Alexia -- [optical illusion](https://alpha.editor.p5js.org/projects/S1Txw9xyl)
 
 ## Week 5
 
