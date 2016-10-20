@@ -54,7 +54,7 @@ Homework:
    * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
    * Pan -- [Fall in NYC] (https://alpha.editor.p5js.org/projects/SkDslVB1e)
    * Scott -- [My First Ambient Toy] (http://www.electricsleep.net/icm/2016/10/20/week-2)
-   * Manning --[Create Your Own Mondrian Composition]https://alpha.editor.p5js.org/projects/B1U1Sm8Je
+   * Manning --[Create Your Own Mondrian Composition](https://alpha.editor.p5js.org/projects/B1U1Sm8Je)
 
 
 # Week 5
