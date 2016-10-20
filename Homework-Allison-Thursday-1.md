@@ -543,4 +543,5 @@ Add links to your homework (blog post and sketch) here.
 
 * Bryan Hsu - [Morso](https://alpha.editor.p5js.org/full/r1Cno2HJg), [blog](http://www.bryanhsu.com/blog/2016/10/19/intro-to-comp-media-morso)
 
+* Grau Puche - [wave](http://graupuche.info/musVis/)
 
