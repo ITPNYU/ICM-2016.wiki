@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Katie -- [Blame it on the Rain] (http://www.katattakacs.com/itp/2016/10/20/blame-it-on-the-rain/), [Code in Progress]
 (https://alpha.editor.p5js.org/projects/rJsVTcTC)
 * Or -- [Israeli Alphabet](https://juniorxsound.github.io/ICM-Fall-2016/Israeli%20Alphabet/)
-* Yun -- [Message Network](http://www.seetheunseen.xyz/2016/10/20/icm-w7_message-network-dom-p5-js/), [Code] (https://alpha.editor.p5js.org/full/ByrcGQL1e)
+* Yun -- [Message Network](http://www.seetheunseen.xyz/2016/10/20/icm-w7_message-network-dom-p5-js/), [Code - Fullscreen] (https://alpha.editor.p5js.org/full/ByrcGQL1e), [Code - Editor] https://alpha.editor.p5js.org/projects/ByrcGQL1e
 
 ## Week 5
 
