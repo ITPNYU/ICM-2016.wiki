@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Animate DOM](https://alpha.editor.p5js.org/projects/SJSqWY6A)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* Hayley -- p5 web editor warned 'infinite loop', I am really not sure where it is, and how can I solve this problem? 
 
 #### Add data set that interests you here
 * Sport Stats - [ESPN] (http://www.espn.com/static/apis/devcenter/docs/scores.html#using-the-api) - mostly baseball stats because they are so specific and sortable (I think that's a useful thing, right?) - Katie
