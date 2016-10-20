@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chetan Hasabnis - [Google Awareness API] (https://developers.google.com/awareness/)
 
 #### Add Homework Here
-   - Alex Fast - [Name Game] (https://alpha.editor.p5js.org/projects/HkpozwrJl)
+   - Alex Fast - [Name Game] (https://alpha.editor.p5js.org/projects/H1iOPOLyx)
    - Chetan Hasabnis  
    - Daniella Garcia 
    - Dror Ayalon [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
