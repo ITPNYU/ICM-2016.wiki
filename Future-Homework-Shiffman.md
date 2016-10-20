@@ -7,7 +7,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
   - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
   - Gather data from a google spreadsheet and use in a sketch.
-  - [Here's a list of other data sources](Data-Sources) you might investigate and try.
+  - **[Here's a list of other data sources](Data-Sources)** you might investigate and try.
 
 2. Create a blog post documenting your work and process. Include links to other projects that serve as references and inspiration for your work.
 
