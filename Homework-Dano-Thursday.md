@@ -454,6 +454,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [Weather Data](http://alpha.editor.p5js.org/projects/SJeFZjBkx)
 * [Giphy API](http://alpha.editor.p5js.org/projects/HymZGjrye)
 * [Wordnik API](http://alpha.editor.p5js.org/projects/rkJCfiSJx)
+* [Useful Chrome Extension JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) 
 * [NYTimes](http://alpha.editor.p5js.org/projects/S1GLXjH1l)
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
 * [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
