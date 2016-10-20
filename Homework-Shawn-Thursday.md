@@ -46,6 +46,7 @@ Homework:
    * Shawn -- [HTML Fun](https://alpha.editor.p5js.org/projects/ry1XrH6A)
    * Alejandro -- [DOM and API - WEATHER INFO ](http://alpha.editor.p5js.org/projects/rydccjr1g)
    * Stanlyn (Ye Lu) -- [Tofel for fun] (https://alpha.editor.p5js.org/projects/B1OToRHkl)
+   * Regina -- [Curiouser and curiouser] (https://alpha.editor.p5js.org/projects/r1UN6gByg), [Heaps of APIs] (https://www.quora.com/What-are-some-cool-fun-APIs)
 
 
 # Week 5
