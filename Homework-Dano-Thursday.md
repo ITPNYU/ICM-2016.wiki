@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
 * Jingru Yin - [Instagram API](https://www.instagram.com/developer/)
 * Vesna - [MNIST] (https://www.tensorflow.org/versions/r0.8/tutorials/mnist/download/index.html)
+* Jina Jung - [Cooper Hewitt Design museum] (https://collection.cooperhewitt.org/api/)
 
 #### Add Homework Here
    - Alex Fast - [Name Game] (https://alpha.editor.p5js.org/projects/HkpozwrJl)
