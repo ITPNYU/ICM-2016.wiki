@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 (https://alpha.editor.p5js.org/projects/rJsVTcTC)
 * Or -- [Israeli Alphabet](https://juniorxsound.github.io/ICM-Fall-2016/Israeli%20Alphabet/)
 * Yun -- [Blog Post](http://www.seetheunseen.xyz/2016/10/20/icm-w7_message-network-dom-p5-js/), [Message Network] (https://alpha.editor.p5js.org/full/ByrcGQL1e)
+* Ishaan -- [Fire Dance] (https://alpha.editor.p5js.org/projects/SyZAdPUkl)
 
 ## Week 5
 
