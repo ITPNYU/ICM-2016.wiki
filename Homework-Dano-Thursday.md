@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dror Ayalon - [NASA's APIs](https://api.nasa.gov/) | [DuckDuckGo Answers (is this a dataset?)](https://duckduckgo.com/api)
 * Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
 * Jingru Yin - [Instagram API](https://www.instagram.com/developer/)
+* Vesna - [MNIST] (https://www.tensorflow.org/versions/r0.8/tutorials/mnist/download/index.html)
 
 #### Add Homework Here
    - Alex Fast - [Name Game] (https://alpha.editor.p5js.org/projects/HkpozwrJl)
