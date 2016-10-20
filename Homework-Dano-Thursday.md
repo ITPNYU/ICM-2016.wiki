@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Jingru Yin [chicken](https://alpha.editor.p5js.org/projects/HkihKOUyl)
    - Jixuan Sun 
    - Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
-   - Kenzo Nakamura 
+   - Kenzo Nakamura [Post] (http://www.mxkznk.com/2016/10/20/256/) [Sketch] (https://alpha.editor.p5js.org/full/HkMKnuLJg)
    - Oriana Neidecker [Sketch] (https://alpha.editor.p5js.org/projects/SJmpH4Hyg)
    - Roi Lev [sketch](https://alpha.editor.p5js.org/projects/rkELl3mkl)
    - Sharif Al-hadidi 
