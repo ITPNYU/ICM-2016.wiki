@@ -457,6 +457,9 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [NYTimes](http://alpha.editor.p5js.org/projects/S1GLXjH1l)
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
 * [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
+* [Yet more Data Examples from GSWP5]( https://github.com/ITPNYU/ICM-2016/wiki/Future-Homework-Shiffman#examples)
+* [in action](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
+
 
 #### Questions ([example questions](Example-Questions))
 * questions
