@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - tong
 * miao [HW7 code](https://alpha.editor.p5js.org/projects/SkmIW2QJl)
 - cris [Blog](http://itp.3laab.com/2016/10/20/face-swap/), [Code](https://github.com/cvalenzuela/faceswapextension), [Bonus: Last HW with nlp](https://github.com/cvalenzuela/nutritionfacts)
-- annie
+- annie [sketch] (https://alpha.editor.p5js.org/projects/H1e2MQB1l)
 - lin
 - ellen
 - shivanku 
