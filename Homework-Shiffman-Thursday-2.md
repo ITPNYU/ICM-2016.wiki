@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Add data set that interests you here
-* link to data set
+* Sport Stats - [ESPN] (http://www.espn.com/static/apis/devcenter/docs/scores.html#using-the-api) - mostly baseball stats because they are so specific and sortable (I think that's a useful thing, right?) - Katie
 
 #### Add Homework Here
  * Jenny -- [Blog Post] (http://jlimetc.tumblr.com/post/152044353982/outside-the-sandbox), [Code in Progress] (https://alpha.editor.p5js.org/projects/HkBpjNrA)
