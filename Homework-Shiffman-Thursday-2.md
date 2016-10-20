@@ -64,6 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Patrick -- [Adding html/css](https://alpha.editor.p5js.org/projects/ryjZkSUkl)
 * Dorothy -- [Morse Code Translator (doesn't work yet)] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
 * Ji Young -- [Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
+* Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
 
 ## Week 5
 
