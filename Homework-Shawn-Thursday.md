@@ -53,6 +53,8 @@ Homework:
    * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg) [blog] (https://atuyliyev.wordpress.com/2016/10/20/htmlcss-javascript-3/)
    * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
    * Pan -- [Fall in NYC] (https://alpha.editor.p5js.org/projects/SkDslVB1e)
+   * Scott -- [My First Ambient Toy] http://www.electricsleep.net/icm/2016/10/20/week-2
+
 
 # Week 5
 
