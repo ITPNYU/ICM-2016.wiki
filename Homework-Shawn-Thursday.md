@@ -31,7 +31,7 @@ Homework:
 * EXAMPLE CODE
   - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
-  - worksheet/quiz coming soon
+  - [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week7-dom/)
   - examples
     * [HTML Fun Example from class](https://alpha.editor.p5js.org/projects/ry1XrH6A)
     * [Shiffman's Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
