@@ -537,6 +537,6 @@ To read:
 
 Add links to your homework (blog post and sketch) here.
 
-* Bryan Hsu - [Morso](https://alpha.editor.p5js.org/projects/H1-FvcSkg), [blog](bryanhsu.com/blog)
+* Bryan Hsu - [Morso](https://alpha.editor.p5js.org/full/H1-FvcSkg), [blog](bryanhsu.com/blog)
 
 
