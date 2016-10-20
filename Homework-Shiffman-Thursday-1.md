@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * rushali [editor](https://alpha.editor.p5js.org/projects/SyNr7qBJx)
 - yeseul 
 * melissa [sketch](http://alpha.editor.p5js.org/projects/BkjH_aHyx)
-- teresa
+- teresa [Blog] (http://www.tianrandesign.com/2016/10/20/icm-week7-beyond-the-canvas-in-p5/), [Code-editor](https://alpha.editor.p5js.org/projects/H1FYY15C)
 - yuan
 - ariana
 - tong
