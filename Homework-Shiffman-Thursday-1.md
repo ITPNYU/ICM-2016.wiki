@@ -69,6 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - shivanku 
 - sebastian
 * diana [blog](http://kyungana.com/category/intro-to-computer-meida/), [code](https://alpha.editor.p5js.org/projects/HkFaz5rJl)
+- ariana http://www.arianavassilopoulou.com/2016/10/20/week-7-dom-library/
 
 
 
