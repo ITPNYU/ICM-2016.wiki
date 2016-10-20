@@ -50,7 +50,7 @@ Homework:
    * Regina -- [Curiouser and curiouser] (https://alpha.editor.p5js.org/projects/r1UN6gByg), [Heaps of APIs] (https://www.quora.com/What-are-some-cool-fun-APIs)
    * Nitish -- [Much Wow!] (https://alpha.editor.p5js.org/projects/B1rp6Uryl)
    * Danni -- [Pixel Mirror] (https://alpha.editor.p5js.org/projects/SyenTNUkl)
-   * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg)
+   * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg) [blog] (https://atuyliyev.wordpress.com/2016/10/20/htmlcss-javascript-3/)
    * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
    * Pan -- [Fall in NYC] (https://alpha.editor.p5js.org/projects/SkDslVB1e)
 
