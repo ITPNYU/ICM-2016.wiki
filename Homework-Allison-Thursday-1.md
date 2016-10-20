@@ -529,6 +529,8 @@ To read:
 
 ### Questions
 
+* How can you make the p5.dom elements to stay in the assigned position in the sketch even if you move it, my homework is an example of what I want to avoid - Grau
+
 * If you have an array of p5 objects (like Triangles, Rects, Ellipses), how do you iterate through these arrays and show these shapes? - Jeff P
 
 * I'm creating HTML elements and would like to center them within their line. When trying to center a textInput DOM element, I create it in p5 and then do textInput.style('margin','auto'); It doesn't seem to work, and I looked up a bunch of other ways to center elements with CSS styles but I haven't found one that works (that isn't absolute positioning). Any way to accomplish this? - Dom B
