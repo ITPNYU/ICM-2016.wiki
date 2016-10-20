@@ -48,11 +48,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
 
 #### Add Homework Here
-* homework
-* Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
-* Oriana [Sketch] (https://alpha.editor.p5js.org/projects/SJmpH4Hyg)
-* Dror Ayalon: [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
-* Roi Lev [sketch](https://alpha.editor.p5js.org/projects/rkELl3mkl)
+   - Alex Fast 
+   - Chetan Hasabnis  
+   - Daniella Garcia 
+   - Dror Ayalon [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
+   - Elizabeth White 
+   - Jina Jung 
+   - Jingru Yin 
+   - Jixuan Sun 
+   - Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
+   - Kenzo Nakamura 
+   - Oriana Neidecker [Sketch] (https://alpha.editor.p5js.org/projects/SJmpH4Hyg)
+   - Roi Lev [sketch](https://alpha.editor.p5js.org/projects/rkELl3mkl)
+   - Sharif Al-hadidi 
+   - Vesna Djokic 
+   - Shelley Hu" 
+   - Zhuoxi Song 
 
 
 
