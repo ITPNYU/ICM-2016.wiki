@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingru Yin - [Instagram API](https://www.instagram.com/developer/)
 
 #### Add Homework Here
-   - Alex Fast 
+   - Alex Fast - [Name Game] (https://alpha.editor.p5js.org/projects/HkpozwrJl)
    - Chetan Hasabnis  
    - Daniella Garcia 
    - Dror Ayalon [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
