@@ -49,6 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  * Jenny -- [Blog Post] (http://jlimetc.tumblr.com/post/152044353982/outside-the-sandbox), [Code in Progress] (https://alpha.editor.p5js.org/projects/HkBpjNrA)
 * Katie -- [Blame it on the Rain] (http://www.katattakacs.com/itp/2016/10/20/blame-it-on-the-rain/), [Code in Progress]
 (https://alpha.editor.p5js.org/projects/rJsVTcTC)
+* Or -- [Israeli Alphabet](https://juniorxsound.github.io/ICM-Fall-2016/Israeli%20Alphabet/)
 
 ## Week 5
 
