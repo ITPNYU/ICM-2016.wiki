@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Futbol/Soccer data (https://www.jokecamp.com/blog/guide-to-football-and-soccer-data-and-apis/) - Patrick
 * [Panama Papers] (https://offshoreleaks.icij.org/pages/database) - Jenny
 * [Echonest Remix] (https://echonest.github.io/remix/) - Or
+* [NYC Local Data] (https://nycopendata.socrata.com/) - Roxanne
 
 #### Add Homework Here
 * Jenny -- [Blog Post] (http://jlimetc.tumblr.com/post/152044353982/outside-the-sandbox), [Code in Progress] (https://alpha.editor.p5js.org/projects/HkBpjNrA)
