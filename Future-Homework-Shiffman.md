@@ -7,6 +7,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
   - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
   - Gather data from a google spreadsheet and use in a sketch.
+  - [Here's a list of other data sources](Data-Sources) you might investigate and try.
 
 2. Create a blog post documenting your work and process. Include links to other projects that serve as references and inspiration for your work.
 
@@ -18,8 +19,6 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
-
-## [Data sources that might be interesting](Data-Sources)
 
 #### Questions ([example questions](Example-Questions))
 * questions
