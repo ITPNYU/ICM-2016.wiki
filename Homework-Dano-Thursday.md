@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kar Rosen [Perdiodic Table](https://github.com/diniska/chemistry/blob/master/PeriodicalTable/periodicTable.json)
 * Dror Ayalon - [NASA's APIs](https://api.nasa.gov/) | [DuckDuckGo Answers (is this a dataset?)](https://duckduckgo.com/api)
 * Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
+* Jingru Yin - [Instagram API](https://www.instagram.com/developer/)
 
 #### Add Homework Here
    - Alex Fast 
