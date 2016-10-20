@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 * Is there an equivalent of a flip function in P5? If not how do I achieve the effect? - Miao
+* Can you replace the "Loading..."message that appears when running a sketch that takes some time to load?
 
 #### Add data set that interests you here
 * Data.gov
