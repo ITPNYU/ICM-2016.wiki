@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there an equivalent of a flip function in P5? If not how do I achieve the effect? - Miao
 
 #### Add data set that interests you here
-* Data.gov
+* Data.gov/ NYC open Data
 * Zomato (https://developers.zomato.com/api)
 * [MoMA Collection] (https://github.com/MuseumofModernArt/collection)
 * [A List of Various Museums' APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add Homework Here
 * stephanie -- [Blog: Reading Words] (http://anotheridea.co/2016/10/19/sketch-06-looking-at-words/), [Code - editor](https://alpha.editor.p5js.org/projects/Syai7qrkx), [Code - GitHub](https://github.com/stephkoltun/ICM-homework/tree/master/06_wordTypeHighlighting)
 - amanda 
-* rushali
+* rushali (https://alpha.editor.p5js.org/projects/SyNr7qBJx)
 - yeseul 
 * melissa 
 - teresa
