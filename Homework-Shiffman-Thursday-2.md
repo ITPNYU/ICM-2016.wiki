@@ -58,6 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roxanne -- [html/css](https://alpha.editor.p5js.org/full/B1A23M1Jx), [Video] (https://player.vimeo.com/video/187439511)           
 * Alexia -- [optical illusion](https://alpha.editor.p5js.org/projects/S1Txw9xyl)
 * Patrick -- [Adding html/css](https://alpha.editor.p5js.org/projects/ryjZkSUkl)
+* Dorothy -- [Morse Code Translator (doesn't work yet)] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
 
 ## Week 5
 
