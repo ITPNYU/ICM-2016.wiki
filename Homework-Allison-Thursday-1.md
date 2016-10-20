@@ -533,6 +533,8 @@ To read:
 
 * I'm creating HTML elements and would like to center them within their line. When trying to center a textInput DOM element, I create it in p5 and then do textInput.style('margin','auto'); It doesn't seem to work, and I looked up a bunch of other ways to center elements with CSS styles but I haven't found one that works (that isn't absolute positioning). Any way to accomplish this? - Dom B
 
+* How do you add already created elements (buttons/text fields) into a created div? I also want to center these elements on the page. - Bryan
+
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
