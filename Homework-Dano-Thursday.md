@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sharif Al-hadidi 
    - Vesna Djokic [Sketch] (https://alpha.editor.p5js.org/projects/ryfLhrLJl),[Blog](http://vgdjokic.dreamhosters.com/ITP/)
    - Shelley Hu" 
-   - Zhuoxi Song 
+   - Zhuoxi Song (https://alpha.editor.p5js.org/projects/SkJyndTR)
 
 
 
