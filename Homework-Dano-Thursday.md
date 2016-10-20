@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alex Fast [Sweet, Sweet Baseball Data] (http://www.fangraphs.com/leaders.aspx?pos=all&stats=bat&lg=all&qual=0&type=8&season=2016&month=0&season1=2016&ind=0&team=0&rost=0&age=0&filter=&players=0)
 * Kar Rosen [Perdiodic Table](https://github.com/diniska/chemistry/blob/master/PeriodicalTable/periodicTable.json)
 * Dror Ayalon - [NASA's APIs](https://api.nasa.gov/) | [DuckDuckGo Answers (is this a dataset?)](https://duckduckgo.com/api)
+* Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
 
 #### Add Homework Here
 * homework
