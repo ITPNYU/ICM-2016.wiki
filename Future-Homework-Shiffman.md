@@ -1,37 +1,45 @@
-# Week 7
+# Week 8
 
-* READ / REVIEW
-  - [Tutorial: Intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
-  - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
-  - [p5.js DOM library videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-  - Chapter 13 in Getting Started with P5.js
-  - [p5.js dom reference](http://p5js.org/reference/#/libraries/p5.dom)
-  - [CSS reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  All students should complete the assignments for this week and next but only 1/2 will present each week.
 
-* DO
-  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.  Try using a callback in your sketch! Some questions to consider:
-      - Do you write HTML elements into `index.html`?
-      - Do you "generate" HTML elements with code in p5?
-      - Do you write CSS styles into `index.html` or `style.css`?
-      - Do you apply styles in code with the `style()` function?
-  - Next week we will look at working with data and APIs in class.  If you feel so inclined you can [take a look at some of the video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) in advance.  Please add a link to a data set or "API" that interests you.  You don't have to know anything about how to use it, but having a list of examples we can examine in class next week will add to the discussion.  You can also [contribute to this wiki list of data sources](https://github.com/ITPNYU/ICM-2016/wiki/Data-Sources).
+1. Create a sketch that uses an external data source.  Plan to present in class using the classroom computer or your own laptop if you prefer.  Here are some ideas:
+  - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+  - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+  - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
+  - Gather data from a google spreadsheet and use in a sketch.
 
-* EXAMPLE CODE
-  - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-  - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
-  - worksheet/quiz coming soon
-  - editor and in-class examples
-    * [Button, Slider, Input with mousePressed mouseOver and mouseOut](http://alpha.editor.p5js.org/projects/SyzbgJ0C)
-    * [Callbacks on Multiple DOM Elements](http://alpha.editor.p5js.org/projects/HyrB8y0A)
-    * [Parent() and Child()](http://alpha.editor.p5js.org/projects/r1xe1l00)
-    * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
-    * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
+2. Create a blog post documenting your work and process. Include links to other projects that serve as references and inspiration for your work.
+
+3. READ AND WATCH (whatever is helpful to you):
+  - [Videos about Data and APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+  - [Videos about word counting and text analysis](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bZQkJcGM5S9fn9R9Yyd8iZ) - videos are from the A to Z class and include some materials out of scope of our class.
+  - Getting Started with p5.js - chapter 12
+  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
+  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+  - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+
+#### APIs that might be interesting
+* [ProgrammableWeb](http://www.programmableweb.com/)
+* http://en.wikipedia.org/wiki/List_of_open_APIs
+* https://gist.github.com/afeld/4952991
+* OpenWeatherMap - http://openweathermap.org/API
+* NYTimes - http://developer.nytimes.com/
+* The Guardian - http://www.theguardian.com/open-platform
+* flickr - https://www.flickr.com/services/api/
+* MTA - http://web.mta.info/developers/developer-data-terms.html#data
+* Foursquare - https://developer.foursquare.com/
+* Sunlight Foundation - http://sunlightfoundation.com/api/
+* [apievangelist.com/](http://apievangelist.com/)
+* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* questions
 
-#### Add data set that interests you here
-* link to data set
-
-#### Add Homework Here
-* homework
+### Add Link Your Homework
+Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+* Presenters
+  * name1
+  * name2
+* 
