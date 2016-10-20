@@ -20,6 +20,14 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
+#### Examples
+* [JSON Basics](https://alpha.editor.p5js.org/projects/B1INxoB1x)
+* [More JSON](http://alpha.editor.p5js.org/projects/SkubbjHyg)
+* [Weather Data](http://alpha.editor.p5js.org/projects/SJeFZjBkx)
+* [Giphy API](http://alpha.editor.p5js.org/projects/HymZGjrye)
+* [Wordnik API](http://alpha.editor.p5js.org/projects/rkJCfiSJx)
+* [NYTimes](http://alpha.editor.p5js.org/projects/S1GLXjH1l)
+
 #### Questions ([example questions](Example-Questions))
 * questions
 
