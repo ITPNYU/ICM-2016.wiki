@@ -50,8 +50,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [A List of Various Museums' APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
 
 #### Add Homework Here
-* homework
 * stephanie -- [Blog: Reading Words] (http://anotheridea.co/2016/10/19/sketch-06-looking-at-words/), [Code - editor](https://alpha.editor.p5js.org/projects/Syai7qrkx), [Code - GitHub](https://github.com/stephkoltun/ICM-homework/tree/master/06_wordTypeHighlighting)
+- amanda 
+- yeseul 
+* melissa 
+- teresa
+- yuan
+- ariana
+- tong
+* miao 
+- cris
+- annie
+- lin
+- ellen
+- shivanku 
+- sebastian
+* diana
+
+
 
 ## Week 5
 
