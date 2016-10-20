@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add Homework Here
 * homework
-* stephanie -- Blog: Reading Words (http://anotheridea.co/2016/10/19/sketch-06-looking-at-words/), [Code - GitHub](https://github.com/stephkoltun/ICM-homework/tree/master/06_wordTypeHighlighting)
+* stephanie -- [Blog: Reading Words] (http://anotheridea.co/2016/10/19/sketch-06-looking-at-words/), [Code - editor](https://alpha.editor.p5js.org/projects/Syai7qrkx), [Code - GitHub](https://github.com/stephkoltun/ICM-homework/tree/master/06_wordTypeHighlighting)
 
 ## Week 5
 
