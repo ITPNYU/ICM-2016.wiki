@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - ariana
 - tong
 * miao 
-- cris
+- cris [Blog](http://itp.3laab.com/2016/10/20/face-swap/), [Code](https://github.com/cvalenzuela/faceswapextension)
 - annie
 - lin
 - ellen
