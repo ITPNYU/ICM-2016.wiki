@@ -19,7 +19,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
-#### [Data sources that might be interesting](Data-Sources)
+## [Data sources that might be interesting](Data-Sources)
 
 #### Questions ([example questions](Example-Questions))
 * questions
