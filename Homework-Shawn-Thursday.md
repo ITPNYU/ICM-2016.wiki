@@ -51,6 +51,7 @@ Homework:
    * Nitish -- [Much Wow!] (https://alpha.editor.p5js.org/projects/B1rp6Uryl)
    * Danni -- [Pixel Mirror] (https://alpha.editor.p5js.org/projects/SyenTNUkl)
    * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg)
+   * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
 
 # Week 5
 
