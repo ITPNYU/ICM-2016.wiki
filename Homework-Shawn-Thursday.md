@@ -49,6 +49,7 @@ Homework:
    * Regina -- [Curiouser and curiouser] (https://alpha.editor.p5js.org/projects/r1UN6gByg), [Heaps of APIs] (https://www.quora.com/What-are-some-cool-fun-APIs)
    * Nitish -- [Much Wow!] (https://alpha.editor.p5js.org/projects/B1rp6Uryl)
    * Danni -- [Pixel Mirror] (https://alpha.editor.p5js.org/projects/SyenTNUkl)
+   * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg)
 
 # Week 5
 
