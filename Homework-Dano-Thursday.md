@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Daniella Garcia (https://alpha.editor.p5js.org/projects/ByrdU98kl)
    - Dror Ayalon [Post](http://www.itp.drorayalon.com/2016/10/19/domino-blueprint/) + [Sketch](http://projects.drorayalon.com/domino/)
    - Elizabeth White [photobooth](https://alpha.editor.p5js.org/full/rkXW1TWJl)
-   - Jina Jung 
+   - Jina Jung [trees](https://alpha.editor.p5js.org/projects/Bk0uL58ke)
    - Jingru Yin [chicken](https://alpha.editor.p5js.org/projects/HkihKOUyl)
    - Jixuan Sun 
    - Kar Rosen [Sketch](https://alpha.editor.p5js.org/projects/Sy-GFOpR), [What's Supposed to happen](https://alpha.editor.p5js.org/projects/HJHGkBWJe), [Blog post](http://www.karrosen.com/2016/10/19/icm-week-6-dom-objects/)
