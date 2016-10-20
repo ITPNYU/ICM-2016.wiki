@@ -38,6 +38,7 @@ Homework:
 
 #### Questions ([example questions](Example-Questions))
 * question
+* How do I make my createCapture video take a picture/snap/selfie? - Akmyrat
 
 #### Add data set that interests you here
 * link to data set
