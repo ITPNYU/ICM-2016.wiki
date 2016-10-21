@@ -553,3 +553,5 @@ Add links to your homework (blog post and sketch) here.
 
 * Anne-Michelle Gallero - [Sherlock] (http://alpha.editor.p5js.org/projects/rJh1Gwv1e), [Blog] (http://www.a-m-gallero.com/2016/10/21/icm-week-6-html-css-and-holmes/)
 
+*Jeff Park - [shape GUI] (https://alpha.editor.p5js.org/full/HycT8IIye)
+
