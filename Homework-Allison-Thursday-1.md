@@ -559,3 +559,5 @@ Add links to your homework (blog post and sketch) here.
 
 *Yueping Wang - [Roland Barthes by Roland Barthes] (https://alpha.editor.p5js.org/projects/SkrX-hDkg)
 
+* Lindsey D. - [Color Blocking] (https://alpha.editor.p5js.org/projects/BJkEp0Dyg)
+
