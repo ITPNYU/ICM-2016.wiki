@@ -570,3 +570,5 @@ Add links to your homework (blog post and sketch) here.
 * Pilar Gómez - [Slider Timeline, HELP :( ](https://alpha.editor.p5js.org/projects/Hks7L2v1x)
 
 * Richard Lapham - [blog] (http://www.richardlaphamblog.com/2016/10/21/the-hopeful-fractal/)
+
+* Laura Kerry - [Sunrise, Sunset] (http://alpha.editor.p5js.org/projects/BJeeDqLkx)
