@@ -37,6 +37,11 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [ITP Project Finder API](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
 * [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
+* In-Class
+  * [Wordnik](http://alpha.editor.p5js.org/projects/Bkb7WPU1l)
+  * [Flipping](http://alpha.editor.p5js.org/projects/Bk0UbLUJx)
+  * [Drag and Drop](http://alpha.editor.p5js.org/projects/rkwVCrIkl)
+  * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx) 
 
 #### Questions ([example questions](Example-Questions))
 * questions
