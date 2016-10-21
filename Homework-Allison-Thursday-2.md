@@ -399,6 +399,7 @@ To read:
 * Carlie - What is the difference between using child() and parent()? Like I have div1 and div2, div1.child(div2) and div2.parent(div1) is the same thing right? Any example to show which one is better to be used in certain condition?
 * Carlie - Can we select one of the attributes of an object, get its value, save it in a variable and change it with p5js so that we can controlling CSS animation?
 * Carlie - How can we select with attributes like "name", "alt"?
+* Dols- How do we customize buttons, sliders, fill box etc.?
 
 ### Homework links
 
