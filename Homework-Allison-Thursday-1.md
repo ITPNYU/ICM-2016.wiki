@@ -537,6 +537,8 @@ To read:
 
 * How do you add already created elements (buttons/text fields) into a created div? I also want to center these elements on the page. - Bryan
 
+* For some reason, I could not drag and drop using the select('#myDiv'); tag. The code worked, as seen in [Shiffman's video] (https://www.youtube.com/watch?v=o4UmGrPst_c) but I had to use the entire canvas as my drag and drop area, and use regular JavaScript for my form elements. Can this be discussed on how to make this work? - Steven
+
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
