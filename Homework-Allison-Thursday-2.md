@@ -414,3 +414,61 @@ Add links to your homework (blog post and sketch) here.
 * Nanou -- [Trump/Hillary reworked] (http://localhost:3000/)
 * Yuhan -- [shooting balls..] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
 * David --- [etch a sketch] (https://alpha.editor.p5js.org/projects/S17ZPaPyg) Hello from the West Coast!
+
+## Week 8
+
+### Review
+
+Allison's notes:
+
+* [Arrays, objects and working with data](http://creative-coding.decontextualize.com/arrays-and-objects/)
+* [Getting data from the
+  web](https://gist.github.com/aparrish/9ee0dcb3c9c74f4e3e90#Getting-data-from-the-web)
+  (just this section, ignore stuff before and after, it's for Python, not
+  Javascript!)
+
+See also:
+
+* [Loading external files](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+* [More about data and APIs](http://shiffman.net/a2z/data-apis/)
+
+As always, all in-class examples can be browsed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
+[Here's the CSV we used in
+class.](http://creative-coding.decontextualize.com/sketches/teams_UTA_2015_games_teams_games.csv)
+
+### Assignment
+
+Create a sketch that loads external data (whether from an existing file or
+through a web API). Interpret this data visually or interactively.
+
+Look here for potential data sets:
+
+* [Datasets Subreddit](https://www.reddit.com/r/datasets/)
+* [NYC Open Data](https://nycopendata.socrata.com/)
+* [Data.gov](http://www.data.gov/)
+* [ProgrammableWeb](http://www.programmableweb.com/)
+* [List of open APIs](http://en.wikipedia.org/wiki/List_of_open_APIs)
+* OpenWeatherMap - http://openweathermap.org/API
+* NYTimes - http://developer.nytimes.com/
+* The Guardian - http://www.theguardian.com/open-platform
+* flickr - https://www.flickr.com/services/api/
+* MTA - http://web.mta.info/developers/developer-data-terms.html#data
+* Foursquare - https://developer.foursquare.com/
+* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
+* [Corpora project](https://github.com/dariusk/corpora/)
+
+### Read and watch for next week
+
+* [Videos 10.1-10.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+* [Videos 11.1-11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+* Chapter 7 in Getting Started with P5.js
+
+### Questions
+
+Add your questions here.
+
+### Homework links
+
+Add links to your homework (blog post and sketch) here.
