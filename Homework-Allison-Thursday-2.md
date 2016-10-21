@@ -400,7 +400,8 @@ To read:
 * Carlie - Can we select one of the attributes of an object, get its value, save it in a variable and change it with p5js so that we can controlling CSS animation?
 * Carlie - How can we select with attributes like "name", "alt"?
 * Dols- How do we customize buttons, sliders, fill box etc.?
-
+* David-  I would like to control the background with a slider? Also I have the same question as Dols.
+(
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
@@ -412,3 +413,4 @@ Add links to your homework (blog post and sketch) here.
 * Dimos -- [Disco People] (https://alpha.editor.p5js.org/projects/Hk_Jun8yl)
 * Nanou -- [Trump/Hillary reworked] (http://localhost:3000/)
 * Yuhan -- [shooting balls..] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
+* David --- [etch a sketch] (https://alpha.editor.p5js.org/projects/S17ZPaPyg) Hello from the West Coast!
