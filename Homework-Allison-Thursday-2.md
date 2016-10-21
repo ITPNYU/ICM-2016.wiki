@@ -404,3 +404,4 @@ To read:
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Advanced Pacman Eating Game](https://alpha.editor.p5js.org/projects/SJUUDvVyl)
+* Michael Kripchak -- [Let it Snow!.. Nah for real, we didn't write an accumulation function so just let it snow](https://alpha.editor.p5js.org/projects/SJw7eev1g)
