@@ -408,3 +408,4 @@ Add links to your homework (blog post and sketch) here.
 * CHESTER DOLS -- [somthing here](https://alpha.editor.p5js.org/projects/HyBBviLkl)
 * Dani Kim --- [My To-Do List] (https://alpha.editor.p5js.org/projects/SkG7A0Iyg)
 * Nate -- [Question] (http://alpha.editor.p5js.org/sketches)
+* Dimos -- [Disco People] (https://alpha.editor.p5js.org/projects/Hk_Jun8yl)
