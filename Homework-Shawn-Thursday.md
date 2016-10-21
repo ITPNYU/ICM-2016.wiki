@@ -46,13 +46,25 @@ All students should complete the assignments for this week and next but only 1/2
 * questions
 
 ### Add Link Your Homework
-Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+Note that half of you will present this week, the other half next. You should complete both assignments, however. Feel free to switch with each other if you would like to switch.
 * Presenters
-  * name1
-  * name2
+  * Regina
+  * Ari
+  * Jesal
+  * Danni
+  * Swapna
+  * Akmyrat
+  * Jaycee
+  * Marco
 * Non-presenters
-  * name1
-  * name2
+  * Nitish
+  * Scott
+  * Pan Pan
+  * Alejandro
+  * Manning
+  * Ye Lu
+  * Ahmad
+  * Jinhee
 
 # Week 7
 
