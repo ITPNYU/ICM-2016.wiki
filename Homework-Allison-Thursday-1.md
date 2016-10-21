@@ -565,3 +565,4 @@ Add links to your homework (blog post and sketch) here.
 
 * SIMAN LI. - [Smash that Mac] (https://alpha.editor.p5js.org/projects/SJiWd4BJe)
 
+* Dominic Barrett - [Music Player](http://alpha.editor.p5js.org/projects/rkk0bvS1e) [Blog](http://www.dominicbarrett.com/itpblog/?p=129)
