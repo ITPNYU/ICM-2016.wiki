@@ -557,3 +557,5 @@ Add links to your homework (blog post and sketch) here.
 
 *Lindsey Piscitell - [Cat Attack! With Browser Controls] (https://alpha.editor.p5js.org/projects/S17ppbwke), [Blog] (http://www.lindseypiscitell.com/2016/10/21/cat-attack-with-browser-controls/)
 
+*Yueping Wang - [Roland Barthes by Roland Barthes] (https://alpha.editor.p5js.org/projects/SkrX-hDkg)
+
