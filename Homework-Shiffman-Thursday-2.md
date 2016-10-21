@@ -44,11 +44,24 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
-  * name1
-  * name2
+  * Katie
+  * Yun 
+  * Mint
+  * Roxanne          
+  * Patrick 
+  * Ji Young
+  * Jade --
+  * Eric --
 * Non-presenters
-  * name1
-  * name2
+  * Jenny -- 
+  * Or --
+  * Ishaan --
+  * Hayley --
+  * Alexia -- 
+  * Dorothy --
+  * Grant --
+  * Yanlin -- 
+
 
 # Week 7
 
@@ -113,6 +126,10 @@ Note that half of you will present this week, the other half next. You should co
 * Dorothy -- [Morse Code Translator (doesn't work yet)] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
 * Ji Young -- [Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
 * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
+* Jade --
+* Eric --
+* Yanlin -- 
+
 
 ## Week 5
 
