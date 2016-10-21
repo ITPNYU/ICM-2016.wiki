@@ -55,7 +55,7 @@ Note that half of you will present this week, the other half next. You should co
   - cris
   - sebastian
   * diana
-  - ariana 
+  - stephanie 
   - amanda 
   - yeseul 
 * Non-presenters
