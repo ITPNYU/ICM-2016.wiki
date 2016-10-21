@@ -559,7 +559,7 @@ Add links to your homework (blog post and sketch) here.
 
 *Yueping Wang - [Roland Barthes by Roland Barthes] (https://alpha.editor.p5js.org/projects/SkrX-hDkg)
 
-* Chris Hall [instacopy] (https://alpha.editor.p5js.org/full/HJP_twIJg), [Blog] 
+* Chris Hall [instacopy] (https://alpha.editor.p5js.org/full/HJP_twIJg), [Blog] (http://www.chrissyelie.com/2016/10/21/dom-elements-in-p5-js/)
 
 * Lindsey D. - [Color Blocking] (https://alpha.editor.p5js.org/projects/BJkEp0Dyg)
 
