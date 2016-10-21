@@ -551,3 +551,5 @@ Add links to your homework (blog post and sketch) here.
 
 * Steven Simon - [Custom Driver's License](https://alpha.editor.p5js.org/projects/By-p16Syg), [Documentation](http://stevenraysimon.com/itp/compMedia.html)
 
+* Anne-Michelle Gallero - [Sherlock] (http://alpha.editor.p5js.org/projects/rJh1Gwv1e), [Blog] (http://www.a-m-gallero.com/2016/10/21/icm-week-6-html-css-and-holmes/)
+
