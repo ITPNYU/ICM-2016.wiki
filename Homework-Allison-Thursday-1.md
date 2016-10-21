@@ -539,7 +539,7 @@ To read:
 
 * For some reason, I could not drag and drop using the select('#myDiv'); tag. The code worked, as seen in [Shiffman's video] (https://www.youtube.com/watch?v=o4UmGrPst_c) but I had to use the entire canvas as my drag and drop area, and use regular JavaScript for my form elements. Can this be discussed on how to make this work? - Steven
 
-* Can we please go over assigning classes/id's and how to edit them in a css sheet? - Richard 
+* Can we please go over how to separate the css properties in a css sheet (versus using css in a .js or html document)? - Richard 
 
 ### Homework links
 
