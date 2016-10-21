@@ -44,11 +44,24 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
-  * name1
-  * name2
+  * rushali
+  - teresa 
+  * miao 
+  - cris
+  - sebastian
+  * diana
+  - ariana 
+  - amanda 
+  - yeseul 
 * Non-presenters
-  * name1
-  * name2
+  * melissa
+  - yuan
+  - ariana
+  - tong
+  - annie 
+  - lin
+  - ellen
+  - shivanku 
 
 # Week 7
 
