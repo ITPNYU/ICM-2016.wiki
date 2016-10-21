@@ -563,3 +563,5 @@ Add links to your homework (blog post and sketch) here.
 
 * Lindsey D. - [Color Blocking] (https://alpha.editor.p5js.org/projects/BJkEp0Dyg)
 
+* SIMAN LI. - [Smash that Mac] (https://alpha.editor.p5js.org/projects/SJiWd4BJe)
+
