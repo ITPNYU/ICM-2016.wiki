@@ -555,3 +555,5 @@ Add links to your homework (blog post and sketch) here.
 
 *Jeff Park - [shape GUI] (https://alpha.editor.p5js.org/full/HycT8IIye)
 
+*Lindsey Piscitell - [Cat Attack! With Browser Controls] (https://alpha.editor.p5js.org/projects/S17ppbwke), [Blog] (http://www.lindseypiscitell.com/2016/10/21/cat-attack-with-browser-controls/)
+
