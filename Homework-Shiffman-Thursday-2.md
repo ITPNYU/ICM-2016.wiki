@@ -127,7 +127,7 @@ Note that half of you will present this week, the other half next. You should co
 * Roxanne -- [html/css](https://alpha.editor.p5js.org/full/B1A23M1Jx), [Video] (https://player.vimeo.com/video/187439511)           
 * Alexia -- [optical illusion](https://alpha.editor.p5js.org/projects/S1Txw9xyl)
 * Patrick -- [Adding html/css](https://alpha.editor.p5js.org/projects/ryjZkSUkl)
-* Dorothy -- [Morse Code Translator (doesn't work yet)] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
+* Dorothy -- [Morse Code Translator] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
 * Ji Young -- [Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
 * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
 * Jade --
