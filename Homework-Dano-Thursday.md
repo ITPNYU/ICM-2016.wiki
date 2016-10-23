@@ -36,13 +36,15 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [Weather Data](http://alpha.editor.p5js.org/projects/SJeFZjBkx)
 * [Giphy API](http://alpha.editor.p5js.org/projects/HymZGjrye)
 * [Wordnik API](http://alpha.editor.p5js.org/projects/rkJCfiSJx)
-* [Useful Chrome Extension JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) 
 * [NYTimes](http://alpha.editor.p5js.org/projects/S1GLXjH1l)
+* [ITP Project Finder API](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
 * [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
-* [Yet more Data Examples from GSWP5]( https://github.com/ITPNYU/ICM-2016/wiki/Future-Homework-Shiffman#examples)
-* [itpProject](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
-
+* In-Class
+  * [Wordnik](http://alpha.editor.p5js.org/projects/Bkb7WPU1l)
+  * [Flipping](http://alpha.editor.p5js.org/projects/Bk0UbLUJx)
+  * [Drag and Drop](http://alpha.editor.p5js.org/projects/rkwVCrIkl)
+  * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx) 
 
 #### Questions ([example questions](Example-Questions))
 * questions
@@ -50,11 +52,27 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
-  * name1
-  * name2
+   - Chetan Hasabnis  
+   - Daniella Garcia
+   - Dror Ayalon
+   - Elizabeth White 
+   - Jina Jung
+   - Jingru Yin 
+   - Jixuan Sun 
+   - Sharif Al-hadidi 
 * Non-presenters
-  * name1
-  * name2
+   - Alex Fast 
+   - Kar Rosen
+   - Kenzo Nakamura 
+   - Oriana Neidecker 
+   - Roi Lev 
+   - Vesna Djokic 
+   - Shelley Hu" 
+   - Zhuoxi Song 
+
+
+
+
 
 
 # Week 7
