@@ -50,19 +50,19 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * questions
 
 ### Add Link Your Homework
-Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.  
 * Presenters
+   - Kar Rosen
    - Chetan Hasabnis  
    - Daniella Garcia
    - Dror Ayalon
    - Elizabeth White 
    - Jina Jung
-   - Jingru Yin 
    - Jixuan Sun 
    - Sharif Al-hadidi 
 * Non-presenters
    - Alex Fast 
-   - Kar Rosen
+   - Jingru Yin 
    - Kenzo Nakamura 
    - Oriana Neidecker 
    - Roi Lev 
