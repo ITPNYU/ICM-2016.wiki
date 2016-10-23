@@ -128,7 +128,7 @@ Note that half of you will present this week, the other half next. You should co
 * Alexia -- [optical illusion](https://alpha.editor.p5js.org/projects/S1Txw9xyl)
 * Patrick -- [Adding html/css](https://alpha.editor.p5js.org/projects/ryjZkSUkl)
 * Dorothy -- [Morse Code Translator] (http://alpha.editor.p5js.org/projects/By9bHDLJl)
-* Ji Young -- [Fishing Blog](http://www.jiyoungchun.com/2016/10/23/7-fishing-game/),[Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
+* Ji Young -- [Fishing Blog](http://www.jiyoungchun.com/2016/10/23/7-fishing-game/), [Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
 * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
 * Jade --
 * Eric --
