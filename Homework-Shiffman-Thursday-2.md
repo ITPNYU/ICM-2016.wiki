@@ -57,7 +57,7 @@ Note that half of you will present this week, the other half next. You should co
   * Jade --
   * Eric --
 * Non-presenters
-  * Jenny -- [Lucky Loans 4 U](http://alpha.editor.p5js.org/projects/BJOfp9j1l), [blog post] ()
+  * Jenny -- [Lucky Loans 4 U](http://alpha.editor.p5js.org/projects/BJOfp9j1l), [blog post] (http://jlimetc.tumblr.com/post/152251274602/lucky-loans-4-u)
   * Or --
   * Ishaan --
   * Hayley --
