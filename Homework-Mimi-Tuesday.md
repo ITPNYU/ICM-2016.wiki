@@ -62,6 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan Chen -- [W8_ISS](https://alpha.editor.p5js.org/projects/r1pA2u2Jx)
    * Nouf Aljowaysir -- [Twit Twit Trump] (http://www.noufaljo.com/?p=81) -- local server thus no p5 web editor sketch
    * Dong Chan Kim -- [Week8 - population data](http://alpha.editor.p5js.org/projects/r1VXvS2yg) - I couldn't solve the problem.
+   * Yuqiao -- [weather harmonograph](https://alpha.editor.p5js.org/projects/SkfISJp1g),still has bug..
 
 ## Week 7
 1. TEST YOURSELF
