@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tiri Kananuruk [ICM W8 : Dear Mimi](http://xxx.tiri.xxx/icm-w8/) , [Bird data](http://alpha.editor.p5js.org/projects/SyvuJQnke)
    * Yihan Chen -- [W8_ISS](https://alpha.editor.p5js.org/projects/r1pA2u2Jx)
    * Nouf Aljowaysir -- [Twit Twit Trump] (http://www.noufaljo.com/?p=81) -- local server thus no p5 web editor sketch
-   * Dong Chan Kim -- [Week8 - population data](http://alpha.editor.p5js.org/projects/r1VXvS2yg) - I couldn't solve the problem.
+   * Dong Chan Kim -- [week8 - life expectancy](http://alpha.editor.p5js.org/projects/S1I7WJa1e)
    * Yuqiao -- [weather harmonograph](https://alpha.editor.p5js.org/projects/SkfISJp1g),still has bug..
 
 ## Week 7
