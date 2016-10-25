@@ -58,6 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [WEATHER SHAPES](http://alpha.editor.p5js.org/projects/By9Kr7hJe)
    * Luqian Chen [Week7](http://alpha.editor.p5js.org/projects/SkfuowhJx) 
    * Younho Lee [Week7](http://alpha.editor.p5js.org/projects/HJSmvNhye) 
+   * Tiri Kananuruk [ICM W8 : Dear Mimi](http://xxx.tiri.xxx/icm-w8/) , [Bird data](http://alpha.editor.p5js.org/projects/SyvuJQnke)
 
 ## Week 7
 1. TEST YOURSELF
