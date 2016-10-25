@@ -60,6 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Younho Lee [Week7](http://alpha.editor.p5js.org/projects/HJSmvNhye) 
    * Tiri Kananuruk [ICM W8 : Dear Mimi](http://xxx.tiri.xxx/icm-w8/) , [Bird data](http://alpha.editor.p5js.org/projects/SyvuJQnke)
    * Yihan Chen -- [W8_ISS](https://alpha.editor.p5js.org/projects/r1pA2u2Jx)
+   * Nouf Aljowaysir -- [Twit Twit Trump] (http://www.noufaljo.com/?p=81) -- local server thus no p5 web editor sketch
 
 ## Week 7
 1. TEST YOURSELF
