@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nouf Aljowaysir -- [Twit Twit Trump] (http://www.noufaljo.com/?p=81) -- local server thus no p5 web editor sketch
    * Dong Chan Kim -- [week8 - life expectancy](http://alpha.editor.p5js.org/projects/S1I7WJa1e)
    * Yuqiao -- [weather harmonograph](https://alpha.editor.p5js.org/projects/SkfISJp1g),still has bug..
-   * Alex Zimmer -- [gun api comparison] (http://alpha.editor.p5js.org/projects/rkoSN_h1x)
+   * Alex Zimmer -- [gun api comparison] (http://alpha.editor.p5js.org/projects/BkKCzxa1g)
 
 ## Week 7
 1. TEST YOURSELF
