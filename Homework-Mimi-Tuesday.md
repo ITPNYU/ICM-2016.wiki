@@ -68,7 +68,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Paula Leonvendagar [Starting to work with dream data] link to blog: 
 http://www.paulaleonvendagar.com/2016/10/25/starting-to-work-with-dreams-data/. The sketch is in P5 (download 
 vertion) link: http://alpha.editor.p5js.org/projects/Hyi1oep1g (I couldn´t upload to the P5j5 alpha editor).
-    * Sean Kim -- [Week 8 - http://alpha.editor.p5js.org/projects/ByWGBWTJx ]
+    * Sean Kim -- [Week 8 - http://alpha.editor.p5js.org/projects/BJRUHbakg ]
 
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/12CfWe5ukLe4rtzl0kODFsNekhNliwVIiEQCoMp6IQ6Y/edit?usp=sharing)
