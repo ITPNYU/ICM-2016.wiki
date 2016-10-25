@@ -15,6 +15,13 @@
    - [Touch Event Listeners](http://p5js.org/reference/#group-Events)
 4. Examples
    - In Class:
+      * [Menu JSON](http://alpha.editor.p5js.org/projects/r15kGDn0)
+      * [NYT Trump Example](http://alpha.editor.p5js.org/projects/SyvFexNJx)
+      * [Bouncing Ball with Sound Effects](http://alpha.editor.p5js.org/projects/BkTEkyd1g)
+      * [Pointillist Totoro](http://alpha.editor.p5js.org/projects/r1FIO-3kg)
+      * [Face-tracking Library](https://github.com/auduno/clmtrackr)
+         * [How Face-Fitting is Done](https://www.auduno.com/2014/01/05/fitting-faces/)
+         * [Statistical Techniques - PCA](http://setosa.io/ev/principal-component-analysis/)
    - [Mobile Examples](https://github.com/ITPNYU/ICM-2015/tree/master/10_mobile)
    - [Mobile Examples from Jiashan](https://github.com/OhJia/p5MobileWebExamples)
 
