@@ -8,22 +8,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 9
 1. SIGN-UP TO PRESENT NEXT WEEK
    - Data
-      1 Name
-      2 Name
-      3 Name
-      4 Name
-      5 Name
-      6 Name
-      7 Name
+      1. Name
+      2. Name
+      3. Name
+      4. Name
+      5. Name
+      6. Name
+      7. Name
 
    - Sound/Image/Video
-      1 Name
-      2 Name
-      3 Name
-      4 Name
-      5 Name
-      6 Name
-      7 Name
+      1. Name
+      2. Name
+      3. Name
+      4. Name
+      5. Name
+      6. Name
+      7. Name
 
 
 2. DO: 
