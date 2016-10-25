@@ -65,7 +65,11 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yuqiao -- [weather harmonograph](https://alpha.editor.p5js.org/projects/SkfISJp1g),still has bug..
    * Alex Zimmer -- [gun api comparison] (http://alpha.editor.p5js.org/projects/BkKCzxa1g)
    * Chloe Gao -- [week 8 - NY Times Special Edition] (http://itp.cgao.me/itp/icm/2016/10/24/ICM-week8.html)
-   * Paula Leonvendagar [Starting to work with dream data] link to blog: http://www.paulaleonvendagar.com/2016/10/25/starting-to-work-with-dreams-data/. The sketch is in P5 (download vertion) link: http://alpha.editor.p5js.org/projects/Hyi1oep1g (I couldn´t upload to the P5j5 alpha editor).
+   * Paula Leonvendagar [Starting to work with dream data] link to blog: 
+http://www.paulaleonvendagar.com/2016/10/25/starting-to-work-with-dreams-data/. The sketch is in P5 (download 
+vertion) link: http://alpha.editor.p5js.org/projects/Hyi1oep1g (I couldn´t upload to the P5j5 alpha editor).
+* Sean Kim -- [Week 8 -http://alpha.editor.p5js.org/projects/HJSmvNhye] 
+
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/12CfWe5ukLe4rtzl0kODFsNekhNliwVIiEQCoMp6IQ6Y/edit?usp=sharing)
 
@@ -120,7 +124,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ziyu -- [Blog redesigned with P5](http://alpha.editor.p5js.org/full/Hy5wulXJe)
    * Sean Kim -- [In progress]http://www.theseankim.com/2016/10/18/icm-week7-hw/
    * Alex Zimmer -- [bouncing poem](http://alpha.editor.p5js.org/projects/SkXcFTX1e)
-
+  
 
 ## Week 5
 1. TEST YOURSELF
