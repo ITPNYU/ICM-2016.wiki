@@ -53,10 +53,10 @@ Note that half of you will present this week, the other half next. You should co
   * Jesal
   * Danni
   * Swapna
-  * Akmyrat
   * Jaycee
   * Marco
 * Non-presenters
+  * Akmyrat
   * Nitish
   * Scott
   * Pan Pan
