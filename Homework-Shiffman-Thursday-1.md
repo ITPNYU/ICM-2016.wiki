@@ -52,7 +52,7 @@ Note that half of you will present this week, the other half next. You should co
   * rushali
   - teresa 
   * miao 
-  - cris
+  - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/)[Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
   * diana
   - stephanie 
