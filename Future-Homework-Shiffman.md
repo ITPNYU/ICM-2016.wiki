@@ -1,41 +1,29 @@
 # Week 8
 
-Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  All students should complete the assignments for this week and next but only 1/2 will present each week.
+Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
 
-1. Create a sketch that uses an external data source.  Plan to present in class using the classroom computer or your own laptop if you prefer.  Here are some ideas:
-  - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
-  - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
-  - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
-  - Gather data from a google spreadsheet and use in a sketch.
-  - **[Here's a list of other data sources](Data-Sources)** you might investigate and try.
+1. Create a sketch that uses external media (sound or video).  Some ideas are:
+    - Make something responsive to microphone input.
+    - Create a "photobooth" with augmented snapshots from a camera. 
+    - Create a "painting" system that colors pixels according to camera input or a video. 
 
-2. Create a blog post documenting your work and process. Include links to other projects that serve as references and inspiration for your work.
+2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
-3. READ AND WATCH (whatever is helpful to you):
-  - [Videos about Data and APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
-  - [Videos about word counting and text analysis](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bZQkJcGM5S9fn9R9Yyd8iZ) - videos are from the A to Z class and include some materials out of scope of our class.
-  - Getting Started with p5.js - chapter 12
-  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
-  - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
-  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
-  - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+3. READ AND WATCH (optional):
+  - Chapter 7 in Getting Started with p5.js.
+  - [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+  - [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+  - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+  - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
 
 #### Examples
-* [JSON Basics](https://alpha.editor.p5js.org/projects/B1INxoB1x)
-* [More JSON](http://alpha.editor.p5js.org/projects/SkubbjHyg)
-* [Weather Data](http://alpha.editor.p5js.org/projects/SJeFZjBkx)
-* [Giphy API](http://alpha.editor.p5js.org/projects/HymZGjrye)
-* [Wordnik API](http://alpha.editor.p5js.org/projects/rkJCfiSJx)
-* [NYTimes](http://alpha.editor.p5js.org/projects/S1GLXjH1l)
-* [ITP Project Finder API](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
-* [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
-* [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
+  - ___
 
 #### Questions ([example questions](Example-Questions))
 * questions
 
 ### Add Link Your Homework
-Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+Note that those of you who did not present last week will present this week as indicated below.
 * Presenters
   * name1
   * name2
