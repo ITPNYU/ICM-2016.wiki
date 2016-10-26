@@ -24,11 +24,17 @@ Here's another mini trial run for a final project. Just like last week, all stud
   - [Slitscan](https://alpha.editor.p5js.org/projects/rJjgsFAJg)
   - [Brightness mirror](https://alpha.editor.p5js.org/projects/Sk76wtCke)
   - [Checkbox mirror](https://alpha.editor.p5js.org/projects/BJ0SYt01g)
+  - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
+  - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
 * Sound
   - [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
   - [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
+  - [major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
   - [mic input](https://alpha.editor.p5js.org/projects/Hy5Ob90Jl)
   - [FFT Spectrum](https://alpha.editor.p5js.org/projects/ryDPG9Ayl)
+  - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
+  - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
+
 
 
 #### Questions ([example questions](Example-Questions))
