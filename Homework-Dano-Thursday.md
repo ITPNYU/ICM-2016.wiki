@@ -55,7 +55,7 @@ Note that half of you will present this week, the other half next. You should co
    - Kar Rosen
    - Chetan Hasabnis  
    - Daniella Garcia
-   - Dror Ayalon
+   - Dror Ayalon: [The ITP Hall of Fame](http://projects.drorayalon.com/itp_hall_of_fame/) + [Post -- coming soon]()
    - Elizabeth White 
    - Jina Jung
    - Jixuan Sun 
