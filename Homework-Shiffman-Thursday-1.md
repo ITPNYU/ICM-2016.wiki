@@ -44,7 +44,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx) 
 
 #### Questions ([example questions](Example-Questions))
-* questions
+* "don't make functions within a loop"  (youtube channel 6.4 did so)
 
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
