@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       7. Name
 
    - Sound/Image/Video
-      1. Name
+      1. Tiri
       2. Name
       3. Name
       4. Name
