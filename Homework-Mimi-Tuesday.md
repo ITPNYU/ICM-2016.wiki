@@ -7,6 +7,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 9
 1. SIGN-UP TO PRESENT NEXT WEEK
+   * Title for your Piece: News Impressions
+   * 1-sentence Description: An impressionistic, scrambled visualization of the news.
+   * Context: Screensaver or digital wall art.
+   * How does it work: Pull articles from the NYT. Chop up the sentences into words. Scramble the words. Randomly insert graffiti words. Visualize words one at a time on the screen. 
+
    - Data
       1. Name
       2. Name
