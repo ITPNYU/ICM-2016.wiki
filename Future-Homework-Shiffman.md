@@ -36,9 +36,3 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
-* Presenters
-  * name1
-  * name2
-* Non-presenters
-  * name1
-  * name2
