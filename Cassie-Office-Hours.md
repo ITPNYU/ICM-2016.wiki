@@ -8,6 +8,5 @@ add your name below
 * 12:30 PM - 1:00 PM: Zhuoxi Song
 * 1:30 PM - 2:00 PM:
 * 2:00 PM - 2:30 PM:
-* 2:30 PM - 3:00 PM:
 * 4:00 PM - 4:30 PM:
 * 4:30 PM - 5:00 PM:
