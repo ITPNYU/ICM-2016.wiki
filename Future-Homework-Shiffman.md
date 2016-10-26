@@ -17,7 +17,11 @@ Here's another mini trial run for a final project. Just like last week, all stud
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
 
 #### Examples
-  - ___
+  - [Basic Video Capture](https://alpha.editor.p5js.org/projects/SyOh8YAye)
+  - [Photobooth](https://alpha.editor.p5js.org/projects/rytSuKAke)
+  - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
+  - [Brightness mirror](https://alpha.editor.p5js.org/projects/Sk76wtCke)
+  - [Checkbox mirror](https://alpha.editor.p5js.org/projects/BJ0SYt01g)
 
 #### Questions ([example questions](Example-Questions))
 * questions
