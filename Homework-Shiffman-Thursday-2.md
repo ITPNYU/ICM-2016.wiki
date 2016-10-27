@@ -50,7 +50,7 @@ Note that half of you will present this week, the other half next. You should co
 * Presenters
   * Katie
   * Yun 
-  * Mint -- [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
+  * Mint -- [Code](https://github.com/woraya/ICM-Week7-API/tree/master/ICM_API), [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
   * Roxanne          
   * Patrick 
   * Ji Young
