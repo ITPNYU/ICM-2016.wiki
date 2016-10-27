@@ -641,3 +641,4 @@ Add links to your homework (blog post and sketch) here.
 * Bryan Hsu - [ITPness (NSFWish)](https://alpha.editor.p5js.org/projects/r1S6AF0ye), [Blog Post](http://www.bryanhsu.com/blog/2016/10/26/intro-to-comp-media-itpness)
 * Jeff Park - [Wells Fargo Complaints 2013-2016] (https://alpha.editor.p5js.org/projects/SJ7X5xyeg)
 * Laura Kerry - [Guardian API: News Prevalence] (https://alpha.editor.p5js.org/projects/B1AESnAye)
+* Anne-Michelle Gallero - [Blog Post] (http://www.a-m-gallero.com/2016/10/27/icm-week-7-api-and-json/)
