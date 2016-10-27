@@ -472,6 +472,7 @@ Look here for potential data sets:
 * Carlie - how to get the i value in a loop if a element is clicked and use it to control another array?
 * Carlie - The OpenWeatherMap json is not working ... And can we use variable to complete the json link?
 * Nate - I want to take data from a particular block of JSON from a larger file and create a histogram of it without needing to separately call each block of the chart. Would this be done with a for loop that ends when the program runs through **only** the block I want to use?  
+* Dols - How do we push values into an array?
 
 ### Homework links
 
