@@ -481,3 +481,69 @@ Add links to your homework (blog post and sketch) here.
 * Chester Dols -- [baby](https://alpha.editor.p5js.org/projects/HyzFG-1ee)
 * Dani Kim --- [Blegh] (https://alpha.editor.p5js.org/projects/ByeKkgyel)
 * Yuhan--- [GifSeeker] (https://alpha.editor.p5js.org/projects/ry82YnJxl)
+
+## Week 9
+
+### Review
+
+Allison's notes:
+
+* [Media: Images and sound](http://creative-coding.decontextualize.com/media/)
+* [Working with video](http://creative-coding.decontextualize.com/video/)
+
+See also:
+
+* Chapter 7 in Getting Started with p5.js.
+* [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+* [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+* [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+* [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+
+As always, all in-class examples can be browsed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
+Media used in class:
+
+* ["I was wrong"](http://creative-coding.decontextualize.com/sketches/iwaswrong.mp4)
+* Kitty: [JPEG version](http://creative-coding.decontextualize.com/sketches/kitty.jpg) and [PNG version](http://creative-coding.decontextualize.com/sketches/kitty_transparent.png) ([original, used under creative commons license](https://www.flickr.com/photos/makoto-suzuki/8750156403))
+* [Filet-O-Fish](https://commons.wikimedia.org/wiki/File:Filet-O-Fish_transparent.png)
+* [Meow](http://creative-coding.decontextualize.com/sketches/meow.mp3) ([source](https://freesound.org/people/Yoyodaman234/sounds/156643/))
+* [Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+
+### Assignment
+
+Create a sketch that uses external media. Once you've mastered the basics by
+making prototype sketches that play sounds, draw images to the screen, scrub
+video, etc., think a bit more deeply about how the *data* in the media can be
+used, beyond its most evident affordances. Interpret the media accordingly.
+BONUS: *Don't* make a video mirror or a sound board.
+
+Examples:
+
+* [Slitscan](https://alpha.editor.p5js.org/projects/rJjgsFAJg)
+* [Checkbox mirror](https://alpha.editor.p5js.org/projects/BJ0SYt01g)
+* [Sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
+* [Major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
+* [Mic input](https://alpha.editor.p5js.org/projects/Hy5Ob90Jl)
+* [FFT Spectrum](https://alpha.editor.p5js.org/projects/ryDPG9Ayl)
+
+Further reading:
+
+* [Learning Processing video tutorials](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
+* [Learning Processing sound tutorials](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
+
+Inspiration
+
+* [Camille Utterback](http://camilleutterback.com/category/projects/)
+* [Mileece](https://vimeo.com/mileece)
+* [Golan Levin](http://www.flong.com/projects/)
+* [Zach Lieberman](http://thesystemis.com/projects/)
+* [Danny Rozin](http://www.smoothware.com/danny/)
+* [Nam June Paik](https://www.youtube.com/results?search_query=nam+june+paik)
+
+### Questions
+
+Add your questions here.
+
+### Homework links
+
+Add links to your homework (blog post and sketch) here.
