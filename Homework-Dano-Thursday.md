@@ -65,7 +65,7 @@ Note that half of you will present this week, the other half next. You should co
    - Jingru Yin 
    - Kenzo Nakamura [Sketch](https://alpha.editor.p5js.org/projects/SkUjin0ke)[BLOG POST](http://www.mxkznk.com/2016/10/27/working-with-apis/)
    - Oriana Neidecker 
-   - Roi Lev 
+   - Roi Lev [Work in progress!](http://alpha.editor.p5js.org/projects/Hkol8YJll)
    - Vesna Djokic 
    - Shelley Hu" 
    - Zhuoxi Song 
