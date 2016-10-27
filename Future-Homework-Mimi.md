@@ -10,6 +10,7 @@
    * Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
    * Device Shaken: [Code](http://alpha.editor.p5js.org/projects/rkmqU2Jee) | [Mobile](http://alpha.editor.p5js.org/embed/rkmqU2Jee)
    * Mouse or Touch: [Code](http://alpha.editor.p5js.org/projects/HyXTInkex) | [Mobile](http://alpha.editor.p5js.org/embed/HyXTInkex)
+   * Deviced Moved, Gravity: [Code](http://alpha.editor.p5js.org/projects/ByDPwh1gl) | [Mobile](http://alpha.editor.p5js.org/embed/ByDPwh1gl)
 
 #### Questions ([example questions](Example-Questions))
 
