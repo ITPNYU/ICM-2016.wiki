@@ -54,7 +54,7 @@ Note that half of you will present this week, the other half next. You should co
   * Danni [rain play] (http://alpha.editor.p5js.org/projects/HJIx6OAkg)
   * Swapna [wind,temp,humidity](http://alpha.editor.p5js.org/projects/ryuAfoR1e)
   * Jaycee
-  * Marco
+  * Marco [dog identifier] (https://alpha.editor.p5js.org/projects/ByiPMkJxg)
 * Non-presenters
   * Akmyrat
   * Nitish
