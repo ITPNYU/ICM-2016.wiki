@@ -49,7 +49,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
   * Katie -- [Code] (http://alpha.editor.p5js.org/projects/SJEQiJ1xe), [The JSON Will Come Out Tomorrow] (http://www.katattakacs.com/itp/2016/10/27/the-json-will-come-out-tomorrow/)
-  * Yun -- [the Star Words Poem] (https://alpha.editor.p5js.org/projects/HyAm5CAJg), [Blog] (http://www.seetheunseen.xyz/2016/10/26/icm-w8_star-words-1st-data-visualization/)
+  * Yun -- [the Star Words Poem] (https://alpha.editor.p5js.org/projects/HyAm5CAJg), [Blog Post] (http://www.seetheunseen.xyz/2016/10/26/icm-w8_star-words-1st-data-visualization/)
   * Mint -- [Code](https://github.com/woraya/ICM-Week7-API/tree/master/ICM_API), [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
   * Roxanne          
   * Patrick 
