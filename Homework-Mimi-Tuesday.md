@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       3. Brandon
       4. Luqian
       5. Dong Chan Kim
-      6. Name
+      6. Sean Kim
       7. Name
    - SAMPLE Presentation
       * Title for your Piece: News Impressions
