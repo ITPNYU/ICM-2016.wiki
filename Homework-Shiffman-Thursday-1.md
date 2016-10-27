@@ -59,7 +59,7 @@ Note that half of you will present this week, the other half next. You should co
   - yeseul 
 * Non-presenters
   * melissa
-  - yuan [Code-can't get data from csv file](https://alpha.editor.p5js.org/projects/BkzV0IH0)
+  - yuan [Code-can't get data from CSV file](https://alpha.editor.p5js.org/projects/BkzV0IH0)
   - ariana - http://www.arianavassilopoulou.com/2016/10/27/api-giphy/
   - tong
   - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
