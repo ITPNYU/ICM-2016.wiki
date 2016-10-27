@@ -629,8 +629,10 @@ Look here for potential data sets:
 
 Add your questions here.
 
+The specific scenario might be a little too complicated to explain. But I found myself making an API call using a callback, but wanting to halt the progress of the program until the call was completed and resources loaded. Example being making multiple requests that search for images, but wanting to make sure the first image fully loads and displays before the second image does. I wasn't sure the best way to organize this. -Dominic
+
 ### Homework links
 
 
 Add links to your homework (blog post and sketch) here.
-* Dominic Barrett - [NY Time GIF Headlines](https://alpha.editor.p5js.org/projects/rykND901x),[Blog Post](http://www.dominicbarrett.com/itpblog/?p=159)
+* Dominic Barrett - [NY Time GIF Headlines](https://alpha.editor.p5js.org/projects/rykND901x), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=159)
