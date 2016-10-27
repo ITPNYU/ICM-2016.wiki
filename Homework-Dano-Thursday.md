@@ -495,6 +495,9 @@ function draw() {
 
 # Week 9
 
+  -  Editing your p5.js outside of the web editor.  Use the menu "Download" to bring all the files down to your machine.  Unzip that and open it in a text editor for instance, [Atom](https://atom.io/)  To show your sketch in a web page you could just do File>Open File in your browser and point to your index.hml file.  To make everything easier especially serving up images you might installing atom-live-server (Atom>Preferences>Settings>Install>(type atom-live-server) and then use it by going under menu Packages>Live Server and pick a port.  That creates a new web page where everything automatically shows up.  [Brackets.io] (http://brackets.io/)  and [Sublime](https://www.sublimetext.com/) are also very popular text editors.  Here are two videos on the subject. https://www.youtube.com/watch?v=UCHzlUiDD10
+https://www.youtube.com/watch?v=d3OcFexe9Ik
+
 Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
 
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
