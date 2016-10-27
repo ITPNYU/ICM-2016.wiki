@@ -53,7 +53,7 @@ Note that half of you will present this week, the other half next. You should co
   * Mint -- [Code](https://github.com/woraya/ICM-Week7-API/tree/master/ICM_API), [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
   * Roxanne          
   * Patrick 
-  * Ji Young
+  * Ji Young -- [Data Visualization-Foursquare] (http://alpha.editor.p5js.org/projects/ry8SohRyg)
   * Jade -- [Code](https://alpha.editor.p5js.org/projects/SyC544Jex)
   * Eric --[Weather Space](http://alpha.editor.p5js.org/projects/rJlyrii1l), [Blog Post](http://www.wenqili.com/blog/2016/10/27/icm-week-8-weather-space/)
 * Non-presenters
