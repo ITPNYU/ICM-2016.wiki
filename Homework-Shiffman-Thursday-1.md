@@ -54,7 +54,7 @@ Note that half of you will present this week, the other half next. You should co
   * miao 
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
-  * diana[Blog](http://kyungana.com/2016/10/27/week8_weather-data/), [Code](https://alpha.editor.p5js.org/projects/S1BNnpAye)
+  * diana [Blog](http://kyungana.com/2016/10/27/week8_weather-data/), [Code](https://alpha.editor.p5js.org/projects/S1BNnpAye)
   - amanda 
   - yeseul 
 * Non-presenters
