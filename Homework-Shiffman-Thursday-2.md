@@ -60,7 +60,7 @@ Note that half of you will present this week, the other half next. You should co
   * Jenny -- [Lucky Loans 4 U](http://alpha.editor.p5js.org/projects/BJOfp9j1l), [blog post] (http://jlimetc.tumblr.com/post/152251274602/lucky-loans-4-u)
   * Or --
   * Ishaan -- [Current Cloud Coverage] (http://alpha.editor.p5js.org/projects/Hy-AQcAJg)
-  * Hayley --[TodayThanYesterday] (http://alpha.editor.p5js.org/projects/SJ08IAklx)
+  * Hayley --[TodayThanYesterday] (http://alpha.editor.p5js.org/projects/SJ08IAklx), [Blog](http://www.hhayley.com/2016/10/24/icm-weather-api-today-than-yesterday/)
   * Alexia -- 
   * Dorothy -- [population visualisation] (http://alpha.editor.p5js.org/projects/BkIvRTyle)
   * Grant --
