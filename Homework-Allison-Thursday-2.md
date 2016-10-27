@@ -401,6 +401,7 @@ To read:
 * Carlie - How can we select with attributes like "name", "alt"?
 * Dols- How do we customize buttons, sliders, fill box etc.?
 * David-  I would like to control the background with a slider? Also I have the same question as Chester.
+* Nate - how do we center buttons in CSS? Just with "style"?
 (
 ### Homework links
 
@@ -470,6 +471,7 @@ Look here for potential data sets:
 * Carlie - More explanation about using XML?
 * Carlie - how to get the i value in a loop if a element is clicked and use it to control another array?
 * Carlie - The OpenWeatherMap json is not working ... And can we use variable to complete the json link?
+* Nate - I want to take data from a particular block of JSON and create a histogram of it without needing to separately call each block of the chart. Would this be done with a for loop that ends when the program runs through **only** the block I want to use?  
 
 ### Homework links
 
