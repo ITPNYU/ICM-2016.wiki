@@ -266,7 +266,7 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 
 
 ### Links
-
+## Week 5
 Link to your homework assignments here.
 * Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
@@ -275,7 +275,7 @@ Link to your homework assignments here.
 * Dols -- [Blog] (http://www.chesterdols.com/2016/10/10/harmonograph-elliptical-geometry/), [Harmonograph] (https://alpha.editor.p5js.org/projects/rJiVSKu0)
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
 * Dimos -- [Mastermind Game] (https://alpha.editor.p5js.org/projects/r1BlT161e)
-## Week 5
+
 
 ### Review
 
