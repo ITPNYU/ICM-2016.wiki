@@ -51,7 +51,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
   * rushali
-  - teresa [Blog]() - [Code](http://alpha.editor.p5js.org/projects/SkXAr20Jx),how to modify the condition of checking rain?  
+  - teresa [Blog](http://www.tianrandesign.com/2016/10/27/icm-week8-weather-of-next-16-days/) - [Code](http://alpha.editor.p5js.org/projects/SkXAr20Jx),how to modify the condition of checking rain?  
   * miao 
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
