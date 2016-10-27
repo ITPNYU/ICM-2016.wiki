@@ -1,12 +1,12 @@
 ## Week 10
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
-   * Collect inspirations: Quotes, photographs, products, projects, people, music, political events, social ills.
-   * Collect source material: Drawings, Images, Videos, Sounds, Text
-   * Collect code: Your own sketches. Other people's sketches.
-   * Ideas for title?
-   * Ideas for 1-sentence description?
-   * Context? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
-   * Questions for your classmates.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
 2. Examples
    * Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
