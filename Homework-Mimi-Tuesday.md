@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       4. Luqian
       5. Dong Chan Kim
       6. Sean Kim
-      7. Name
+      7. Samantha Schulman
    - SAMPLE Presentation
       * Title for your Piece: News Impressions
       * 1-sentence Description: An impressionistic, scrambled visualization of the news.
