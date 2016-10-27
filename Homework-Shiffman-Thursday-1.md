@@ -66,7 +66,7 @@ Note that half of you will present this week, the other half next. You should co
   - ariana - http://www.arianavassilopoulou.com/2016/10/27/api-giphy/
   - tong
   - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
-  - lin
+  - lin - [sketch](http://alpha.editor.p5js.org/embed/BynpgQ1ee),[blog](http://www.linyang.info/2016/10/27/icm-week-8/)
   - yeseul 
   - shivanku 
   - stephanie [Code](https://alpha.editor.p5js.org/projects/By_4D8I1e)
