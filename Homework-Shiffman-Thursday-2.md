@@ -61,7 +61,7 @@ Note that half of you will present this week, the other half next. You should co
   * Or --
   * Ishaan -- [Current Cloud Coverage] (http://alpha.editor.p5js.org/projects/Hy-AQcAJg)
   * Hayley --[TodayThanYesterday] (http://alpha.editor.p5js.org/projects/SJ08IAklx), [Blog](http://www.hhayley.com/2016/10/24/icm-weather-api-today-than-yesterday/)
-  * Alexia -- http://www.alexiak.com/2016/10/27/world-map-itp/
+  * Alexia -- *Used offline editor [Blog] (http://www.alexiak.com/2016/10/27/world-map-itp/)
   * Dorothy -- [population visualisation] (http://alpha.editor.p5js.org/projects/BkIvRTyle)
   * Grant --
   * Yanlin -- 
