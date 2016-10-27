@@ -60,7 +60,7 @@ Note that half of you will present this week, the other half next. You should co
   * Jenny -- [Lucky Loans 4 U](http://alpha.editor.p5js.org/projects/BJOfp9j1l), [blog post] (http://jlimetc.tumblr.com/post/152251274602/lucky-loans-4-u)
   * Or --
   * Ishaan -- [Current Cloud Coverage] (http://alpha.editor.p5js.org/projects/Hy-AQcAJg)
-  * Hayley --
+  * Hayley --[TodayThanYesterday] (https://gist.github.com/hhayley/ef1fdd216fcef7abc0ccf2494c665a8e) -cannot play p5web editor. (Can play locally)
   * Alexia -- 
   * Dorothy --
   * Grant --
