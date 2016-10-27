@@ -55,7 +55,7 @@ Note that half of you will present this week, the other half next. You should co
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
   * diana
-  - stephanie 
+  - stephanie [Code](https://alpha.editor.p5js.org/projects/By_4D8I1e)
   - amanda 
   - yeseul 
 * Non-presenters
