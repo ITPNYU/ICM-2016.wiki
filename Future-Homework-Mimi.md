@@ -15,10 +15,12 @@
    * Device Shaken, Balls: [Code](http://alpha.editor.p5js.org/projects/HJgZKnkxe) | [Mobile](http://alpha.editor.p5js.org/embed/HJgZKnkxe)
    * Geolocation: [Code](http://alpha.editor.p5js.org/projects/SJ4Lth1xe) | [Mobile](http://alpha.editor.p5js.org/embed/SJ4Lth1xe)
    * Track Geolocation: [Code](http://alpha.editor.p5js.org/projects/HkZTtnJxg) | [Mobile](http://alpha.editor.p5js.org/embed/HkZTtnJxg)
-3. Remote Debugging Resources:
+3. Debugging Resources:
+   * [Simulate Devices in Safari](http://osxdaily.com/2011/11/03/enable-the-develop-menu-in-safari/)
+   * [Simulate Devices in Chrome](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
    * [jsconsole](https://jsconsole.com/)
    * [Android](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/?hl=en)
-   * [iOS](http://moduscreate.com/enable-remote-web-inspector-in-ios-6/)
+   *[iOS(https://developer.apple.com/library/content/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
 
 #### Questions ([example questions](Example-Questions))
 
