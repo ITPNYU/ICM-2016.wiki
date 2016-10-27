@@ -15,6 +15,10 @@
    * Device Shaken, Balls: [Code](http://alpha.editor.p5js.org/projects/HJgZKnkxe) | [Mobile](http://alpha.editor.p5js.org/embed/HJgZKnkxe)
    * Geolocation: [Code](http://alpha.editor.p5js.org/projects/SJ4Lth1xe) | [Mobile](http://alpha.editor.p5js.org/embed/SJ4Lth1xe)
    * Track Geolocation: [Code](http://alpha.editor.p5js.org/projects/HkZTtnJxg) | [Mobile](http://alpha.editor.p5js.org/embed/HkZTtnJxg)
+3. Remote Debugging Resources:
+   * [jsconsole](https://jsconsole.com/)
+   * [Android](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/?hl=en)
+   * [iOS](http://moduscreate.com/enable-remote-web-inspector-in-ios-6/)
 
 #### Questions ([example questions](Example-Questions))
 
