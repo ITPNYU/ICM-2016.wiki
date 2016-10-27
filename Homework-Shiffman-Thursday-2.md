@@ -51,7 +51,7 @@ Note that half of you will present this week, the other half next. You should co
   * Katie -- [Code] (http://alpha.editor.p5js.org/projects/SJEQiJ1xe), [The JSON Will Come Out Tomorrow] (http://www.katattakacs.com/itp/2016/10/27/the-json-will-come-out-tomorrow/)
   * Yun -- [the Star Words Poem] (https://alpha.editor.p5js.org/projects/HyAm5CAJg), [Blog Post] (http://www.seetheunseen.xyz/2016/10/26/icm-w8_star-words-1st-data-visualization/)
   * Mint -- [Code](https://github.com/woraya/ICM-Week7-API/tree/master/ICM_API), [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
-  * Roxanne          
+  * Roxanne -- [code](https://alpha.editor.p5js.org/full/rJrH7f1xg), [Blog Post](https://roxannekimblog.wordpress.com/category/icm/)          
   * Patrick 
   * Ji Young -- [Data Visualization-Foursquare] (http://alpha.editor.p5js.org/projects/ry8SohRyg)
   * Jade -- [Code](https://alpha.editor.p5js.org/projects/SyC544Jex)
