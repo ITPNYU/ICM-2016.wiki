@@ -61,7 +61,7 @@ Note that half of you will present this week, the other half next. You should co
 * Non-presenters
   * melissa
   - yuan
-  - ariana
+  - ariana - http://www.arianavassilopoulou.com/2016/10/27/api-giphy/
   - tong
   - annie 
   - lin
