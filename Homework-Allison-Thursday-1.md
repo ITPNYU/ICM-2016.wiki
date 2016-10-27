@@ -633,3 +633,4 @@ Add your questions here.
 
 
 Add links to your homework (blog post and sketch) here.
+* Dominic Barrett - [NY Time GIF Headlines](https://alpha.editor.p5js.org/projects/rykND901x),[Blog Post](http://www.dominicbarrett.com/itpblog/?p=159)
