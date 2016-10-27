@@ -53,7 +53,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.  
 * Presenters
    - Kar Rosen
-   - Chetan Hasabnis  
+   - Chetan Hasabnis: [Google maps api](http://alpha.editor.p5js.org/projects/SywUwiskg) 
    - Daniella Garcia
    - Dror Ayalon: [The ITP Hall of Fame](http://projects.drorayalon.com/itp_hall_of_fame/) + [Post](http://www.itp.drorayalon.com/2016/10/27/the-itp-github-hall-of-fame/)
    - Elizabeth White 
