@@ -62,7 +62,7 @@ Note that half of you will present this week, the other half next. You should co
   - yuan
   - ariana - http://www.arianavassilopoulou.com/2016/10/27/api-giphy/
   - tong
-  - annie 
+  - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
   - lin
   - ellen
   - shivanku 
