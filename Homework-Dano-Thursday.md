@@ -61,7 +61,7 @@ Note that half of you will present this week, the other half next. You should co
    - Jixuan Sun 
    - Sharif Al-hadidi 
 * Non-presenters
-   - Alex Fast 
+   - Alex Fast [BABIP Comparions] (https://alpha.editor.p5js.org/full/rySwWe21g) [and Blog Post] (http://www.alexfast.net/2016/10/27/babip-comparisons/)
    - Jingru Yin 
    - Kenzo Nakamura 
    - Oriana Neidecker 
