@@ -59,7 +59,7 @@ Note that half of you will present this week, the other half next. You should co
    - Elizabeth White [Weather Poetry](http://elizabethwhiteitp.com/icm/weatherapi/)
    - Jina Jung [Cooper Hewitt museum exhibitions](https://alpha.editor.p5js.org/projects/SJIxpDkgl) +[blog](http://www.jinajungitp.com/category/com/)
    - Jixuan Sun 
-   - Sharif Al-hadidi 
+   - Sharif Al-hadidi [Roommate Sanity Update](http://sharifhadidi.tumblr.com/post/152381656673/roommate-sanity)
 * Non-presenters
    - Alex Fast [BABIP Comparions] (https://alpha.editor.p5js.org/full/rySwWe21g) and [Blog Post] (http://www.alexfast.net/2016/10/27/babip-comparisons/)
    - Jingru Yin 
