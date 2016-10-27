@@ -62,7 +62,7 @@ Note that half of you will present this week, the other half next. You should co
 
 * Non-presenters
   * melissa
-  - yuan [Code](https://alpha.editor.p5js.org/projects/BkzV0IH0),Can't get data from CSV file.
+  - yuan [Code](https://alpha.editor.p5js.org/projects/BkzV0IH0), Can't get data from CSV file.
   - ariana - http://www.arianavassilopoulou.com/2016/10/27/api-giphy/
   - tong -[test](http://www.xitongxu.com/2016/10/27/test-for-json-data/)
   - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
