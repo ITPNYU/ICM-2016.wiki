@@ -49,7 +49,7 @@ All students should complete the assignments for this week and next but only 1/2
 Note that half of you will present this week, the other half next. You should complete both assignments, however. Feel free to switch with each other if you would like to switch.
 * Presenters
   * Regina
-  * Ari
+  * Ari [Weather Color Map] (http://alpha.editor.p5js.org/projects/Ska-Qf1ll)
   * Jesal
   * Danni
   * Swapna
