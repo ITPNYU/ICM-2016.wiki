@@ -467,7 +467,9 @@ Look here for potential data sets:
 
 ### Questions
 
-Add your questions here.
+* Carlie - More explanation about using XML?
+* Carlie - how to get the i value in a loop if a element is clicked and use it to control another array?
+* Carlie - The OpenWeatherMap json is not working ... And can we use variable to complete the json link?
 
 ### Homework links
 
