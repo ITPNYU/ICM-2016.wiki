@@ -54,9 +54,10 @@ Note that half of you will present this week, the other half next. You should co
   * miao 
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
+  - ellen
   * diana [Blog](http://kyungana.com/2016/10/27/week8_weather-data/), [Code](https://alpha.editor.p5js.org/projects/S1BNnpAye)
   - amanda [Blog](http://www.amandamj-lee.com/2016/10/27/api/), [Code](http://alpha.editor.p5js.org/projects/BkayHl1ex)
-  - yeseul 
+
 * Non-presenters
   * melissa
   - yuan [Code-can't get data from CSV file](https://alpha.editor.p5js.org/projects/BkzV0IH0)
@@ -64,7 +65,7 @@ Note that half of you will present this week, the other half next. You should co
   - tong
   - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
   - lin
-  - ellen
+  - yeseul 
   - shivanku 
   - stephanie [Code](https://alpha.editor.p5js.org/projects/By_4D8I1e)
 
