@@ -62,7 +62,7 @@ Note that half of you will present this week, the other half next. You should co
   * Ishaan -- [Current Cloud Coverage] (http://alpha.editor.p5js.org/projects/Hy-AQcAJg)
   * Hayley --[TodayThanYesterday] (https://gist.github.com/hhayley/ef1fdd216fcef7abc0ccf2494c665a8e) -cannot play p5web editor. (Can play locally)
   * Alexia -- 
-  * Dorothy --
+  * Dorothy -- [population visualisation] (http://alpha.editor.p5js.org/projects/BkIvRTyle)
   * Grant --
   * Yanlin -- 
 
