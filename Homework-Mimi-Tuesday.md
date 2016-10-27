@@ -20,7 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       2. Younho
       3. Brandon
       4. Luqian
-      5. Name
+      5. Dong Chan Kim
       6. Name
       7. Name
    - SAMPLE Presentation
