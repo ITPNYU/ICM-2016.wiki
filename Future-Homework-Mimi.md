@@ -1,8 +1,13 @@
 ## Week 10
-1. Final Project Proposals
-   * Collect code
-   * 1st steps
-   * Questions for your classmates
+1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * Collect inspirations
+   * Collect source material: Images, Videos, Sounds, Text
+   * Collect code: Your own sketches. Other people's sketches.
+   * Ideas for title?
+   * Ideas for 1-sentence description?
+   * Context? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * Questions for your classmates.
+      * What are you unsure of? Conceptually and technically. 
 2. Examples
    * Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
    * Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
