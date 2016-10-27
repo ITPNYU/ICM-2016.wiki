@@ -1,7 +1,7 @@
 ## Week 10
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
-   * Collect inspirations
-   * Collect source material: Images, Videos, Sounds, Text
+   * Collect inspirations: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * Collect source material: Drawings, Images, Videos, Sounds, Text
    * Collect code: Your own sketches. Other people's sketches.
    * Ideas for title?
    * Ideas for 1-sentence description?
