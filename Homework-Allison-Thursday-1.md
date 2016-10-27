@@ -631,4 +631,6 @@ Add your questions here.
 
 ### Homework links
 
+* Bryan Hsu - [ITPness (NSFW)](https://alpha.editor.p5js.org/projects/r1S6AF0ye), [blog](http://www.bryanhsu.com/blog)
+
 Add links to your homework (blog post and sketch) here.
