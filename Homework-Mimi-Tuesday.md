@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 9
 1. SIGN-UP TO PRESENT NEXT WEEK
    - Data
-      1. Name
+      1. Paula Leonvendagar
       2. Name
       3. Name
       4. Name
