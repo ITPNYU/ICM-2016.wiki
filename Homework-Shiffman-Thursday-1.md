@@ -54,7 +54,9 @@ Note that half of you will present this week, the other half next. You should co
   * miao 
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian
-  - ellen
+  - ellen [RiTa1](https://alpha.editor.p5js.org/projects/rk9XUGyge)
+[Facebook JS](https://alpha.editor.p5js.org/projects/rJmyQ1oyx)
+[Blog](http://ellenileun.com/itpblog/?category=ICM)
   * diana [Blog](http://kyungana.com/2016/10/27/week8_weather-data/), [Code](https://alpha.editor.p5js.org/projects/S1BNnpAye)
   - amanda [Blog](http://www.amandamj-lee.com/2016/10/27/api/), [Code](http://alpha.editor.p5js.org/projects/BkayHl1ex)
 
