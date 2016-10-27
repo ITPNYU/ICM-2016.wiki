@@ -52,7 +52,7 @@ Note that half of you will present this week, the other half next. You should co
 * Presenters
   * rushali
   - teresa [Blog](http://www.tianrandesign.com/2016/10/27/icm-week8-weather-of-next-16-days/) - [Code](http://alpha.editor.p5js.org/projects/SkXAr20Jx),how to modify the condition of checking rain?  
-  * miao 
+  * miao [stops for lost items](http://www.miao-tian.net/2016/10/27/stops-for-lost-items/)
   - cris [Blog](http://itp.3laab.com/2016/10/26/news-breaker/) - [Code](https://github.com/cvalenzuela/node-scraper)
   - sebastian [Blog](http://www.adorevolution.com/itp?tag=icm)-[Code](http://alpha.editor.p5js.org/projects/Sk1RC-ygg)
   - ellen [Facebook JS](https://alpha.editor.p5js.org/projects/rJmyQ1oyx),[RiTa1](https://alpha.editor.p5js.org/projects/rk9XUGyge),[Not working in web editor](https://alpha.editor.p5js.org/projects/rkXz7UC1e),
