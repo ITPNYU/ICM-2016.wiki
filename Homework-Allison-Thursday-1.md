@@ -648,3 +648,4 @@ Add links to your homework (blog post and sketch) here.
 * Lindsey D - [Make Me A Sandwich] (https://alpha.editor.p5js.org/projects/S1-bRwkle)
 * Grau Puche - [jifi] (http://graupuche.info/jiffer/)
 * Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
+* Richard Lapham - [blog](http://www.richardlaphamblog.com/2016/10/27/temperature-fractal/)
