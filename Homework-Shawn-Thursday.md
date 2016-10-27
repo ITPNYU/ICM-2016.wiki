@@ -58,7 +58,7 @@ Note that half of you will present this week, the other half next. You should co
 * Non-presenters
   * Akmyrat
   * Nitish
-  * Scott
+  * Scott [temp ambience machine] (http://www.electricsleep.net/icm/2016/10/27/json-api-query)
   * Pan Pan
   * Alejandro
   * Manning
