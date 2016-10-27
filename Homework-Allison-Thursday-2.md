@@ -480,3 +480,4 @@ Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [City Weather](https://alpha.editor.p5js.org/projects/rkbYCx1le), [Poem Generator](https://alpha.editor.p5js.org/projects/rJF0DTYke)
 * Chester Dols -- [baby](https://alpha.editor.p5js.org/projects/HyzFG-1ee)
 * Dani Kim --- [Blegh] (https://alpha.editor.p5js.org/projects/ByeKkgyel)
+* Yuhan--- [GifSeeker] (https://alpha.editor.p5js.org/projects/ry82YnJxl)
