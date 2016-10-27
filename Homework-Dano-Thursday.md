@@ -56,7 +56,7 @@ Note that half of you will present this week, the other half next. You should co
    - Chetan Hasabnis
    - Daniella Garcia
    - Dror Ayalon: [The ITP Hall of Fame](http://projects.drorayalon.com/itp_hall_of_fame/) + [Post](http://www.itp.drorayalon.com/2016/10/27/the-itp-github-hall-of-fame/)
-   - Elizabeth White 
+   - Elizabeth White [Weather Poetry](http://elizabethwhiteitp.com/icm/weatherapi/)
    - Jina Jung [Cooper Hewitt museum exhibitions](https://alpha.editor.p5js.org/projects/SJIxpDkgl) +[blog](http://www.jinajungitp.com/category/com/)
    - Jixuan Sun 
    - Sharif Al-hadidi 
