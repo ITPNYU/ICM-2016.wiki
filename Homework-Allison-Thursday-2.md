@@ -274,7 +274,7 @@ Link to your homework assignments here.
 * Yuhan-- [Radio] (https://alpha.editor.p5js.org/projects/rypseQEC)
 * Dols -- [Blog] (http://www.chesterdols.com/2016/10/10/harmonograph-elliptical-geometry/), [Harmonograph] (https://alpha.editor.p5js.org/projects/rJiVSKu0)
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
-
+* Dimos -- [Mastermind Game] (https://alpha.editor.p5js.org/projects/r1BlT161e)
 ## Week 5
 
 ### Review
@@ -341,7 +341,7 @@ Add links to your homework (blog post and sketch) here.
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
 * NateDog - [Blog] ( http://www.natepadgett.com/2016/10/13/dots/), [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
 * Yuhan - [shooting balls] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
-* dimos - [Blog] (https://alpha.editor.p5js.org/projects/rk3b6IpC)
+* dimos - [Deep Sea] (https://alpha.editor.p5js.org/projects/rk3b6IpC)
 * Dani --- [Pop My Bubbles (Work in Progress!)] (https://alpha.editor.p5js.org/projects/rJ1igt30)
 * Nanou-- [trump&Hillary] (https://alpha.editor.p5js.org/projects/rkQ4dSaR)
 
