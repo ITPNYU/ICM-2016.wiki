@@ -643,3 +643,4 @@ Add links to your homework (blog post and sketch) here.
 * Laura Kerry - [Guardian API: News Prevalence] (https://alpha.editor.p5js.org/projects/B1AESnAye)
 * Anne-Michelle Gallero - [Blog Post] (http://www.a-m-gallero.com/2016/10/27/icm-week-7-api-and-json/)
 * Pilar Gómez - [Municipios] (https://alpha.editor.p5js.org/projects/ry0Wockeg)
+* Siman Li - [Weather Bag] (http://alpha.editor.p5js.org/full/r1fN1yhJg)
