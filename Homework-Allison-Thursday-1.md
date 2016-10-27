@@ -649,3 +649,4 @@ Add links to your homework (blog post and sketch) here.
 * Grau Puche - [jifi] (http://graupuche.info/jiffer/)
 * Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
 * Richard Lapham - [blog](http://www.richardlaphamblog.com/2016/10/27/temperature-fractal/)
+* Jacquelyn Zen - [Films] (http://alpha.editor.p5js.org/projects/H14ZC9kgl)
