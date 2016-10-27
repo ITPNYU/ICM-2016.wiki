@@ -1,10 +1,15 @@
-## Week 8
-1. Examples
-   - In Class:
-      * Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
-      * Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
-      * Device Moved: [Code](http://alpha.editor.p5js.org/projects/SJdJr3Jxx) | [Mobile] (http://alpha.editor.p5js.org/embed/SJdJr3Jxx)
-      * Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
+## Week 10
+1. Final Project Proposals
+   * Collect code
+   * 1st steps
+   * Questions for your classmates
+2. Examples
+   * Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
+   * Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
+   * Device Moved: [Code](http://alpha.editor.p5js.org/projects/SJdJr3Jxx) | [Mobile] (http://alpha.editor.p5js.org/embed/SJdJr3Jxx)
+   * Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
+   * Device Shaken: [Code](http://alpha.editor.p5js.org/projects/rkmqU2Jee) | [Mobile](http://alpha.editor.p5js.org/embed/rkmqU2Jee)
+   * Mouse or Touch: [Code](http://alpha.editor.p5js.org/projects/HyXTInkex) | [Mobile](http://alpha.editor.p5js.org/embed/HyXTInkex)
 
 #### Questions ([example questions](Example-Questions))
 
