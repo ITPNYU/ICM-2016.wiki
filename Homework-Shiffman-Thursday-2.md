@@ -52,7 +52,7 @@ Note that half of you will present this week, the other half next. You should co
   * Yun -- [the Star Words Poem] (https://alpha.editor.p5js.org/projects/HyAm5CAJg), [Blog Post] (http://www.seetheunseen.xyz/2016/10/26/icm-w8_star-words-1st-data-visualization/)
   * Mint -- [Code](https://github.com/woraya/ICM-Week7-API/tree/master/ICM_API), [Blog Post](http://www.worayalab.com/blog/fall-2016/icm/)
   * Roxanne -- [Code](https://alpha.editor.p5js.org/full/rJrH7f1xg), [Blog Post](https://roxannekimblog.wordpress.com/category/icm/)          
-  * Patrick 
+  * Patrick -- [Bar chart] (http://alpha.editor.p5js.org/projects/rJccHR9kl) [Text](https://alpha.editor.p5js.org/projects/BkprAeygg)
   * Ji Young -- [Data Visualization-Foursquare] (http://alpha.editor.p5js.org/projects/ry8SohRyg)
   * Jade -- [Code](https://alpha.editor.p5js.org/projects/SyC544Jex)
   * Eric --[Weather Space](http://alpha.editor.p5js.org/projects/rJlyrii1l), [Blog Post](http://www.wenqili.com/blog/2016/10/27/icm-week-8-weather-space/)
