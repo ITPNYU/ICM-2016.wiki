@@ -52,7 +52,7 @@ Note that half of you will present this week, the other half next. You should co
   * Ari [Weather Color Map] (http://alpha.editor.p5js.org/projects/Ska-Qf1ll)
   * Jesal
   * Danni [rain play] (http://alpha.editor.p5js.org/projects/HJIx6OAkg)
-  * Swapna
+  * Swapna [wind,temp,humidity](http://alpha.editor.p5js.org/projects/ryuAfoR1e)
   * Jaycee
   * Marco
 * Non-presenters
