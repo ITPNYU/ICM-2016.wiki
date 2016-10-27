@@ -647,3 +647,4 @@ Add links to your homework (blog post and sketch) here.
 * Siman Li - [Weather Bag] (http://alpha.editor.p5js.org/full/r1fN1yhJg)
 * Lindsey D - [Make Me A Sandwich] (https://alpha.editor.p5js.org/projects/S1-bRwkle)
 * Grau Puche - [jifi] (http://graupuche.info/jiffer/)
+* Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
