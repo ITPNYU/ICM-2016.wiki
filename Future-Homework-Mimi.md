@@ -20,7 +20,7 @@
    * [Simulate Devices in Chrome](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
    * [jsconsole](https://jsconsole.com/)
    * [Android](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/?hl=en)
-   *[iOS(https://developer.apple.com/library/content/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
+   *[iOS](https://developer.apple.com/library/content/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
 
 #### Questions ([example questions](Example-Questions))
 
