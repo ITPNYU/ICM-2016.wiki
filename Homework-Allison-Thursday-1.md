@@ -631,6 +631,8 @@ Add your questions here.
 
 The specific scenario might be a little too complicated to explain. But I found myself making an API call using a callback, but wanting to halt the progress of the program until the call was completed and resources loaded. Example being making multiple requests that search for images, but wanting to make sure the first image fully loads and displays before the second image does. I wasn't sure the best way to organize this. -Dominic
 
+The NYTimes API has a limit of 10 items per page. Is there a good way to access a larger data set in one query? I tried a for loop for a variable "page" to read pages 1 through 10 for the loadJSON function, but I couldn't get that to work. -Laura
+
 ### Homework links
 
 
