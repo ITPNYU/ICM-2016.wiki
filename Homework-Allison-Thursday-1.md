@@ -646,7 +646,7 @@ Add links to your homework (blog post and sketch) here.
 * Chris Hall - [Blog Post] (http://www.chrissyelie.com/2016/10/27/data-visualization/), [Atmospheric CO2] (https://alpha.editor.p5js.org/projects/SJwyUShJe)
 * Siman Li - [Weather Bag] (http://alpha.editor.p5js.org/full/r1fN1yhJg)
 * Lindsey D - [Make Me A Sandwich] (https://alpha.editor.p5js.org/projects/S1-bRwkle)
-* Grau Puche - [jifi] (http://graupuche.info/jiffer/)
+* Grau Puche - [jifi] (http://graupuche.info/jifi/)
 * Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
 * Richard Lapham - [blog](http://www.richardlaphamblog.com/2016/10/27/temperature-fractal/)
 * Jacquelyn Zen - [Films] (http://alpha.editor.p5js.org/projects/H14ZC9kgl)
