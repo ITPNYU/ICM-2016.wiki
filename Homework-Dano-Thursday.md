@@ -514,6 +514,8 @@ Here's another mini trial run for a final project. Just like last week, all stud
   - [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+  - [Computer Vision Tutorials in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) squint and it's the same as p5.js.
+  - [Kinectron Cheat Sheet](https://itp.nyu.edu/classes/dance-f16/kinect/)
 
 #### Examples
 * Video
@@ -525,6 +527,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
   - [Checkbox mirror](https://alpha.editor.p5js.org/projects/BJ0SYt01g)
   - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
   - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
+  - [kinectron](http://alpha.editor.p5js.org/projects/S1e05_AJe)
 * Sound
   - [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
   - [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
