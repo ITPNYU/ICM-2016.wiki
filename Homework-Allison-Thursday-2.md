@@ -481,6 +481,7 @@ Add links to your homework (blog post and sketch) here.
 * Chester Dols -- [baby](https://alpha.editor.p5js.org/projects/HyzFG-1ee)
 * Dani Kim --- [Blegh] (https://alpha.editor.p5js.org/projects/ByeKkgyel)
 * Yuhan--- [GifSeeker] (https://alpha.editor.p5js.org/projects/ry82YnJxl)
+* Kripchak -- [Game Review Data - GitHub](https://github.com/kripchak/Week08_HW_01), [blog](http://www.kripchak.com/2016/10/28/icm-week-08-data-analysis-and-vizualization/)
 
 ## Week 9
 
