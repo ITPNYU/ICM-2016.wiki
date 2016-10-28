@@ -275,6 +275,7 @@ Link to your homework assignments here.
 * Dols -- [Blog] (http://www.chesterdols.com/2016/10/10/harmonograph-elliptical-geometry/), [Harmonograph] (https://alpha.editor.p5js.org/projects/rJiVSKu0)
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
 * Dimos -- [Mastermind Game] (https://alpha.editor.p5js.org/projects/r1BlT161e)
+* Kripchak -- [Trees!!!](http://alpha.editor.p5js.org/projects/ry_fEgoJg), [blog](http://www.kripchak.com/2016/10/24/icm-week-3-2/)
 
 
 ### Review
@@ -336,7 +337,7 @@ class can be found here.
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Pacman Eating Game](https://alpha.editor.p5js.org/projects/H1jjFz50), [PacmanEatingGame blog](http://www.carlieyz.com/2016/10/13/w5-pacman-eating-game/), [ICM SYNTHESIS blog](http://www.carlieyz.com/2016/10/11/w5-icm-synthesis/)
-* Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA)
+* Michael Kripchak - [Alien Fuzz Attacks] (https://alpha.editor.p5js.org/projects/ByK7lEnA), [blog] (http://www.kripchak.com/2016/10/12/icm-week-5/)
 * Chester Dols - [Blog] (http://www.chesterdols.com/category/icm/), [SimpleConstellation] (https://alpha.editor.p5js.org/projects/rkMQw92R), [Constellation] (https://alpha.editor.p5js.org/projects/SyQUCzTC)
 * David Temchulla-- [Jail Break](https://alpha.editor.p5js.org/projects/rkXJXX6C)
 * NateDog - [Blog] ( http://www.natepadgett.com/2016/10/13/dots/), [Dots] (http://alpha.editor.p5js.org/projects/H1wXcfaA)
@@ -407,7 +408,7 @@ To read:
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Advanced Pacman Eating Game](https://alpha.editor.p5js.org/projects/SJUUDvVyl)
-* Michael Kripchak -- [Let it Snow!.. Nah for real, we didn't write an accumulation function so just let it snow](https://alpha.editor.p5js.org/projects/SJw7eev1g)
+* Michael Kripchak -- [Let it Snow!.. Nah for real, we didn't write an accumulation function so just let it snow](https://alpha.editor.p5js.org/projects/SJw7eev1g), [blog](http://www.kripchak.com/2016/10/21/icm-week-7/)
 * CHESTER DOLS -- [somthing here](https://alpha.editor.p5js.org/projects/HyBBviLkl)
 * Dani Kim --- [My To-Do List] (https://alpha.editor.p5js.org/projects/SkG7A0Iyg)
 * Nate -- [Question] (http://alpha.editor.p5js.org/sketches)
