@@ -63,7 +63,7 @@ Note that half of you will present this week, the other half next. You should co
   * Hayley --[TodayThanYesterday] (http://alpha.editor.p5js.org/projects/SJ08IAklx), [Blog](http://www.hhayley.com/2016/10/24/icm-weather-api-today-than-yesterday/)
   * Alexia -- *Used offline editor [Blog] (http://www.alexiak.com/2016/10/27/world-map-itp/)
   * Dorothy -- [population visualisation] (http://alpha.editor.p5js.org/projects/BkIvRTyle)
-  * Grant -- [Code] )https://alpha.editor.p5js.org/projects/B1t1z9Jgl), [Blog] (http://www.grantalanhenry.com/2016/10/27/lights-camera-api/)
+  * Grant -- [Code] (https://alpha.editor.p5js.org/projects/B1t1z9Jgl), [Blog] (http://www.grantalanhenry.com/2016/10/27/lights-camera-api/)
   * Yanlin -- 
 
 
