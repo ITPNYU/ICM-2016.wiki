@@ -29,7 +29,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
   - [Computer Vision Tutorials in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) squint and it's the same as p5.js.
-  - [Kinectron Cheat Sheet](https://itp.nyu.edu/classes/dance-f16/kinect/)
+  - [Kinectron Cheat Sheet](https://itp.nyu.edu/classes/dance-f16/kinect/) [and here](https://github.com/lisajamhoury/kinectron)
 
 #### Examples
 * Video
