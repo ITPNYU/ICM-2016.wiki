@@ -58,6 +58,24 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
+* Presenters
+   - Alex Fast
+   - Jingru Yin 
+   - Kenzo Nakamura 
+   - Oriana Neidecker 
+   - Roi Lev 
+   - Vesna Djokic 
+   - Shelley Hu" 
+   - Zhuoxi Song 
+* Non-presenters
+   - Kar Rosen  
+   - Chetan Hasabnis
+   - Daniella Garcia: 
+   - Dror Ayalon: 
+   - Elizabeth White 
+   - Jina Jung 
+   - Jixuan Sun
+   - Sharif Al-hadidi 
 
 
 # Week 8
