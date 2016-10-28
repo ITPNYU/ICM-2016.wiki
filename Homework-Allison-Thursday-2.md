@@ -111,6 +111,7 @@ https://p5js.org/reference/#/p5/arc
    * Nanou Dimachki -- [Blog](http://www.nanoud.com/2016/09/22/blowing-bubbles/?preview_id=141&preview_nonce=582cf18b1a&post_format=standard&_thumbnail_id=-1&preview=true), [blowing bubbles](https://alpha.editor.p5js.org/projects/SJdTJPZp)
    * Nate Padgett - [Blog] (http://www.natepadgett.com/2016/09/22/flood-it/), [Flood It] (https://alpha.editor.p5js.org/projects/BJIlXSn3)
    * Dani Kim --- [Editor] (https://alpha.editor.p5js.org/projects/SJO7-sea)
+   * Kripchak -- [Sketch](http://alpha.editor.p5js.org/projects/Bkd5bA91x), [blog](http://www.kripchak.com/2016/10/24/icm-week-2/)
 
 ## Week 3
 
@@ -204,8 +205,9 @@ experience. Things to try:
 
 * Add a link to your blog post and sketch here.
 * Yutong Zhang(Carlie) -- [Blog] (http://www.carlieyz.com/2016/09/28/transparency-slider/), [The transparency slider (individual work with test pattern)](https://alpha.editor.p5js.org/projects/H1n7rJFT)
-* Nate + Kripchack -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
+* Nate + Kripchak -- [<3 Button] (https://alpha.editor.p5js.org/projects/H1r3Oyca)
 * Nate -- [Blog] (http://www.natepadgett.com/2016/09/29/lofty-idea/)
+* Kripchak -- [blog](http://www.kripchak.com/2016/10/24/icm-week-3/)
 * Chester Dols + Dani Kim -- [Blog](http://www.chesterdols.com/2016/09/29/slider-grid-algorithm/), [GridyGridGrid](https://alpha.editor.p5js.org/projects/ry-kBycp)
 * Carlie + Nanou -- [TeamWork] (https://alpha.editor.p5js.org/projects/r1gAICFT)
 * Nanou Dimachki -- [blog] (http://www.nanoud.com/?p=185&preview=true), [red] (https://alpha.editor.p5js.org/projects/SkaN1Wda)
