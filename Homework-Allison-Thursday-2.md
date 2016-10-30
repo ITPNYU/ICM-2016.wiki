@@ -56,6 +56,7 @@ https://p5js.org/reference/#/p5/arc
 * How to use Push and Pop function?
 
 ### Add Your Homework
+
 * Allison Parrish -- [documentation](http://example.com), [Elegant Composition](https://alpha.editor.p5js.org/projects/SyzYISCi) -- any other comments
 * Andrew Chang-- [Blog](https://acitp.wordpress.com/), [Joan Miro's Breakfast](https://alpha.editor.p5js.org/full/S13EZBNh)
 * Chester Dols --[Blog] (http://www.chesterdols.com/category/icm/), [Most Elegant...]
@@ -97,6 +98,7 @@ https://p5js.org/reference/#/p5/arc
   * in class examples from the editor coming soon
 
 ### Questions ([example questions](Example-Questions))
+
 * question
 * Dols: How do we consolidate code? ... update, answered in video
 * How do I map background color to another function? For example, if I want the color of a shape that follows my cursor to match the color of the background, how do I do that? What if I wan to shape's color to match the background color when I click the mouse the the background color changes? 
@@ -266,9 +268,8 @@ Nothing required, read or watch what you find most helpful. Suggestions:
 * Dols: How do we have changing variables in a function?  Also related, how do we control the trans/rot/scale in a function?
 * Dimos: How can we get different results through text on an interactive object? For example: Each time a bouncing ball hits a rail (and different values for each rail or specific point on rail) ?
 
-
 ### Links
-## Week 5
+
 Link to your homework assignments here.
 * Yutong Zhang(Carlie) -- [AbstractPainting w/ functions(from last week)](https://alpha.editor.p5js.org/projects/SJ2LabAp)
 * Dani Kim --- [Blog] (http://www.daniwhkim.com/category/intro-to-computational-media/), [Editor](https://alpha.editor.p5js.org/projects/HkgaCXQC)
@@ -279,6 +280,7 @@ Link to your homework assignments here.
 * Dimos -- [Mastermind Game] (https://alpha.editor.p5js.org/projects/r1BlT161e)
 * Kripchak -- [Trees!!!](http://alpha.editor.p5js.org/projects/ry_fEgoJg), [blog](http://www.kripchak.com/2016/10/24/icm-week-3-2/)
 
+## Week 5
 
 ### Review
 
@@ -405,7 +407,7 @@ To read:
 * Dols- How do we customize buttons, sliders, fill box etc.?
 * David-  I would like to control the background with a slider? Also I have the same question as Chester.
 * Nate - how do we center buttons in CSS? Just with "style"?
-(
+
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
