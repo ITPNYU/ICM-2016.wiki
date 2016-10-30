@@ -573,7 +573,7 @@ Add links to your homework (blog post and sketch) here.
 
 * Laura Kerry - [Sunrise, Sunset] (http://alpha.editor.p5js.org/projects/BJeeDqLkx)
 
-* Jacquelyn Zen - [This doesn't quite work yet - check back later] (https://alpha.editor.p5js.org/projects/B1dC57bn)
+* Jacquelyn Zen - [This doesn't quite work yet - check back later] (https://alpha.editor.p5js.org/projects/B1dC57bn), [Documentation](http://jackiezen.com/ICM/#week7)
 
 ## Week 8
 
@@ -649,7 +649,7 @@ Add links to your homework (blog post and sketch) here.
 * Grau Puche - [jifi] (http://graupuche.info/jifi/)
 * Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
 * Richard Lapham - [blog](http://www.richardlaphamblog.com/2016/10/27/temperature-fractal/)
-* Jacquelyn Zen - [Films] (http://alpha.editor.p5js.org/projects/H14ZC9kgl)
+* Jacquelyn Zen - [Films] (http://alpha.editor.p5js.org/projects/H14ZC9kgl), [Documentation](http://jackiezen.com/ICM/#week7)
 
 ## Week 9
 
