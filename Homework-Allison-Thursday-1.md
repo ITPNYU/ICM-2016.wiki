@@ -573,7 +573,7 @@ Add links to your homework (blog post and sketch) here.
 
 * Laura Kerry - [Sunrise, Sunset] (http://alpha.editor.p5js.org/projects/BJeeDqLkx)
 
-* Jacquelyn Zen - [This doesn't quite work yet - check back later] (https://alpha.editor.p5js.org/projects/B1dC57bn), [Documentation](http://jackiezen.com/ICM/#week7)
+* Jacquelyn Zen - [This doesn't quite work yet - check back later] (https://alpha.editor.p5js.org/projects/B1dC57bn), [Documentation](http://jackiezen.com/ICM/#week6)
 
 ## Week 8
 
