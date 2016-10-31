@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Data
       1. Paula Leonvendagar
       2. Nouf Aljowaysir
-      3. Name
+      3. Alex Zimmer
       4. Name
       5. Name
       6. Name
