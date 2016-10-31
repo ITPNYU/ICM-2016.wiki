@@ -136,7 +136,7 @@ Note that half of you will present this week, the other half next. You should co
    - Kenzo Nakamura [Sketch](https://alpha.editor.p5js.org/projects/SkUjin0ke)[BLOG POST](http://www.mxkznk.com/2016/10/27/working-with-apis/)
    - Oriana Neidecker 
    - Roi Lev [Work in progress!](http://alpha.editor.p5js.org/projects/Hkol8YJll)
-   - Vesna Djokic 
+   - Vesna Djokic [Soccer API] (https://alpha.editor.p5js.org/projects/SJ6pk-4lx) [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/31/playing-with-soccer-api-week-8/)
    - Shelley Hu" 
    - Zhuoxi Song 
 
