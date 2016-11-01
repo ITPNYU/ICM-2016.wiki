@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan -- [W9_HW](http://alpha.editor.p5js.org/projects/r160F2Hgg)
    * Samantha -- [Pick Your Color!](https://alpha.editor.p5js.org/projects/rJeSEXNgg), [Presentation Blog Post](http://www.samanthaschulman.com/2016/11/01/pick-your-color-image-presentation/), [Data HW](https://alpha.editor.p5js.org/projects/rJiSAbVel),    [Data Blog Post](http://www.samanthaschulman.com/2016/11/01/data-and-json-hw/)
    * Tiri Kananuruk [ICM w9: Tiri's treatise](http://xxx.tiri.xxx/tiris-treatise/) , [tiri treatise](https://alpha.editor.p5js.org/projects/HyuY6-Sgx)
-   * Younho Lee [Cubism Scanner] (https://alpha.editor.p5js.org/projects/SJ0TJSBxe)
+   * Younho Lee [Cubism Scanner] (https://alpha.editor.p5js.org/projects/SJ0TJSBxe)[Blog Post] (http://iunolee.cafe24.com/2016/11/01/icm_w9-cubism-scanner/)
    * Ziyu [Future Name Index] (http://www.ziyuhe.info/icm/2016/11/1/name-index)
 
 ## Week 8
