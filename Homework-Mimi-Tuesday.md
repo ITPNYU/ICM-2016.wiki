@@ -67,6 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Younho Lee [Cubism Scanner] (https://alpha.editor.p5js.org/projects/SJ0TJSBxe)[Blog Post] (http://iunolee.cafe24.com/2016/11/01/icm_w9-cubism-scanner/)
    * Ziyu [Future Name Index] (http://www.ziyuhe.info/icm/2016/11/1/name-index)
    * Yuqiao[Week_9](https://alpha.editor.p5js.org/projects/r18KVrSex)
+   * Alex Zimmer [election-daydream](http://alpha.editor.p5js.org/projects/ry2pEcrgl)
 
 ## Week 8
 1. TEST YOURSELF
