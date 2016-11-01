@@ -69,7 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yuqiao[Week_9](https://alpha.editor.p5js.org/projects/r18KVrSex)
    * Alex Zimmer [election-daydream](http://alpha.editor.p5js.org/projects/ry2pEcrgl)
    * Dong Chan Kim [Portraiture with bouncing brush](https://alpha.editor.p5js.org/projects/BJsSfz8ee)[Blog Post](http://chan.dreamhosters.com/2016/11/01/portraiture-with-bouncing-brush/)
-   * Sean Kim [ICM W9: self portrait] https://alpha.editor.p5js.org/projects/HkyxhEWel*
+   * Sean Kim [ICM W9: self portrait] https://alpha.editor.p5js.org/projects/HkyxhEWel
    * Paula Leonvendagar [Dreams] http://alpha.editor.p5js.org/projects/ryQScNLgg (There is the code but it is not loading it, I´ve work in the downloaded vertion of P5).
    * Chloe Gao [Female in MoMA] http://itp.cgao.me/itp/icm/2016/10/31/ICM-week9.html (There is the code but it is not loading it, I´ve work in the downloaded vertion of P5).
 
