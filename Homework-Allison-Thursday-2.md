@@ -415,7 +415,7 @@ Add links to your homework (blog post and sketch) here.
 * Michael Kripchak -- [Let it Snow!.. Nah for real, we didn't write an accumulation function so just let it snow](https://alpha.editor.p5js.org/projects/SJw7eev1g), [blog](http://www.kripchak.com/2016/10/21/icm-week-7/)
 * CHESTER DOLS -- [somthing here](https://alpha.editor.p5js.org/projects/HyBBviLkl)
 * Dani Kim --- [My To-Do List] (https://alpha.editor.p5js.org/projects/SkG7A0Iyg)
-* Nate -- [Question] (http://alpha.editor.p5js.org/sketches)
+* Nate -- [Question] (http://alpha.editor.p5js.org/projects/HkUDXRvJe), [Blog] (http://www.natepadgett.com/2016/11/01/using-html-css/)
 * Dimos -- [Disco People] (https://alpha.editor.p5js.org/projects/Hk_Jun8yl)
 * Nanou -- [Trump/Hillary reworked] (http://localhost:3000/)
 * Yuhan -- [shooting balls..] (https://alpha.editor.p5js.org/projects/B1vVbMwR)
