@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       1. Paula Leonvendagar
       2. Nouf Aljowaysir
       3. Alex Zimmer
-      4. Name
+      4. Chloe Gao
       5. Name
       6. Name
       7. Name
