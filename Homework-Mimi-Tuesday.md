@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       2. Nouf Aljowaysir
       3. Alex Zimmer
       4. Chloe Gao
-      5. Name
+      5. Yihan Chen
       6. Name
       7. Name
    - Sound/Image/Video
