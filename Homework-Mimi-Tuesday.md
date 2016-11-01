@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       4. Chloe Gao
       5. Yihan Chen
       6. Ziyu
-      7. Name
+      7. Yuqiao
    - Sound/Image/Video
       1. Tiri
       2. Younho
@@ -66,6 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tiri Kananuruk [ICM w9: Tiri's treatise](http://xxx.tiri.xxx/tiris-treatise/) , [tiri treatise](https://alpha.editor.p5js.org/projects/HyuY6-Sgx)
    * Younho Lee [Cubism Scanner] (https://alpha.editor.p5js.org/projects/SJ0TJSBxe)[Blog Post] (http://iunolee.cafe24.com/2016/11/01/icm_w9-cubism-scanner/)
    * Ziyu [Future Name Index] (http://www.ziyuhe.info/icm/2016/11/1/name-index)
+   * Yuqiao[Week_9](https://alpha.editor.p5js.org/projects/r18KVrSex)
 
 ## Week 8
 1. TEST YOURSELF
