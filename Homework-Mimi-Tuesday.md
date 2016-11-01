@@ -68,7 +68,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ziyu [Future Name Index] (http://www.ziyuhe.info/icm/2016/11/1/name-index)
    * Yuqiao[Week_9](https://alpha.editor.p5js.org/projects/r18KVrSex)
    * Alex Zimmer [election-daydream](http://alpha.editor.p5js.org/projects/ry2pEcrgl)
-   * Dong Chan Kim [Portraiture with bouncing brush](https://alpha.editor.p5js.org/projects/BJsSfz8ee)
+   * Dong Chan Kim [Portraiture with bouncing brush](https://alpha.editor.p5js.org/projects/BJsSfz8ee)[Blog Post](http://chan.dreamhosters.com/2016/11/01/portraiture-with-bouncing-brush/)
 
 ## Week 8
 1. TEST YOURSELF
