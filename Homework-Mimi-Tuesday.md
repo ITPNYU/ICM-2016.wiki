@@ -60,6 +60,8 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [VISUALIZED SONG](http://alpha.editor.p5js.org/projects/S1QhUNrlg)
+
 
 ## Week 8
 1. TEST YOURSELF
