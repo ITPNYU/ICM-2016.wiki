@@ -62,6 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Brandon Kader [[ICM BLOG] (http://www.brandonkader.com/icm)], [VISUALIZED SONG](http://alpha.editor.p5js.org/projects/S1QhUNrlg)
    * Yihan -- [W9_HW](http://alpha.editor.p5js.org/projects/r160F2Hgg)
+   * Samantha -- [Pick Your Color!](https://alpha.editor.p5js.org/projects/rJeSEXNgg), [Presentation Blog Post](http://www.samanthaschulman.com/2016/11/01/pick-your-color-image-presentation/), [Data HW](https://alpha.editor.p5js.org/projects/rJiSAbVel), [Data Blog Post](http://www.samanthaschulman.com/2016/11/01/data-and-json-hw/)
 
 ## Week 8
 1. TEST YOURSELF
