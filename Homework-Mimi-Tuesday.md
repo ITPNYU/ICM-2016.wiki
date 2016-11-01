@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Mobile Examples from Jiashan](https://github.com/OhJia/p5MobileWebExamples)
 
 #### Questions ([example questions](Example-Questions))
-
+   * I need to review how to use and find the array values from a JSON file - Samantha
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
