@@ -13,7 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       3. Alex Zimmer
       4. Chloe Gao
       5. Yihan Chen
-      6. Name
+      6. Ziyu
       7. Name
    - Sound/Image/Video
       1. Tiri
@@ -65,6 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Samantha -- [Pick Your Color!](https://alpha.editor.p5js.org/projects/rJeSEXNgg), [Presentation Blog Post](http://www.samanthaschulman.com/2016/11/01/pick-your-color-image-presentation/), [Data HW](https://alpha.editor.p5js.org/projects/rJiSAbVel),    [Data Blog Post](http://www.samanthaschulman.com/2016/11/01/data-and-json-hw/)
    * Tiri Kananuruk [ICM w9: Tiri's treatise](http://xxx.tiri.xxx/tiris-treatise/) , [tiri treatise](https://alpha.editor.p5js.org/projects/HyuY6-Sgx)
    * Younho Lee [Cubism Scanner] (https://alpha.editor.p5js.org/projects/SJ0TJSBxe)
+   * Ziyu [Future Name Index] (http://www.ziyuhe.info/icm/2016/11/1/name-index)
 
 ## Week 8
 1. TEST YOURSELF
