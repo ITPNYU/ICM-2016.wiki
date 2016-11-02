@@ -196,7 +196,7 @@ Note that half of you will present this week, the other half next. You should co
 * Ji Young -- [Fishing Blog](http://www.jiyoungchun.com/2016/10/23/7-fishing-game/), [Fishing] (https://alpha.editor.p5js.org/projects/By3yicUyg)
 * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
 * Jade --
-* Eric --
+* Eric -- [Weather Space](http://alpha.editor.p5js.org/projects/rJlyrii1l), [Blog Post, integrated work with week 8 project](http://www.wenqili.com/blog/2016/10/27/icm-week-8-weather-space/)
 * Yanlin -- 
 
 
