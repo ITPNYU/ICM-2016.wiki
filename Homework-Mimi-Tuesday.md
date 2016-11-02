@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    i. Sean + Younho - Device Shaken, Balls: [Code](http://alpha.editor.p5js.org/projects/HJgZKnkxe) | [Mobile](http://alpha.editor.p5js.org/embed/HJgZKnkxe)
    f. Nouf - Geolocation: [Code](http://alpha.editor.p5js.org/projects/SJ4Lth1xe) | [Mobile](http://alpha.editor.p5js.org/embed/SJ4Lth1xe)
    g. Yihan - Track Geolocation: [Code](http://alpha.editor.p5js.org/projects/HkZTtnJxg) | [Mobile](http://alpha.editor.p5js.org/embed/HkZTtnJxg)
+
 3. Debugging Resources:
    * [Simulate Devices in Safari](http://osxdaily.com/2011/11/03/enable-the-develop-menu-in-safari/)
    * [Simulate Devices in Chrome](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
