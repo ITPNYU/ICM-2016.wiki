@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * What are you unsure of? Conceptually and technically. 
 
 2. Try all the examples. Answer [these questions](https://docs.google.com/spreadsheets/d/14FM5DqzrcpCgscNaVcgzKmr9pFNUCe8jKUZqeWEXMn8/edit?usp=sharing) about the Mobile example assigned to you.
-   1. Alex + Quiao - Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
+   1. Alex + Yuqiao - Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
    1. Chloe - Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
    1. Brandon - Device Moved: [Code](http://alpha.editor.p5js.org/projects/SJdJr3Jxx) | [Mobile] (http://alpha.editor.p5js.org/embed/SJdJr3Jxx)
    1. Chan - Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
