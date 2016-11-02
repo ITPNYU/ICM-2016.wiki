@@ -17,6 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
    * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
+
 2. Try all the examples. Answer [these questions](https://docs.google.com/document/d/1nAPRKtfuMLVW0hgWQtUHVizbl1TzW4Tow5kattNFI50/edit#) about the Mobile example assigned to you. Post your answers to the Google Doc.
    a. Alex + Quiao - Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
    b. Chloe - Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
