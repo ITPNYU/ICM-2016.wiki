@@ -48,6 +48,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 #### Questions ([example questions](Example-Questions))
 * questions
+- embedding iframes from alpha editor (I think it's a question of HTTP vs HTTPS?) - steph
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
@@ -60,7 +61,7 @@ Note that those of you who did not present last week will present this week as i
   - lin - 
   - yeseul 
   - shivanku 
-  - stephanie
+  - stephanie - [blog post-idea](http://anotheridea.co/2016/11/02/bird-sounds-in-c/), [blog post-interface](http://anotheridea.co/2016/11/02/sound-notation/), [code](https://alpha.editor.p5js.org/projects/B1eO_1_lg);
 * Non-presenters
   * rushali
   - teresa
