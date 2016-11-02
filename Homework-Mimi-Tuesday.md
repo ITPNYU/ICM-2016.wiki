@@ -42,13 +42,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 
  
 #### Link to your Presentation
-   * Alex -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Brandon -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Chloe -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Chan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Luqian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Nouf -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Paula -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Alex -- [Link to Presentation](Link) -- any other comments
+   * Brandon -- [Link to Presentation](Link) -- any other comments
+   * Chloe -- [Link to Presentation](Link) -- any other comments
+   * Chan -- [Link to Presentation](Link) -- any other comments
+   * Luqian -- [Link to Presentation](Link) -- any other comments
+   * Nouf -- [Link to Presentation](Link) -- any other comments
+   * Paula -- [Link to Presentation](Link) -- any other comments
+
+#### Presenting Next Week
+   * Ziyu -- [Link to Presentation](Link) -- any other comments
+   * Quiao -- [Link to Presentation](Link) -- any other comments
+   * Younho -- [Link to Presentation](Link) -- any other comments
+   * Yihan -- [Link to Presentation](Link) -- any other comments
+   * Tiri -- [Link to Presentation](Link) -- any other comments
+   * Sean -- [Link to Presentation](Link) -- any other comments
+   * Samantha -- [Link to Presentation](Link) -- any other comments
 
 
 
