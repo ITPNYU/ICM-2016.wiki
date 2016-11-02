@@ -65,8 +65,7 @@ Note that those of you who did not present last week will present this week as i
   * Manning
   * Ye Lu
   * Ahmad
-  * Jinhee Temperature
-  * Jesal
+  * Jinhee Temperature (will use my laptop) 
   * Jaycee
 
 * Non-presenters
