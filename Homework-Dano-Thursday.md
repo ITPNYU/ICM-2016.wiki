@@ -54,7 +54,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 
 #### Questions ([example questions](Example-Questions))
-* Can you set ranges in the mic function? For example, I only want an ellipse to draw if a "C" note is played. 
+* <strike> Can you set ranges in the mic function? For example, I only want an ellipse to draw if a "C" note is played. </strike> problem solved.  
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
