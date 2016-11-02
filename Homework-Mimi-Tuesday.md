@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 
  
-#### Link to your Presentation
+#### Group 1
    * Alex -- [Link to Presentation](Link) -- any other comments
    * Brandon -- [Link to Presentation](Link) -- any other comments
    * Chloe -- [Link to Presentation](Link) -- any other comments
@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nouf -- [Link to Presentation](Link) -- any other comments
    * Paula -- [Link to Presentation](Link) -- any other comments
 
-#### Presenting Next Week
+#### Group B
    * Ziyu -- [Link to Presentation](Link) -- any other comments
    * Quiao -- [Link to Presentation](Link) -- any other comments
    * Younho -- [Link to Presentation](Link) -- any other comments
