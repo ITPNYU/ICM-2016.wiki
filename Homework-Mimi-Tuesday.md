@@ -19,17 +19,17 @@ A big part of learning at ITP is learning from each other. So share your work an
       * What are you unsure of? Conceptually and technically. 
 
 2. Try all the examples. Answer [these questions](https://docs.google.com/document/d/1nAPRKtfuMLVW0hgWQtUHVizbl1TzW4Tow5kattNFI50/edit#) about the Mobile example assigned to you. Post your answers to the Google Doc.
-   a. Alex + Quiao - Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
-   b. Chloe - Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
-   c. Brandon - Device Moved: [Code](http://alpha.editor.p5js.org/projects/SJdJr3Jxx) | [Mobile] (http://alpha.editor.p5js.org/embed/SJdJr3Jxx)
-   d. Chan - Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
-   e. Luqian - Device Shaken: [Code](http://alpha.editor.p5js.org/projects/rkmqU2Jee) | [Mobile](http://alpha.editor.p5js.org/embed/rkmqU2Jee)
-   f. Samantha - Mouse or Touch: [Code](http://alpha.editor.p5js.org/projects/HyXTInkex) | [Mobile](http://alpha.editor.p5js.org/embed/HyXTInkex)
-   g. Paula + Ziyu - Device Moved, Gravity: [Code](http://alpha.editor.p5js.org/projects/ByDPwh1gl) | [Mobile](http://alpha.editor.p5js.org/embed/ByDPwh1gl)
-   h. Tiri - Acceleration 3D: [Code](http://alpha.editor.p5js.org/projects/HJgLdnyel) | [Mobile](http://alpha.editor.p5js.org/embed/HJgLdnyel)
-   i. Sean + Younho - Device Shaken, Balls: [Code](http://alpha.editor.p5js.org/projects/HJgZKnkxe) | [Mobile](http://alpha.editor.p5js.org/embed/HJgZKnkxe)
-   f. Nouf - Geolocation: [Code](http://alpha.editor.p5js.org/projects/SJ4Lth1xe) | [Mobile](http://alpha.editor.p5js.org/embed/SJ4Lth1xe)
-   g. Yihan - Track Geolocation: [Code](http://alpha.editor.p5js.org/projects/HkZTtnJxg) | [Mobile](http://alpha.editor.p5js.org/embed/HkZTtnJxg)
+   1. Alex + Quiao - Simple Draw: [Code](http://alpha.editor.p5js.org/projects/SJJ1E2Jlx) | [Mobile](http://alpha.editor.p5js.org/embed/SJJ1E2Jlx)
+   1. Chloe - Multi-touch Draw: [Code](http://alpha.editor.p5js.org/projects/HkDY43yxl) | [Mobile](http://alpha.editor.p5js.org/embed/HkDY43yxl)
+   1. Brandon - Device Moved: [Code](http://alpha.editor.p5js.org/projects/SJdJr3Jxx) | [Mobile] (http://alpha.editor.p5js.org/embed/SJdJr3Jxx)
+   1. Chan - Device Turned: [Code](http://alpha.editor.p5js.org/projects/ryMwSnyxx) | [Mobile](http://alpha.editor.p5js.org/embed/ryMwSnyxx)
+   1. Luqian - Device Shaken: [Code](http://alpha.editor.p5js.org/projects/rkmqU2Jee) | [Mobile](http://alpha.editor.p5js.org/embed/rkmqU2Jee)
+   1. Samantha - Mouse or Touch: [Code](http://alpha.editor.p5js.org/projects/HyXTInkex) | [Mobile](http://alpha.editor.p5js.org/embed/HyXTInkex)
+   1. Paula + Ziyu - Device Moved, Gravity: [Code](http://alpha.editor.p5js.org/projects/ByDPwh1gl) | [Mobile](http://alpha.editor.p5js.org/embed/ByDPwh1gl)
+   1. Tiri - Acceleration 3D: [Code](http://alpha.editor.p5js.org/projects/HJgLdnyel) | [Mobile](http://alpha.editor.p5js.org/embed/HJgLdnyel)
+   1. Sean + Younho - Device Shaken, Balls: [Code](http://alpha.editor.p5js.org/projects/HJgZKnkxe) | [Mobile](http://alpha.editor.p5js.org/embed/HJgZKnkxe)
+   1. Nouf - Geolocation: [Code](http://alpha.editor.p5js.org/projects/SJ4Lth1xe) | [Mobile](http://alpha.editor.p5js.org/embed/SJ4Lth1xe)
+   1. Yihan - Track Geolocation: [Code](http://alpha.editor.p5js.org/projects/HkZTtnJxg) | [Mobile](http://alpha.editor.p5js.org/embed/HkZTtnJxg)
 
 3. Debugging Resources:
    * [Simulate Devices in Safari](http://osxdaily.com/2011/11/03/enable-the-develop-menu-in-safari/)
