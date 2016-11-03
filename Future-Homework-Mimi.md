@@ -8,10 +8,16 @@
    * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
    * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
-2. Kinectron + WEBGL
+2. Kinectron + WEBGL resources
    * [Kinectron Library](https://github.com/lisajamhoury/kinectron)
    * [Kinectron Cheatsheet from Dano](https://itp.nyu.edu/classes/dance-f16/kinect/)
    * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
+
+3. Examples
+   * [RGB, Depth and IR Cameras](http://alpha.editor.p5js.org/projects/SJg04hwxx)
+   * [Greenscreen](http://alpha.editor.p5js.org/projects/S1JE92Deg)
+   * [Skeleton](http://alpha.editor.p5js.org/projects/SJaa43Pxe)
+   * [Skeleton + WEBGL](http://alpha.editor.p5js.org/projects/Hyqas3wxx)
 
 #### Questions ([example questions](Example-Questions))
 
