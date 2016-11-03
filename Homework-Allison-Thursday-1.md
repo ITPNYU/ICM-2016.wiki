@@ -711,10 +711,10 @@ Inspiration
 
 ### Questions
 
-Add your questions here.
+I'm reading pixels, performing logic, and drawing shapes on running video. When I try to run something that works successfully on my desktop computer on my laptop computer, it doesn't seem to go. Is it likely I'm just asking p5 to do too much? -Dominic
 
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
 
-Dominic Barrett, [Blog Post](http://www.dominicbarrett.com/itpblog/?p=211), [Cloud Scan](http://alpha.editor.p5js.org/projects/rJ1peULee), [bonus meme!](http://alpha.editor.p5js.org/projects/rktNzvLge)
+Dominic Barrett, [Blog Post](http://www.dominicbarrett.com/itpblog/?p=211), [Cloud Scan](http://alpha.editor.p5js.org/projects/rJ1peULee), [*plus* bonus meme!](http://alpha.editor.p5js.org/projects/rktNzvLge)
