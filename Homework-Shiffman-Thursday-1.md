@@ -50,6 +50,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * questions
 - embedding iframes from alpha editor (I think it's a question of HTTP vs HTTPS?) - steph
 - Is there any way to change background gradation color with music
+- Is there any way to directly save a recording sound to web server？p5 can not play .wav file?
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
