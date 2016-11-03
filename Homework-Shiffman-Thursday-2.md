@@ -67,7 +67,7 @@ Note that those of you who did not present last week will present this week as i
   * Patrick -- 
   * Ji Young -- 
   * Jade -- 
-  * Eric --[Trippy III](https://alpha.editor.p5js.org/projects/HkJlUSOxl),[Blog in progress]
+  * Eric --[Trippy III](https://alpha.editor.p5js.org/projects/HkJlUSOxl), [Blog in progress](http://www.wenqili.com/blog/2016/11/03/icm-week-8-trippy-iii/)
 
 
 # Week 8
