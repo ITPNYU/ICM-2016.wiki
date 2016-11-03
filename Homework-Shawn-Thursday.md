@@ -61,7 +61,7 @@ Note that those of you who did not present last week will present this week as i
   * Nitish : [excruciating pointillism] (https://alpha.editor.p5js.org/full/HkJMK1_ee)
   * Scott : [video-musical sampler instrument] (https://alpha.editor.p5js.org/projects/Sk5FhRulx)
   * Pan Pan [week 9 sound](https://alpha.editor.p5js.org/projects/BJjwx4Oge), [week 9 video](https://alpha.editor.p5js.org/projects/HklmFqAJg)
-  * Alejandro [Camera Image and Video](https://alpha.editor.p5js.org/projects/BkmpYXuel)
+  * Alejandro [Camera Image and Keys](https://alpha.editor.p5js.org/projects/BkmpYXuel)
   * Manning [Oil Painting with particles](https://alpha.editor.p5js.org/projects/r1q4pPdlg)
   * Ye Lu
   * Ahmad
