@@ -62,7 +62,7 @@ Note that those of you who did not present last week will present this week as i
   * Scott
   * Pan Pan
   * Alejandro
-  * Manning
+  * Manning [Oil Painting with particles](https://alpha.editor.p5js.org/projects/r1q4pPdlg)
   * Ye Lu
   * Ahmad
   * Jinhee Temperature (will use my laptop) 
