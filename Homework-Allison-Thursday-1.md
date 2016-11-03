@@ -713,6 +713,8 @@ Inspiration
 
 I'm reading pixels, performing logic, and drawing shapes on running video. When I try to run something that works successfully on my desktop computer on my laptop computer, it doesn't seem to go. Is it likely I'm just asking p5 to do too much? -Dominic
 
+I'm wondering how saveFrames actually works? How should the callback be structured to access the array that it creates? https://p5js.org/reference/#/p5/saveFrames
+
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
