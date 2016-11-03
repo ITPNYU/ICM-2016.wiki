@@ -549,8 +549,11 @@ Inspiration
 ### Questions
 
 Add your questions here.
+* DOLS: Can we use the MousePress function to change images used as textures?  I'm guessing this can be done by changing the name of the "string/file name" when the mouse is clicked with a callback function, but I couldn't get it to work...
 
 ### Homework links
 
 Add links to your homework (blog post and sketch) here.
 * Yutong Zhang(Carlie) -- [Particles Moving Painting w/ mic sound](https://alpha.editor.p5js.org/projects/ryIUuPuxe), [Particles Line Painting w/ mic sound](https://alpha.editor.p5js.org/projects/HyWWi_Oex)
+* So cool CARLIE!!!!
+* Chester Dols -- [GumbyCube] (https://alpha.editor.p5js.org/full/rkC9rlYel)
