@@ -12,6 +12,7 @@
    * [Kinectron Library](https://github.com/lisajamhoury/kinectron)
    * [Kinectron Cheatsheet from Dano](https://itp.nyu.edu/classes/dance-f16/kinect/)
    * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
+   * [Open Issues with WEBGL in p5](https://github.com/processing/p5.js/issues?page=1&q=webgl&utf8=%E2%9C%93)
 
 3. Examples
    * [RGB, Depth and IR Cameras](http://alpha.editor.p5js.org/projects/SJg04hwxx)
