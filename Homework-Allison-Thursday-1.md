@@ -722,4 +722,4 @@ Add links to your homework (blog post and sketch) here.
 * Jacquelyn Zen - [Snow Scene] (https://alpha.editor.p5js.org/projects/rkHBJXEgg)
 * Jeff Park - [visualizerz - warning: prob real slow] (https://alpha.editor.p5js.org/full/r10H_aPle) Might need a reload if it doesnt work the first time. 
 * Chris Hall - [Brightness Theremin] (https://alpha.editor.p5js.org/projects/Skz8F7_gg) - Using your webcam brightness to change theremin sound, [Blog Post] (http://www.chrissyelie.com/2016/11/03/brightness-theremin/)
-* Mona Kim - Flag mirror (https://alpha.editor.p5js.org/projects/By9E3__ex)
+* Mona Kim - [Flag mirror] (https://alpha.editor.p5js.org/projects/By9E3__ex)
