@@ -730,3 +730,4 @@ Add links to your homework (blog post and sketch) here.
 * Lindsey Piscitell, [Blog Post] (http://www.lindseypiscitell.com/2016/11/03/icm-week-8-working-with-media/), [Zen Drumph] (https://alpha.editor.p5js.org/projects/BkqX4ulx)
 * Lindsey Daniels, [Exquisite Corpses](https://alpha.editor.p5js.org/projects/B16rwnueg)
 * Steven Simon - [Interactive Comic Book](http://stevenraysimon.com/itp/compMedia.html)
+* Yueping Wang - [Color Tracker] (https://alpha.editor.p5js.org/embed/rJtqS1Kxe)
