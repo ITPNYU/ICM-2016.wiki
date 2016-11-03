@@ -49,6 +49,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 #### Questions ([example questions](Example-Questions))
 * questions
 - embedding iframes from alpha editor (I think it's a question of HTTP vs HTTPS?) - steph
+- Is there any way to change background gradation color with music
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
