@@ -73,7 +73,7 @@ Note that those of you who did not present last week will present this week as i
    - Daniella Garcia: 
    - Dror Ayalon: 
    - Elizabeth White 
-   - Jina Jung 
+   - Jina Jung [The nutcracker] (https://alpha.editor.p5js.org/projects/S1p3q1txl)
    - Jixuan Sun
    - Sharif Al-hadidi 
 
