@@ -550,7 +550,7 @@ Inspiration
 
 Add your questions here.
 * DOLS: Can we use the MousePress function to change images used as textures?  I'm guessing this can be done by changing the name of the "string/file name" when the mouse is clicked with a callback function, but I couldn't get it to work...
-* David: Is there a way we call us images from an API to draw into an object?
+* David: Is there a way we can call images from an API into a drawn object?
 
 ### Homework links
 
