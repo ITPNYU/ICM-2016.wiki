@@ -717,3 +717,4 @@ Add your questions here.
 
 Add links to your homework (blog post and sketch) here.
 
+Dominic Barrett, [Blog Post](http://www.dominicbarrett.com/itpblog/?p=211), [Cloud Scan](http://alpha.editor.p5js.org/projects/rJ1peULee), [bonus meme!](http://alpha.editor.p5js.org/projects/rktNzvLge)
