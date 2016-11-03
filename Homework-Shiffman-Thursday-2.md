@@ -54,7 +54,7 @@ Note that those of you who did not present last week will present this week as i
   * Jenny -- [Sketch in progress](http://alpha.editor.p5js.org/embed/HkZ-Iswgx), [Blog Post](http://jlimetc.tumblr.com/post/152658438097/agent-216)
   * Or -- [Mask](https://juniorxsound.github.io/Mirror/)
   * Ishaan -- 
-  * Hayley -- [TypingPiano](https://alpha.editor.p5js.org/projects/Bkn-96Ogg)[Blog]
+  * Hayley -- [TypingPiano](https://alpha.editor.p5js.org/projects/Bkn-96Ogg), [Blog]
   * Dorothy -- 
   * Grant -- [Code] (https://alpha.editor.p5js.org/projects/ry-gmnugg), [Blog] (http://www.grantalanhenry.com/2016/11/03/the-cubs-win/)
   * Yanlin -- 
