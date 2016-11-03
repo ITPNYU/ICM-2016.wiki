@@ -68,7 +68,7 @@ Note that those of you who did not present last week will present this week as i
    - Shelley Hu" 
    - Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/SydM94Ogx)
 * Non-presenters
-   - Kar Rosen  
+   - Kar Rosen  [Blog](http://www.karrosen.com/2016/10/31/icm-week-9-pretty-as-a-picture/) [Sketch](https://alpha.editor.p5js.org/projects/rJgp3Bgge) 
    - Chetan Hasabnis: Enable Strangers to communicate through expressive art. Immersive experience using kinect to track hand/ body gestures.
    - Daniella Garcia: 
    - Dror Ayalon: 
