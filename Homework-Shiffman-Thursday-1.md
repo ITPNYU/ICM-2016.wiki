@@ -65,7 +65,7 @@ Note that those of you who did not present last week will present this week as i
 * Non-presenters
   * rushali
   - teresa
-  * miao 
+  * miao [blog](http://www.miao-tian.net/2016/11/03/layers-of-sound/),[code](https://alpha.editor.p5js.org/projects/rJOnhGule)
   - cris [live](http://3laab.com/blur/), [code](https://github.com/cvalenzuela/15stepsinthecity)
   - sebastian
   - ellen 
