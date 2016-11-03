@@ -792,7 +792,7 @@ a title in mind. Document your proposal on your blog and post a link to it below
 
 Add a link to your final project proposal below.
 
-Bryan - I'm down to trade with someone from group 1. let me know!
+#### Bryan - I'm down to trade with someone from group 1. let me know!
 
 #### Group 1: November 10th
 
