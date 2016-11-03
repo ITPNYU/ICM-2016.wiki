@@ -58,7 +58,7 @@ Note that those of you who did not present last week will present this week as i
 
 * Presenters
   * Akmyrat
-  * Nitish : excruciating pointillism (https://alpha.editor.p5js.org/full/HkJMK1_ee)
+  * Nitish : [excruciating pointillism] (https://alpha.editor.p5js.org/full/HkJMK1_ee)
   * Scott
   * Pan Pan
   * Alejandro
