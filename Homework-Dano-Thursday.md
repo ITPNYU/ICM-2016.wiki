@@ -62,7 +62,7 @@ Note that those of you who did not present last week will present this week as i
    - Alex Fast
    - Jingru Yin 
    - Kenzo Nakamura 
-   - Oriana Neidecker [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)
+   - Oriana Neidecker [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)[Blog](http://www.orianan.com/2016/11/02/watcher/)
    - Roi Lev 
    - Vesna Djokic 
    - Shelley Hu" 
