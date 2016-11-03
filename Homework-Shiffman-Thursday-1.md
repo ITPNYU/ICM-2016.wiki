@@ -62,7 +62,7 @@ Note that those of you who did not present last week will present this week as i
   - annie - [blog](http://www.sseyyo.com/2016/11/03/week-9-video-and-sound/), [sketch](https://alpha.editor.p5js.org/projects/HksDUPLxg)
   - lin - [blog](http://www.linyang.info/2016/11/03/icm-week-9/), [sketch](https://alpha.editor.p5js.org/projects/SJ3Q2Lull)
   - yeseul 
-  - shivanku 
+  - shivanku - [Error](https://alpha.editor.p5js.org/projects/SJ7LKFuee), [Other Stuff](https://alpha.editor.p5js.org/projects/SyYUm8dlx)
   - stephanie - [blog post-idea](http://anotheridea.co/2016/11/02/bird-sounds-in-c/), [blog post-interface](http://anotheridea.co/2016/11/02/sound-notation/), [code](https://alpha.editor.p5js.org/projects/B1eO_1_lg);
 * Non-presenters
   * rushali
