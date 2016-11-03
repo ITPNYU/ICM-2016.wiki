@@ -721,4 +721,4 @@ Add links to your homework (blog post and sketch) here.
 * Bryan Hsu, [Blog Post](http://www.bryanhsu.com/blog/2016/11/2/intro-to-comp-media-drivr-prototype), [driVR prototype](https://alpha.editor.p5js.org/projects/HkvSGxPll)
 * Jacquelyn Zen - [Snow Scene] (https://alpha.editor.p5js.org/projects/rkHBJXEgg)
 * Jeff Park - [visualizerz - warning: prob real slow] (https://alpha.editor.p5js.org/full/r10H_aPle) Might need a reload if it doesnt work the first time. 
-* Chris Hall - [Brightness Theremin]-  (https://alpha.editor.p5js.org/projects/Skz8F7_gg) Using your webcam brightness to change theremin sound, [Blog Post] (http://www.chrissyelie.com/2016/11/03/brightness-theremin/)
+* Chris Hall - [Brightness Theremin] (https://alpha.editor.p5js.org/projects/Skz8F7_gg) - Using your webcam brightness to change theremin sound, [Blog Post] (http://www.chrissyelie.com/2016/11/03/brightness-theremin/)
