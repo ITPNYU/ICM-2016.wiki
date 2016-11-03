@@ -70,7 +70,7 @@ Note that those of you who did not present last week will present this week as i
   * miao [blog](http://www.miao-tian.net/2016/11/03/layers-of-sound/),[code](https://alpha.editor.p5js.org/projects/rJOnhGule)
   - cris [live](http://3laab.com/blur/), [code](https://github.com/cvalenzuela/15stepsinthecity)
   - sebastian
-  - ellen 
+  - ellen [Sketch](https://alpha.editor.p5js.org/projects/BynTRVull)
   * diana [Blog](http://kyungana.com/2016/11/03/week9_kissing-the-rain/), [Code](https://alpha.editor.p5js.org/projects/ryRUPfuex)
   - amanda 
 
