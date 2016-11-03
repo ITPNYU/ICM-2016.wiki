@@ -61,7 +61,7 @@ Note that those of you who did not present last week will present this week as i
 * Non-presenters
   * Alexia --
   * Katie -- [Rains With Sound] (https://alpha.editor.p5js.org/projects/rydwdwbgl), [Cubs Photobooth] (https://alpha.editor.p5js.org/projects/S10dtGOgl), [Almost Immediately] (http://www.katattakacs.com/itp/2016/11/03/when-media-works-immediately/)
-  * Yun -- 
+  * Yun -- [Particle Sound Visualizer] (https://alpha.editor.p5js.org/embed/SyC7uyFex), [Blog] (http://www.seetheunseen.xyz/2016/11/03/icm-w9_particle-music-visualizer/)
   * Mint -- 
   * Roxanne --         
   * Patrick -- 
