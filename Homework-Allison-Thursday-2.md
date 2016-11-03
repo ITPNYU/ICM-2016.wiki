@@ -561,3 +561,4 @@ Add links to your homework (blog post and sketch) here.
 * David Temchulla --- [basketball] (https://alpha.editor.p5js.org/projects/rJTLAfLgl)
 * Yuhan--- [dancinfg Shiffman] (https://alpha.editor.p5js.org/projects/r1irQxFex)
 * Dani --- [Think Inside the Box] (https://alpha.editor.p5js.org/projects/rJcwTbYxl)
+* Nate --- [Dot-matrix Webcam] (https://alpha.editor.p5js.org/projects/rJMQi6dxl)
