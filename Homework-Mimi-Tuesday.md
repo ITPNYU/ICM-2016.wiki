@@ -128,6 +128,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Sean Kim [ICM W9: self portrait] https://alpha.editor.p5js.org/projects/HkyxhEWel
    * Paula Leonvendagar [Dreams] http://alpha.editor.p5js.org/projects/ryQScNLgg (There is the code but it is not loading it, I´ve work in the downloaded vertion of P5).
    * Chloe Gao [Female in MoMA] http://itp.cgao.me/itp/icm/2016/10/31/ICM-week9.html (There is the code but it is not loading it, I´ve work in the downloaded vertion of P5).
+   * Nouf Aljowaysir [Twit Twit Trump;] (http://www.noufaljo.com/?p=91) -- not sure how to post nodejs files
 
 ## Week 8
 1. TEST YOURSELF
