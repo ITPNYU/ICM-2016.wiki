@@ -65,7 +65,7 @@ Note that those of you who did not present last week will present this week as i
   * Mint -- 
   * Roxanne --         
   * Patrick -- 
-  * Ji Young -- 
+  * Ji Young -- [Music Visualizer] (https://alpha.editor.p5js.org/projects/SyjlNZKle)
   * Jade -- 
   * Eric --[Trippy III](https://alpha.editor.p5js.org/projects/HkJlUSOxl), [Blog in progress](http://www.wenqili.com/blog/2016/11/03/icm-week-8-trippy-iii/)
 
