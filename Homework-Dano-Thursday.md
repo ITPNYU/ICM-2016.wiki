@@ -61,7 +61,7 @@ Note that those of you who did not present last week will present this week as i
 * Presenters
    - Alex Fast [Check out the Blog for the actual content] (http://www.alexfast.net/2016/11/03/genre-and-p5/)and [here is a link to the code] (https://alpha.editor.p5js.org/projects/rySUp6Pxx)
    - Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HJII8Huxe)
-   - Kenzo Nakamura 
+   - Kenzo Nakamura [Sketch] (https://alpha.editor.p5js.org/projects/S1gGWbuex)
    - Oriana Neidecker [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)[Blog](http://www.orianan.com/2016/11/02/watcher/)
    - Roi Lev 
    - Vesna Djokic 
