@@ -56,7 +56,7 @@ Note that those of you who did not present last week will present this week as i
   * Ishaan -- 
   * Hayley -
   * Dorothy -- 
-  * Grant --
+  * Grant -- [Code] (https://alpha.editor.p5js.org/projects/ry-gmnugg), [Blog] (http://www.grantalanhenry.com/2016/11/03/the-cubs-win/)
   * Yanlin -- 
 * Non-presenters
   * Alexia --
