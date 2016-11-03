@@ -52,7 +52,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 Note that those of you who did not present last week will present this week as indicated below.
 * Presenters
   * Jenny -- [Sketch in progress](http://alpha.editor.p5js.org/embed/HkZ-Iswgx), [Blog Post](http://jlimetc.tumblr.com/post/152658438097/agent-216)
-  * Ishaan -- 
+  * Ishaan -- [Ritual Interactive Visualizer] (https://alpha.editor.p5js.org/full/BJ-tpQuxl)
   * Hayley -- [TypingPiano](https://alpha.editor.p5js.org/projects/Bkn-96Ogg), [Blog]
   * Dorothy -- 
   * Grant -- [Code] (https://alpha.editor.p5js.org/projects/ry-gmnugg), [Blog] (http://www.grantalanhenry.com/2016/11/03/the-cubs-win/)
