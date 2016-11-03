@@ -57,7 +57,7 @@ Note that those of you who did not present last week will present this week as i
   * Dorothy -- 
   * Grant -- [Code] (https://alpha.editor.p5js.org/projects/ry-gmnugg), [Blog] (http://www.grantalanhenry.com/2016/11/03/the-cubs-win/)
   * Or -- [Mask](https://juniorxsound.github.io/Mirror/)
-  * Yanlin -- 
+  * Yanlin -- |||(https://alpha.editor.p5js.org/projects/rkCqilKgx)
 * Non-presenters
   * Alexia --
   * Katie -- [Rains With Sound] (https://alpha.editor.p5js.org/projects/rydwdwbgl), [Cubs Photobooth] (https://alpha.editor.p5js.org/projects/S10dtGOgl), [Almost Immediately] (http://www.katattakacs.com/itp/2016/11/03/when-media-works-immediately/)
