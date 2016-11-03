@@ -57,7 +57,7 @@ Note that those of you who did not present last week will present this week as i
 * Presenters
   * melissa
   - yuan [code](https://alpha.editor.p5js.org/projects/SkKBm3wex)
-  - ariana 
+  - ariana: http://www.arianavassilopoulou.com/2016/11/03/video/
   - tong - [blog](http://www.xitongxu.com/2016/11/03/dancing-clocks/) , [sketch] (https://alpha.editor.p5js.org/projects/ryl2IZule)
   - annie - [blog](http://www.sseyyo.com/2016/11/03/week-9-video-and-sound/), [sketch](https://alpha.editor.p5js.org/projects/HksDUPLxg)
   - lin - [blog](http://www.linyang.info/2016/11/03/icm-week-9/), [sketch](https://alpha.editor.p5js.org/projects/SJ3Q2Lull)
