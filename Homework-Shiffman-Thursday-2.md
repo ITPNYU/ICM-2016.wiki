@@ -46,6 +46,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 #### Questions ([example questions](Example-Questions))
 * questions
+  - In AudioIn, stop() function doesn't work saying it is not defined
 
 ### Add Link Your Homework
 Note that those of you who did not present last week will present this week as indicated below.
