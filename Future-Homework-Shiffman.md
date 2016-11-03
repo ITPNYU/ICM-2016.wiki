@@ -6,18 +6,17 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   4. Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
 ### What you need to do now:
-1. Create a blog post documenting your idea for a final project and be prepared to present the idea in class.  Your proposal should include the following (though feel free to use this as loose guidelines, you can document your idea however you see fit.)
-  * Title
-  * One sentence answering: "What is it?"
-  * Written description of the idea.
-    * How did you become interested in this idea?
-    * What is the audience?
-    * What questions do you have for the class (conceptual or technical)?
-  * Visual material (images, videos, hand-drawn sketches etc.) that demonstrate your idea. 
-  * Links to any projects or references that inspired you.
-  * Links to in progress sketches that demonstrates any part of the idea.
-  * Questions for the class (conceptual or technical)
-2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
+1. Final Project Proposals: a few minutes of slides, sketches...something to ILLUSTRATE what's in your head.  
+   * **Collect inspirations**: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: drawings, images, videos, sounds, text
+   * **Collect code**: your own sketches and/or other people's sketches.
+   * **Collect ideas for title**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically. 
+
+2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
-  * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
+  * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
