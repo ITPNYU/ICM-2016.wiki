@@ -67,6 +67,7 @@ Note that those of you who did not present last week will present this week as i
   * Ahmad
   * Jinhee Temperature (will use my laptop) 
   * Jaycee
+  * Jesal [Excuse Me Miss] (https://alpha.editor.p5js.org/projects/r1I1n0_ll)
 
 * Non-presenters
   * Regina [Badly edited Magician] (http://alpha.editor.p5js.org/projects/SJQ_Dj1ee)
