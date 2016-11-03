@@ -66,7 +66,7 @@ Note that those of you who did not present last week will present this week as i
    - Roi Lev 
    - Vesna Djokic 
    - Shelley Hu" 
-   - Zhuoxi Song (https://alpha.editor.p5js.org/projects/SydM94Ogx)
+   - Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/SydM94Ogx)
 * Non-presenters
    - Kar Rosen  
    - Chetan Hasabnis
