@@ -732,3 +732,4 @@ Add links to your homework (blog post and sketch) here.
 * Steven Simon - [Interactive Comic Book](http://stevenraysimon.com/itp/compMedia.html)
 * Yueping Wang - [Color Tracker] (https://alpha.editor.p5js.org/embed/rJtqS1Kxe)
 * Richard Lapham - [blog] (http://www.richardlaphamblog.com/2016/11/03/space-odyssey/)
+* Pilar Gómez [Conversaciones](https://alpha.editor.p5js.org/projects/rJbbdyKle)
