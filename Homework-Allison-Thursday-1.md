@@ -722,3 +722,4 @@ Dominic Barrett, [Blog Post](http://www.dominicbarrett.com/itpblog/?p=211), [Clo
 Bryan Hsu, [Blog Post](http://www.bryanhsu.com/blog/2016/11/2/intro-to-comp-media-drivr-prototype), [driVR prototype](https://alpha.editor.p5js.org/projects/HkvSGxPll)
 
 * Jacquelyn Zen - [Snow Scene] (https://alpha.editor.p5js.org/projects/rkHBJXEgg)
+* Jeff Park - [visualizerz - warning: prob real slow] (https://alpha.editor.p5js.org/full/r10H_aPle)
