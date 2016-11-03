@@ -55,7 +55,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 Note that those of you who did not present last week will present this week as indicated below.
 * Presenters
   * melissa
-  - yuan 
+  - yuan [code](https://alpha.editor.p5js.org/projects/SkKBm3wex)
   - ariana 
   - tong - [blog](http://www.xitongxu.com/2016/11/03/dancing-clocks/) , [sketch] (https://alpha.editor.p5js.org/projects/ryl2IZule)
   - annie - [blog](http://www.sseyyo.com/2016/11/03/week-9-video-and-sound/), [sketch](https://alpha.editor.p5js.org/projects/HksDUPLxg)
