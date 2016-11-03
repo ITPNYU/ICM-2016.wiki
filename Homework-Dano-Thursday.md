@@ -63,7 +63,7 @@ Note that those of you who did not present last week will present this week as i
    - Jingru Yin [sketch](https://alpha.editor.p5js.org/projects/HJII8Huxe)
    - Kenzo Nakamura [Sketch] (https://alpha.editor.p5js.org/projects/S1gGWbuex)
    - Oriana Neidecker [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)[Blog](http://www.orianan.com/2016/11/02/watcher/)
-   - Roi Lev 
+   - Roi Lev - [The Marionette](http://www.roilev.com/2016/11/03/the-marionette-working-with-the-kincet/) 
    - Vesna Djokic 
    - Shelley Hu" 
    - Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/SydM94Ogx)
