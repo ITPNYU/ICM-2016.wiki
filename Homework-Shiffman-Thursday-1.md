@@ -66,7 +66,7 @@ Note that those of you who did not present last week will present this week as i
   * rushali
   - teresa
   * miao 
-  - cris
+  - cris [live](http://3laab.com/blur/), [code](https://github.com/cvalenzuela/15stepsinthecity)
   - sebastian
   - ellen 
   * diana 
