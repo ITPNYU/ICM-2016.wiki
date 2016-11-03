@@ -733,3 +733,83 @@ Add links to your homework (blog post and sketch) here.
 * Yueping Wang - [RGB Tracker] (https://alpha.editor.p5js.org/embed/rJKOcJKxx)
 * Richard Lapham - [blog] (http://www.richardlaphamblog.com/2016/11/03/space-odyssey/)
 * Pilar Gómez [Conversaciones](https://alpha.editor.p5js.org/projects/rJbbdyKle)
+
+## Week 10
+
+### Mobile notes
+
+* [Allison's notes on
+  mobile](http://creative-coding.decontextualize.com/mobile/) (note: somewhat
+  out-of-date, includes unnecessary notes on remote development)
+
+Examples from class:
+
+* [touchIsDown](http://alpha.editor.p5js.org/projects/HyiehWOeg)
+* [touchX and touchY](http://alpha.editor.p5js.org/projects/By0rRZ_xg)
+* [Touch callbacks](http://alpha.editor.p5js.org/projects/BJ2E1fdll)
+* [Multitouch](http://alpha.editor.p5js.org/projects/SkHh1zOlx)
+* [Device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
+
+Other examples and notes on [the class
+syllabus](https://github.com/ITPNYU/ICM-2016).
+
+### Review for next week
+
+* [Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+* [Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
+
+### Final project advice
+
+Your final project should demonstrate mastery of the technical content of the
+class. You should develop an idea that is of interest to you and serves to
+advance your own research or artistic practice. Some advice:
+
+* Make the smallest project possible (but no smaller). Be mindful of your own
+  capabilities and the amount of time you can reasonably devote to the project. A
+  smaller project that works well and clearly expresses an idea or proves a point
+  is much better than an incomplete attempt at a larger project.
+* Consider your audience. Who are you making the project for? How do you expect
+  your audience to interact with your piece? What will their experience be like?
+  Think about making a project intended just for you, or for a friend, or a small
+  community. You don't have to make something intended for a general audience.
+
+Keep in mind that you are encouraged to collaborate on your final project. You
+can do this with anyone in any ICM section. You can also combine your project with
+your final project for Physical Computing (or another class). In either case, make
+sure it's clear from your documentation who your collaborators are and what other
+classes you're targeting with the project.
+
+### Final project proposal
+
+For next week, create a proposal for your final project. Be prepared to present
+for a few minutes on your idea, preferably with visual aid. Show us your
+inspirations or make a prototype (even if it's just on paper). Have an idea for
+a title in mind. Document your proposal on your blog and post a link to it below.
+
+[Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
+
+### Links to proposals
+
+Add a link to your final project proposal below.
+
+#### Group 1: November 10th
+
+* Steven
+* Mona
+* Jacquelyn
+* Pilar
+* Chris
+* Grau
+* Jeff
+* Lindsey P.
+
+#### Group 2: November 17th
+
+* Richard
+* Anne-Michelle
+* Dominic
+* Bryan
+* Yueping
+* Siman
+* Laura
+* Lindsey D.
