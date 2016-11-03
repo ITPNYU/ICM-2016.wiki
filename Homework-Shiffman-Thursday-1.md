@@ -57,7 +57,7 @@ Note that those of you who did not present last week will present this week as i
   - yuan 
   - ariana 
   - tong -
-  - annie -
+  - annie - [blog](http://www.sseyyo.com/2016/11/03/week-9-video-and-sound/), [sketch](https://alpha.editor.p5js.org/projects/HksDUPLxg)
   - lin - 
   - yeseul 
   - shivanku 
