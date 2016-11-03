@@ -72,7 +72,7 @@ Note that those of you who did not present last week will present this week as i
    - Chetan Hasabnis: Enable Strangers to communicate through expressive art. Immersive experience using kinect to track hand/ body gestures.
    - Daniella Garcia: 
    - Dror Ayalon: 
-   - Elizabeth White 
+   - Elizabeth White [Sarah] (https://alpha.editor.p5js.org/full/Sk_URTDgx)
    - Jina Jung [The nutcracker] (https://alpha.editor.p5js.org/projects/S1p3q1txl)
    - Jixuan Sun
    - Sharif Al-hadidi 
