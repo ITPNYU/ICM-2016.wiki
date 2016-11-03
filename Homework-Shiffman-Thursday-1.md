@@ -70,7 +70,7 @@ Note that those of you who did not present last week will present this week as i
   - cris [live](http://3laab.com/blur/), [code](https://github.com/cvalenzuela/15stepsinthecity)
   - sebastian
   - ellen 
-  * diana 
+  * diana [Blog](http://kyungana.com/2016/11/03/week9_kissing-the-rain/), [Code](https://alpha.editor.p5js.org/projects/ryRUPfuex)
   - amanda 
 
 # Week 8
