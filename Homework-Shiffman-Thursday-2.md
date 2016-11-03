@@ -52,7 +52,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 Note that those of you who did not present last week will present this week as indicated below.
 * Presenters
   * Jenny -- [Sketch in progress](http://alpha.editor.p5js.org/embed/HkZ-Iswgx), [Blog Post](http://jlimetc.tumblr.com/post/152658438097/agent-216)
-  * Or --
+  * Or -- [Mask](https://juniorxsound.github.io/Mirror/)
   * Ishaan -- 
   * Hayley -
   * Dorothy -- 
