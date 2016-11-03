@@ -801,13 +801,13 @@ Add a link to your final project proposal below.
 * Chris
 * Grau
 * Jeff
-* Lindsey P.
+* Dominic
 
 #### Group 2: November 17th
 
 * Richard
 * Anne-Michelle
-* Dominic
+* Lindsey P.
 * Bryan
 * Yueping
 * Siman
