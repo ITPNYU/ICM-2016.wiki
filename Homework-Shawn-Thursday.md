@@ -59,7 +59,7 @@ Note that those of you who did not present last week will present this week as i
 * Presenters
   * Akmyrat
   * Nitish : [excruciating pointillism] (https://alpha.editor.p5js.org/full/HkJMK1_ee)
-  * Scott
+  * Scott : [video-musical sampler instrument] (https://alpha.editor.p5js.org/projects/Sk5FhRulx)
   * Pan Pan [week 9 sound](https://alpha.editor.p5js.org/projects/BJjwx4Oge), [week 9 video](https://alpha.editor.p5js.org/projects/HklmFqAJg)
   * Alejandro
   * Manning [Oil Painting with particles](https://alpha.editor.p5js.org/projects/r1q4pPdlg)
