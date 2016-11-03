@@ -63,7 +63,7 @@ Note that those of you who did not present last week will present this week as i
   * Pan Pan [week 9 sound](https://alpha.editor.p5js.org/projects/BJjwx4Oge), [week 9 video](https://alpha.editor.p5js.org/projects/HklmFqAJg)
   * Alejandro [Camera Image and Keys](https://alpha.editor.p5js.org/projects/BkmpYXuel)
   * Manning [Oil Painting with particles](https://alpha.editor.p5js.org/projects/r1q4pPdlg)
-  * Ye Lu
+  * Ye Lu [rain falling](https://alpha.editor.p5js.org/projects/SkzY73uee)
   * Ahmad
   * Jinhee Temperature (will use my laptop) 
   * Jaycee
