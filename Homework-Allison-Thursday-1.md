@@ -727,4 +727,4 @@ Add links to your homework (blog post and sketch) here.
 * Anne-Michelle Gallero - [Film Noir] (https://alpha.editor.p5js.org/projects/HJLT0L_xg), [Blog] (http://www.a-m-gallero.com/2016/11/03/icm-week-8-sound-and-film-noir/)
 * Lindsey Piscitell, [Blog Post] (http://www.lindseypiscitell.com/2016/11/03/icm-week-8-working-with-media/), [Zen Drumph] (https://alpha.editor.p5js.org/projects/BkqX4ulx)
 * Lindsey Daniels, [Exquisite Corpses](https://alpha.editor.p5js.org/projects/B16rwnueg)
-* Richard Lapham [blog](http://www.richardlaphamblog.com/2016/11/03/space-odyssey/)
+* Steven Simon - [Interactive Comic Book](http://stevenraysimon.com/itp/compMedia.html)
