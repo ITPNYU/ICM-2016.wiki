@@ -35,8 +35,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Kenzo Nakamura
    - Jina Jung 
    - Shelley Hu 
-   - Roi Lev 
    - Jixuan Sun
+   - Roi Lev 
    - Chetan Hasabnis
   * Presenters    11/17
    - Kar Rosen  
