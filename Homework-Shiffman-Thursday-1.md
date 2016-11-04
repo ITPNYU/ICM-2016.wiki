@@ -22,16 +22,30 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
    * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
+2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
 
 #### Presenters 11/10
-  - 
+- yuan
+- diana
+- cris
+- teresa
+- sebastian
+- rushali
+- amanda
+- yeseul
+- melissa
 
 #### Presenters 11/17
-  -  
-
-2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
+- ariana
+- ellen
+- miao
+- annie
+- tong
+- shivanku
+- stephanie
+- lin
 
 ## Week 9
 
