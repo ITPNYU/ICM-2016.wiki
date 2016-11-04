@@ -30,7 +30,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 ### Final Project Proposals
 
-**  * Presenters  11/10**
+
+#### Presenters  11/10
    - Oriana Neidecker 
    - Jingru Yin 
    - Kenzo Nakamura
@@ -40,7 +41,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Roi Lev 
    - Chetan Hasabnis
 
- ** * Presenters    11/17**
+#### Presenters    11/17
    - Kar Rosen  
    - Vesna Djokic
    - Daniella Garcia: 
