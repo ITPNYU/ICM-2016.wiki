@@ -29,10 +29,28 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
-  * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
+  * Presenters  11/10
+   - Oriana Neidecker 
+   - Jingru Yin 
+   - Kenzo Nakamura
+   - Jina Jung 
+   - Shelley Hu 
+   - Roi Lev 
+   - Jixuan Sun
+   - Chetan Hasabnis
+  * Presenters    11/17
+   - Kar Rosen  
+   - Vesna Djokic
+   - Daniella Garcia: 
+   - Dror Ayalon:
+   - Elizabeth White 
+   - Alex Fast 
+   - Zhuoxi Song 
+   - Sharif Al-hadidi 
 
 
-# Week 9
+
+# Week 9 
 
 ##Editing your p5.js outside of the web editor.
 
