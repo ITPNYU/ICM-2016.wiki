@@ -71,7 +71,7 @@ Note that those of you who did not present last week will present this week as i
    - Kar Rosen  [Blog](http://www.karrosen.com/2016/10/31/icm-week-9-pretty-as-a-picture/) [Sketch](https://alpha.editor.p5js.org/projects/rJgp3Bgge) 
    - Chetan Hasabnis: Enable Strangers to communicate through expressive art. Immersive experience using kinect to track hand/ body gestures.
    - Daniella Garcia: 
-   - Dror Ayalon: 
+   - Dror Ayalon: [post](http://www.itp.drorayalon.com/2016/11/04/video-manipulations/) + [video](https://vimeo.com/190214877) + [video](https://vimeo.com/190219064)
    - Elizabeth White [Sarah] (https://alpha.editor.p5js.org/full/Sk_URTDgx) and [Blog Post] (http://www.elizabethwhiteitp.com/2016/11/03/video-manipulation-in-p5-js/)
    - Jina Jung [The nutcracker] (https://alpha.editor.p5js.org/projects/S1p3q1txl)
    - Jixuan Sun
