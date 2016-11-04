@@ -27,25 +27,25 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 ### Final Project Proposals
 
 #### Presenters 11/10
-- yuan
-- diana
-- cris
-- teresa
-- sebastian
-- rushali
-- amanda
-- yeseul
-- melissa
+- yuan --
+- diana --
+- cris --
+- teresa --
+- sebastian --
+- rushali --
+- amanda --
+- yeseul --
+- melissa --
 
 #### Presenters 11/17
-- ariana
-- ellen
-- miao
-- annie
-- tong
-- shivanku
-- stephanie
-- lin
+- ariana --
+- ellen --
+- miao --
+- annie --
+- tong --
+- shivanku --
+- stephanie --
+- lin --
 
 ## Week 9
 
