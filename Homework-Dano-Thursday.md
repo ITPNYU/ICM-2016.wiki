@@ -29,7 +29,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
-  * Presenters  11/10
+
+**  * Presenters  11/10**
    - Oriana Neidecker 
    - Jingru Yin 
    - Kenzo Nakamura
@@ -38,7 +39,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Jixuan Sun
    - Roi Lev 
    - Chetan Hasabnis
-  * Presenters    11/17
+
+ ** * Presenters    11/17**
    - Kar Rosen  
    - Vesna Djokic
    - Daniella Garcia: 
