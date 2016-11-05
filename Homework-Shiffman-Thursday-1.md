@@ -47,8 +47,9 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - stephanie --
 - lin --
 
-## Questions
+#### Questions
 - How do I get my kinect 1 working with processing3? [I am not finding the kinect](https://github.com/shiffman/OpenKinect-for-Processing/issues/88#issuecomment-258628535)
+
 ## Week 9
 
 Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
