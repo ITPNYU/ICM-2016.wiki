@@ -279,6 +279,7 @@ Link to your homework assignments here.
 * David --- [Function w Mountains] (http://alpha.editor.p5js.org/projects/B1xKny9a)
 * Dimos -- [Mastermind Game] (https://alpha.editor.p5js.org/projects/r1BlT161e)
 * Kripchak -- [Trees!!!](http://alpha.editor.p5js.org/projects/ry_fEgoJg), [blog](http://www.kripchak.com/2016/10/24/icm-week-3-2/)
+* Nate -- [The Expanse of Space](https://alpha.editor.p5js.org/full/HJer6Dtxx)
 
 ## Week 5
 
