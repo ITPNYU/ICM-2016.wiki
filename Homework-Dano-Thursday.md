@@ -42,7 +42,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Chetan Hasabnis
 
 #### Presenters    11/17
-   - Kar Rosen  
+   - Kar Rosen  [Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)
    - Vesna Djokic
    - Daniella Garcia: 
    - Dror Ayalon:
