@@ -20,7 +20,6 @@
    * [RGB, Depth and IR Cameras](http://alpha.editor.p5js.org/projects/SJg04hwxx)
    * [Greenscreen](http://alpha.editor.p5js.org/projects/S1JE92Deg)
    * [Skeleton](http://alpha.editor.p5js.org/projects/SJaa43Pxe)
-   * [Skeleton + WEBGL](http://alpha.editor.p5js.org/projects/Hyqas3wxx)
    * [WEBGL Box](http://alpha.editor.p5js.org/projects/rJEtAgKxg)
    * [WEBGL Translate](http://alpha.editor.p5js.org/projects/HJSxGfFgg)
    * [WEBGL Rotate](http://alpha.editor.p5js.org/projects/Sywefftgg)
