@@ -9,6 +9,7 @@
    * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
 2. Kinectron + WEBGL resources
+   * [How the Kinect Depth Sensor Works](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
    * [Kinectron Library](https://github.com/lisajamhoury/kinectron)
    * [Kinectron Cheatsheet from Dano](https://itp.nyu.edu/classes/dance-f16/kinect/)
    * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
