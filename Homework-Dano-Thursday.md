@@ -111,7 +111,7 @@ Note that those of you who did not present last week will present this week as i
    - Oriana Neidecker [Watcher sketch BW] (https://alpha.editor.p5js.org/projects/rJa5bJOxx)   [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)  [Blog](http://www.orianan.com/2016/11/02/watcher/)
    - Roi Lev - [The Marionette](http://www.roilev.com/2016/11/03/the-marionette-working-with-the-kincet/) 
    - Vesna Djokic - [Loss of reflective satellite](https://alpha.editor.p5js.org/projects/HJ-6mELle)
-   - Shelley Hu" 
+   - Shelley Hu" [sketch](https://alpha.editor.p5js.org/full/B1rCwGdgg)
    - Zhuoxi Song [present](http://sublime-sense.com/special_icm_week9.html) [Sketch](https://alpha.editor.p5js.org/projects/SydM94Ogx)
 * Non-presenters
    - Kar Rosen  [Blog](http://www.karrosen.com/2016/10/31/icm-week-9-pretty-as-a-picture/) [Sketch](https://alpha.editor.p5js.org/projects/rJgp3Bgge) 
