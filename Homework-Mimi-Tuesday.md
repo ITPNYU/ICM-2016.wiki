@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Chloe -- [Link to Presentation](Link) -- any other comments
    * Chan -- [Link to Presentation](Link) -- any other comments
    * Luqian -- [Link to Presentation](Link) -- any other comments
-   * Nouf -- [Link to Presentation](Link) -- any other comments
+   * Nouf -- [Creating a 3-dimensional fictional world](https://docs.google.com/presentation/d/1k9-mzHFqMdqmn8S5N_evDczgJMWYVyaw4czGT9YQxkI/edit#slide=id.g19020ff4e5_0_59) -- any other comments
    * Paula -- [Link to Presentation](Link) -- any other comments
 
 #### Group B
