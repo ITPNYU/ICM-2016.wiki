@@ -32,7 +32,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jenny --
 * Eric --
 * Yanlin --
-* Grant --
+* Grant, Katie --
 * Ishaan --
 * Jade --
 
@@ -42,7 +42,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Or --
 * Roxanne --
 * Hayley --
-* Katie --
 * Mint --
 * Yun --
 
