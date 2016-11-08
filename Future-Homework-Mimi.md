@@ -18,9 +18,9 @@
    * [iPhone6Plus' Dual Camera Lens](https://siliconcoast.wordpress.com/2016/09/08/these-arent-the-cameras-youre-looking-for-how-apple-just-killed-smartphones-with-a-single-new-feature/) 
 
 3. Examples
-   * [RGB, Depth and IR Cameras](http://alpha.editor.p5js.org/projects/SJg04hwxx)
-   * [Greenscreen](http://alpha.editor.p5js.org/projects/S1JE92Deg)
-   * [Skeleton](http://alpha.editor.p5js.org/projects/SJaa43Pxe)
+   * [RGB, Depth and IR Cameras](https://alpha.editor.p5js.org/projects/SJg04hwxx)
+   * [Greenscreen](https://alpha.editor.p5js.org/projects/S1JE92Deg)
+   * [Skeleton](https://alpha.editor.p5js.org/projects/SJaa43Pxe)
    * [WEBGL Box](http://alpha.editor.p5js.org/projects/rJEtAgKxg)
    * [WEBGL Translate](http://alpha.editor.p5js.org/projects/HJSxGfFgg)
    * [WEBGL Rotate](http://alpha.editor.p5js.org/projects/Sywefftgg)
