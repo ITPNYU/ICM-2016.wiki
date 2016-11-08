@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Group 1
    * Alex -- [Link to Presentation](Link) -- any other comments
-   * Brandon -- [Link to Presentation](Link) -- any other comments
+   * Brandon -- [Musica Visuali](https://docs.google.com/a/nyu.edu/presentation/d/1QnMKX_oXFxmPBH_Wse67CNarnA-LHkO5LwkIMw-rZKk/edit?usp=sharing) -- any other comments
    * Chloe -- [Link to Presentation](Link) -- any other comments
    * Chan -- [Link to Presentation](Link) -- any other comments
    * Luqian -- [Link to Presentation](Link) -- any other comments
