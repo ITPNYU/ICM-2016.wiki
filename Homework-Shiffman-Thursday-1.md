@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - teresa --
 - sebastian --
 - rushali --
-- amanda --
+- amanda, annie --
 - yeseul --
 - melissa --
 
@@ -41,7 +41,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - ariana --
 - ellen --
 - miao --
-- annie --
 - tong --
 - shivanku --
 - stephanie --
