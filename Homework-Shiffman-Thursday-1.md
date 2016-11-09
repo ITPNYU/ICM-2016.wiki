@@ -117,7 +117,7 @@ Note that those of you who did not present last week will present this week as i
   - sebastian
   - ellen [Sketch](https://alpha.editor.p5js.org/projects/BynTRVull)
   * diana [Blog](http://kyungana.com/2016/11/03/week9_kissing-the-rain/), [Code](https://alpha.editor.p5js.org/projects/ryRUPfuex)
-  - amanda 
+  - amanda [Sketch](https://alpha.editor.p5js.org/projects/r12kyeTge)
 
 # Week 8
 
