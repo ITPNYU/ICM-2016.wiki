@@ -44,7 +44,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - tong --
 - shivanku --
 - stephanie --
-- lin --
+- lin -- [Blog](http://www.linyang.info/2016/11/10/icm-final-proposal/)
 
 #### Questions
 - How do I get my kinect 1 working with processing3? [I am not finding the kinect](https://github.com/shiffman/OpenKinect-for-Processing/issues/88#issuecomment-258628535)
