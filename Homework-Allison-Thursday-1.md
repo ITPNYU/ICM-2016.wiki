@@ -799,7 +799,7 @@ Add a link to your final project proposal below.
 * Bryan 
 * Pilar
 * Chris [Final Proposal] (http://www.chrissyelie.com/2016/11/10/icm-pcomp-final-proposal/)
-* Grau
+* Grau [Final Proposal] (http://graupuche.info/blog/blog24_runner00.html)
 * Jeff [Final proposal] (http://www.jeff-park.com/2016/11/10/icm-final-project-proposal/)
 * Dominic
 
