@@ -29,7 +29,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters 11/10
 * Ji Young --
 * Dorothy --
-* Eric --
+* Eric -- [Night Seat](https://drive.google.com/open?id=1EVNs_i1wotdyU_cCqJC82Rw03S46zg6rJ5HsdVqEcEM)
 * Yanlin --
 * Grant, Katie --
 * Ishaan --
