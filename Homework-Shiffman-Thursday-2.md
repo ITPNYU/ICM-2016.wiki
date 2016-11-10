@@ -32,7 +32,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Yanlin --[iii](https://docs.google.com/presentation/d/1VTOhUbLFKWonik5L3zwofhqS7trHejjJ8mvUYRqHG5Y/edit#slide=id.g13a952a12d_1_23)
 * Grant, Katie --
 * Ishaan --[Villains & Coins] (http://ishaanchaudhary.com/2016/11/09/icm-final-proposal/)
-* Jade --
+* Jade -- [Illusion] (http://www.jingfei-lin.com/2016/11/10/pcomp-icm-final-proposal/)
 
 #### Presenters 11/17
 * Ji Young --
