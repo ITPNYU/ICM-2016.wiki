@@ -794,7 +794,7 @@ Add a link to your final project proposal below.
 
 #### Group 1: November 10th
 
-* Steven
+* Steven [Final proposal](http://www.stevenraysimon.com/itp/compMedia.html)
 * Mona [Final proposal](http://www.hayeonkimdesigns.com/2016/11/10/icm-final-proposal/)
 * Bryan 
 * Pilar
