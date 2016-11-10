@@ -628,3 +628,4 @@ Add a link to your final project proposal below.
 * Dimos -- [Dream Machine](http://www.dimosthenium.com/2016/11/10/final-project-icm/)
 * Nate -- [Final Project Proposal] (http://www.slideshare.net/secret/xIPV6ng7VGVFMi)
 * Nanou -- [Bad Mouth] (http://www.nanoud.com/category/icm/)
+* Yuhan -- [Final Proposal] (http://www.yuhanzhang.space/icm/)
