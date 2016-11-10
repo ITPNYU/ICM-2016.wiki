@@ -27,7 +27,7 @@ Homework:
 - Ahmad -- [ITP Projects] https://github.com/muji786/icm/tree/master
 - Akmyrat --
 - Alejandro --
-- Ari --
+- Ari -- [proposal] (http://www.ariciano.com/introduction-to-computational-media/)
 - Danni --
 - Jaycee --
 - Jesal --
