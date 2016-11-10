@@ -46,7 +46,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Vesna Djokic
    - Daniella Garcia: (http://www.0oda.com/final-project-idea1/)
    - Dror Ayalon: [final project proposal](http://www.itp.drorayalon.com/2016/11/09/final-project-proposal-the-soundsystem/)
-   - Elizabeth White 
+   - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/10/icm-final-proposal/)
    - Alex Fast [Final Project Proposal] (http://www.alexfast.net/2016/11/10/the-virtual-batting-cage-d/) and [mobile code] (http://alpha.editor.p5js.org/projects/HJJZOfRxe)
    - Zhuoxi Song 
    - Sharif Al-hadidi 
