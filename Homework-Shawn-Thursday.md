@@ -9,6 +9,40 @@ Homework:
 
 # Week 9
 
+### What you need to do now:
+1. Final Project Proposals: a few minutes of slides, sketches...something to ILLUSTRATE what's in your head.  
+   * **Collect inspirations**: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: drawings, images, videos, sounds, text
+   * **Collect code**: your own sketches and/or other people's sketches.
+   * **Collect ideas for title**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically. 
+2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
+
+### Final Project Proposals
+
+- Shawn -- [Proposal](http://www.walking-productions.com/notslop/)
+- Ahmad -- 
+- Akmyrat --
+- Alejandro --
+- Ari --
+- Danni --
+- Jaycee --
+- Jesal --
+- Jinhee --
+- Manning --
+- Marco --
+- Nitish --
+- Pan --
+- Regina --
+- Scott --
+- Swapna --
+- Stanlyn --
+
+# Week 9
+
 Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
 
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
