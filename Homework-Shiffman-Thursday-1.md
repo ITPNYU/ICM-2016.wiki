@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - teresa --[Blog](http://www.tianrandesign.com/2016/11/10/icm-finaldata-visualization-of-twitter/)
 - sebastian --
 - rushali --
-- amanda, annie -- [Blog](http://www.amandamj-lee.com/2016/11/10/icm-final-project-proposals/)
+- amanda, annie -- [Blog](http://www.amandamj-lee.com/2016/11/10/icm-final-project-proposals/) [blog](http://www.sseyyo.com/2016/11/10/final-project-phase-0-concept-brainstorming/)
 - yeseul --
 - melissa --
 
