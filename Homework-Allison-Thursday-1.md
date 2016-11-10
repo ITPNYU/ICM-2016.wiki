@@ -813,3 +813,18 @@ Add a link to your final project proposal below.
 * Siman
 * Laura
 * Lindsey D.
+
+## Week 11
+
+Text and type notes:
+
+* [Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+* [How to use a font from Google Fonts](https://alpha.editor.p5js.org/projects/ByyxP7Gbe)
+* [Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
+
+We'll likely continue on these topics next week.  As always, in-class examples
+can be accessed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
+Review for next week: [Javascript at the command
+line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
+[NodeJS](https://nodejs.org/en/) and [Brackets](http://brackets.io/).
