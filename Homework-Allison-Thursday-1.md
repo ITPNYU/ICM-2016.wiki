@@ -798,7 +798,7 @@ Add a link to your final project proposal below.
 * Mona [Final proposal](http://www.hayeonkimdesigns.com/2016/11/10/icm-final-proposal/)
 * Bryan 
 * Pilar
-* Chris
+* Chris [Final Proposal] (http://www.chrissyelie.com/2016/11/10/icm-pcomp-final-proposal/)
 * Grau
 * Jeff
 * Dominic
