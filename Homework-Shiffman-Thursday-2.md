@@ -29,7 +29,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters 11/10
 * Ji Young --
 * Dorothy --
-* Jenny --
 * Eric --
 * Yanlin --
 * Grant, Katie --
@@ -44,6 +43,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Hayley --
 * Mint --
 * Yun --
+* Jenny --
 
 ## Week 9
 
