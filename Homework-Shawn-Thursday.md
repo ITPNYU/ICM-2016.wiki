@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 Homework:
 
-# Week 9
+# Week 10
 
 ### What you need to do now:
 1. Final Project Proposals: a few minutes of slides, sketches...something to ILLUSTRATE what's in your head.  
