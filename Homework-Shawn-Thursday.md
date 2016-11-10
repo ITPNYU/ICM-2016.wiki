@@ -36,7 +36,7 @@ Homework:
 - Marco --
 - Nitish --
 - Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
-- Regina --
+- Regina --[Soundscapes] (https://regina-cantu.squarespace.com/lola-does-itp/2016/11/10/icm-the-final-i)
 - Scott --[Backdrop] (http://www.electricsleep.net/icm/2016/11/10/-final-project-proposal)
 - Swapna --
 - Stanlyn --
