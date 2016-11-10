@@ -631,3 +631,4 @@ Add a link to your final project proposal below.
 * Yuhan -- [Final Proposal] (http://www.yuhanzhang.space/icm/)
 * David -- [Final Project] (http://www.davidtemchulla.com/commodities)
 * Dols -- [Tamagotchi] (https://www.google.com/search?q=tamagotchi&biw=1280&bih=703&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjem-GHg5_QAhWK5IMKHTsCDhUQ_AUIBygC); [Boids](https://p5js.org/examples/simulate-flocking.html)
+* Kripchak -- [Final Project Title: Indecisiveness (aka Too Many Proposals) ] (http://www.kripchak.com/2016/11/10/icm-final-project-proposals/)
