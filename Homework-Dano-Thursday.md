@@ -35,7 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Oriana Neidecker 
    - Jingru Yin 
    - Kenzo Nakamura
-   - Jina Jung  [proposal](http://www.jinajungitp.com/category/com/)
+   - Jina Jung  [Proposal](http://www.jinajungitp.com/category/com/)
    - Shelley Hu 
    - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
    - Roi Lev 
