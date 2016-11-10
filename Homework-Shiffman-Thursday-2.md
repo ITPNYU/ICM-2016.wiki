@@ -29,7 +29,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters 11/10
 * Dorothy --
 * Eric -- [Night Seat](https://drive.google.com/open?id=1EVNs_i1wotdyU_cCqJC82Rw03S46zg6rJ5HsdVqEcEM)
-* Yanlin --[iii](https://docs.google.com/presentation/d/1VTOhUbLFKWonik5L3zwofhqS7trHejjJ8mvUYRqHG5Y/edit#slide=id.g13a952a12d_0_320)
+* Yanlin --[iii](https://docs.google.com/presentation/d/1VTOhUbLFKWonik5L3zwofhqS7trHejjJ8mvUYRqHG5Y/edit#slide=id.g13a952a12d_1_23)
 * Grant, Katie --
 * Ishaan --
 * Jade --
