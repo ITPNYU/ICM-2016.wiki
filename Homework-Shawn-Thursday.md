@@ -37,7 +37,7 @@ Homework:
 - Nitish --
 - Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
 - Regina --
-- Scott --
+- Scott --[Backdrop] (http://www.electricsleep.net/icm/2016/11/10/-final-project-proposal)
 - Swapna --
 - Stanlyn --
 
