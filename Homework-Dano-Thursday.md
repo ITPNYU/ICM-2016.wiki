@@ -37,7 +37,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Kenzo Nakamura
    - Jina Jung 
    - Shelley Hu 
-   - Jixuan Sun
+   - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
    - Roi Lev 
    - Chetan Hasabnis
 
