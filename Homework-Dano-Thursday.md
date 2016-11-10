@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Jingru Yin 
    - Kenzo Nakamura [Final Project] (http://www.mxkznk.com/2016/11/09/week-10-2/)
    - Jina Jung  [Proposal](http://www.jinajungitp.com/category/com/)
-   - Shelley Hu 
+   - Shelley Hu [proposal](http://www.shelleyhu.com/2016/11/10/final-icm-project-proposal-in-progress/)
    - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
    - Roi Lev 
    - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media/class-9), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-computational-media/final) 
