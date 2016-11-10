@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters 11/17
 - ariana --
 - ellen -- [Blog](http://ellenileun.com/itpblog/?category=ICM)
-- miao --
+- miao -- [Blog](http://www.miao-tian.net/2016/11/10/organic-pattern-interaction/)
 - tong --
 - shivanku --
 - stephanie --
