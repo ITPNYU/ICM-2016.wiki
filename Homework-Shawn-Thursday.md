@@ -29,7 +29,7 @@ Homework:
 - Alejandro --
 - Ari -- [proposal] (http://www.ariciano.com/introduction-to-computational-media/)
 - Danni --
-- Jaycee --
+- Jaycee -- [hello joe] (http://www.holmesjaycee.com/2016/11/10/icm-the-final/)
 - Jesal --
 - Jinhee -- [cat toy](http://www.jinheeahn.com/category/icm/)
 - Manning --
