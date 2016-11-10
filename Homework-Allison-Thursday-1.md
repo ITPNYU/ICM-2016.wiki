@@ -801,7 +801,7 @@ Add a link to your final project proposal below.
 * Chris [Final Proposal] (http://www.chrissyelie.com/2016/11/10/icm-pcomp-final-proposal/)
 * Grau [Final Proposal] (http://graupuche.info/blog/blog24_runner00.html)
 * Jeff [Final proposal] (http://www.jeff-park.com/2016/11/10/icm-final-project-proposal/)
-* Dominic
+* Dominic [Final proposal](http://www.dominicbarrett.com/itpblog/?p=332)
 
 #### Group 2: November 17th
 
