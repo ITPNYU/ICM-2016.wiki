@@ -27,7 +27,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 ### Final Project Proposals
 
 #### Presenters 11/10
-- yuan --
+- yuan -- [Blog](http://www.yuan12.com/blog/2016/11/10/final-project-concept)
 - diana -- [Blog](http://kyungana.com/2016/11/10/untitled_christmas-songs/)
 - cris --
 - teresa --[Blog](http://www.tianrandesign.com/2016/11/10/icm-finaldata-visualization-of-twitter/)
