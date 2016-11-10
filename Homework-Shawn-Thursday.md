@@ -24,7 +24,7 @@ Homework:
 ### Final Project Proposals
 
 - Shawn -- [Proposal](http://www.walking-productions.com/notslop/)
-- Ahmad -- 
+- Ahmad -- [ITP Projects] https://github.com/muji786/icm/tree/master
 - Akmyrat --
 - Alejandro --
 - Ari --
