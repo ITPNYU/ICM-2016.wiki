@@ -34,7 +34,7 @@ Homework:
 - Jinhee --
 - Manning --
 - Marco --
-- Nitish --
+- Nitish -- [KoniBot app] (http://www.nitishitp.com/icm#icmassignmentfinal)
 - Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
 - Regina --[Soundscapes] (https://regina-cantu.squarespace.com/lola-does-itp/2016/11/10/icm-the-final-i)
 - Scott --[Backdrop] (http://www.electricsleep.net/icm/2016/11/10/-final-project-proposal)
