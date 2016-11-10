@@ -35,7 +35,7 @@ Homework:
 - Manning --
 - Marco --
 - Nitish --
-- Pan --
+- Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
 - Regina --
 - Scott --
 - Swapna --
