@@ -797,7 +797,7 @@ Add a link to your final project proposal below.
 * Steven [Final proposal](http://www.stevenraysimon.com/itp/compMedia.html)
 * Mona [Final proposal](http://www.hayeonkimdesigns.com/2016/11/10/icm-final-proposal/)
 * Bryan 
-* Pilar
+* Pilar [Proposal](http://itp.pilargomezruiz.com/2016/11/10/icm-final-project-the-makers-log/)
 * Chris [Final Proposal] (http://www.chrissyelie.com/2016/11/10/icm-pcomp-final-proposal/)
 * Grau [Final Proposal] (http://graupuche.info/blog/blog24_runner00.html)
 * Jeff [Final proposal] (http://www.jeff-park.com/2016/11/10/icm-final-project-proposal/)
