@@ -32,7 +32,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 
 #### Presenters  11/10
-   - Oriana Neidecker 
+   - Oriana Neidecker [Final Project Proposal] (http://www.orianan.com/2016/11/10/258/)
    - Jingru Yin 
    - Kenzo Nakamura [Final Project] (http://www.mxkznk.com/2016/11/09/week-10-2/)
    - Jina Jung  [Proposal](http://www.jinajungitp.com/category/com/)
