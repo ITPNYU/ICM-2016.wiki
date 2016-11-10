@@ -798,7 +798,7 @@ Add a link to your final project proposal below.
 
 * Steven
 * Mona
-* Jacquelyn
+* Bryan 
 * Pilar
 * Chris
 * Grau
@@ -810,7 +810,7 @@ Add a link to your final project proposal below.
 * Richard
 * Anne-Michelle
 * Lindsey P.
-* Bryan
+* Jacquelyn
 * Yueping
 * Siman
 * Laura
