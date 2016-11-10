@@ -31,7 +31,7 @@ Homework:
 - Danni --
 - Jaycee --
 - Jesal --
-- Jinhee --
+- Jinhee -- [cat toy](http://www.jinheeahn.com/category/icm/)
 - Manning --
 - Marco --
 - Nitish -- [KoniBot app] (http://www.nitishitp.com/icm#icmassignmentfinal)
