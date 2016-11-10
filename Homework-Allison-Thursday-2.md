@@ -627,3 +627,4 @@ Add a link to your final project proposal below.
 * Yutong Zhang(Carlie) -- [Final Proposal](http://www.carlieyz.com/2016/11/10/final-project-proposal/)
 * Dimos -- [Dream Machine](http://www.dimosthenium.com/2016/11/10/final-project-icm/)
 * Nate -- [Final Project Proposal] (http://www.slideshare.net/secret/xIPV6ng7VGVFMi)
+* Nanou -- [Bad Mouth] (http://www.nanoud.com/category/icm/)
