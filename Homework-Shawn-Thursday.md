@@ -243,7 +243,7 @@ function draw() {
            [eggs](https://alpha.editor.p5js.org/projects/BknxTW6A)
    *Marco -- [PUNK DOG](https://alpha.editor.p5js.org/projects/B1xecPE0)
 
-* Jaycee -- [Print](https://alpha.editor.p5js.org/projects/HyenFO9EC) -- 
+* 
 * Manning Qu [Synthesis:Sun by horizon]( http://www.manningqu.com/2016/10/13/synthesis/ );  [Night Sky](https://alpha.editor.p5js.org/projects/SyZuPx60)
 * Swapna --[Synthesis]http://www.swapna.net/2016/10/12/pcomp-icm-synthesis/ ; [arrays:heaven and hell](https://alpha.editor.p5js.org/projects/HknYyCrke);
 * Ye Lu -- [Synthesis](http://www.lintanxi.com/2016/10/12/pcomp-week5/);[sun array](https://alpha.editor.p5js.org/projects/SJtPhazJg) - still debugging;
@@ -277,8 +277,10 @@ function draw() {
 * Regina -- [these silly flies](https://alpha.editor.p5js.org/projects/r142mrQ0),[the story of the silly flies] (http://www.reginacantu.com/lola-does-itp/2016/10/19/some-stories-untold)
 * Nitish -- Spirals [documentation link;  ](http://www.nitishitp.com/icm#icmassignment4)[working(bad)code;](https://alpha.editor.p5js.org/projects/Sk0EdNL6) [broken(need help)code] (https://alpha.editor.p5js.org/projects/Bkz8vPX0)
 * Ari -- [New York Times] (http://alpha.editor.p5js.org/projects/ryCp3SQR)
+* Jaycee -- [Print](https://alpha.editor.p5js.org/projects/HyenFO9EC) -- 
 * Scott -- [Anthem] (https://alpha.editor.p5js.org/projects/ryYIZAG0), [documentation](http://www.electricsleep.net/icm/2016/10/6/week-5-anthem-objects-and-arrays)
 * Pan Pan -- [head data visualization] (https://alpha.editor.p5js.org/projects/ry1a-AQR)
+* Jaycee -- [The Ferris Wheel Part 2] (https://alpha.editor.p5js.org/projects/Hkl7wRZWx)
 * Jesal -- [Neon Drips] (https://alpha.editor.p5js.org/projects/HyhKsy7R)
 * Danni -- [Orbit] (https://alpha.editor.p5js.org/projects/HJAZP3GC)
 * Alejandro -- [Loops and Functions] (https://alpha.editor.p5js.org/projects/SJcg8lNR);
