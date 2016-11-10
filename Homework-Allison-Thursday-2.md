@@ -624,3 +624,4 @@ a title in mind. Document your proposal on your blog and post a link to it below
 ### Links to proposals
 
 Add a link to your final project proposal below.
+* Yutong Zhang(Carlie) -- [Final Proposal](http://www.carlieyz.com/2016/11/10/final-project-proposal/)
