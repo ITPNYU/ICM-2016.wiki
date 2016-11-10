@@ -28,7 +28,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters 11/10
 - yuan --
-- diana --
+- diana -- [Blog](http://kyungana.com/2016/11/10/untitled_christmas-songs/)
 - cris --
 - teresa --
 - sebastian --
