@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Shelley Hu 
    - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
    - Roi Lev 
-   - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media), [Final Project](http://www.chetanhasabnis.com/intro-to-computational-media) 
+   - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-computational-media) 
 
 #### Presenters    11/17
    - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)
