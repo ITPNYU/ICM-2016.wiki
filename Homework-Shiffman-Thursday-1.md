@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters 11/17
 - ariana --
-- ellen --
+- ellen -- [Blog](http://ellenileun.com/itpblog/?category=ICM)
 - miao --
 - tong --
 - shivanku --
