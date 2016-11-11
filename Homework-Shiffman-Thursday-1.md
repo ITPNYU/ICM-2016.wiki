@@ -41,10 +41,10 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - ariana --
 - ellen -- [Blog](http://ellenileun.com/itpblog/?category=ICM)
 - miao -- [Blog](http://www.miao-tian.net/2016/11/10/organic-pattern-interaction/)
-- tong --
+- tong, lin -- [Blog](http://www.linyang.info/2016/11/10/icm-final-proposal/)
 - shivanku --
 - stephanie --
-- lin -- [Blog](http://www.linyang.info/2016/11/10/icm-final-proposal/)
+
 
 #### Questions
 - How do I get my kinect 1 working with processing3? [I am not finding the kinect](https://github.com/shiffman/OpenKinect-for-Processing/issues/88#issuecomment-258628535)
