@@ -33,19 +33,19 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters  11/10
    - Oriana Neidecker [Final Project Proposal] (http://www.orianan.com/2016/11/10/258/)
-   - Jingru Yin 
+   - Daniella Garcia: (http://www.0oda.com/final-project-idea1/)
    - Kenzo Nakamura [Final Project] (http://www.mxkznk.com/2016/11/09/week-10-2/)
    - Jina Jung  [Proposal](http://www.jinajungitp.com/category/com/)
    - Shelley Hu [proposal](http://www.shelleyhu.com/2016/11/10/final-icm-project-proposal-in-progress/)
    - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
-   - Roi Lev 
+   - Dror Ayalon: [final project proposal](http://www.itp.drorayalon.com/2016/11/09/final-project-proposal-the-soundsystem/)
    - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media/class-9), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-computational-media/final) 
 
 #### Presenters    11/17
    - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)
    - Vesna Djokic
-   - Daniella Garcia: (http://www.0oda.com/final-project-idea1/)
-   - Dror Ayalon: [final project proposal](http://www.itp.drorayalon.com/2016/11/09/final-project-proposal-the-soundsystem/)
+   - Jingru Yin 
+   - Roi Lev 
    - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/10/icm-final-proposal/)
    - Alex Fast [Final Project Proposal] (http://www.alexfast.net/2016/11/10/the-virtual-batting-cage-d/) and [mobile code] (http://alpha.editor.p5js.org/projects/HJJZOfRxe)
    - Zhuoxi Song 
