@@ -10,6 +10,7 @@ This session will be open work time and I'll be floating around helping with que
 * Rushali Paratey
 * Ji Young Chun
 * Or Fleisher
+* Stephanie Koltun
 * add name
 
 ## Questions
