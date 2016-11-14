@@ -650,6 +650,7 @@ Add links to your homework (blog post and sketch) here.
 * Steven Simon - [Enthusiasm](http://stevenraysimon.com/itp/compMedia.html)
 * Richard Lapham - [blog](http://www.richardlaphamblog.com/2016/10/27/temperature-fractal/)
 * Jacquelyn Zen - [Films] (http://alpha.editor.p5js.org/projects/H14ZC9kgl), [Documentation](http://jackiezen.com/ICM/#week7)
+* Mona Kim [Student ID card] (https://alpha.editor.p5js.org/projects/SyEnBLbWl)
 
 ## Week 9
 
