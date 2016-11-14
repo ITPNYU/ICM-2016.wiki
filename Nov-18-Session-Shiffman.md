@@ -7,11 +7,11 @@
 This session will be open work time and I'll be floating around helping with questions.  Please sign your name if you plan to attend just to get a sense of numbers.  You can also add topics or questions that we can convene smallish groups together to look at if of interest.
 
 ## RSVP
-* name
+* your name
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
    * add your name if interested in this question
 * Another question
-   * some more names
+   * your name
 
