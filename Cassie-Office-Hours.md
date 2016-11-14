@@ -10,4 +10,3 @@ add your name below
 * 1:30 PM - 2:00 PM:
 * 2:00 PM - 2:30 PM:
 * 4:00 PM - 4:30 PM:
-* 4:30 PM - 5:00 PM:
