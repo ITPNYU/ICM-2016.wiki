@@ -11,6 +11,7 @@ This session will be open work time and I'll be floating around helping with que
 * Ji Young Chun
 * Or Fleisher
 * Stephanie Koltun
+* Cristóbal Valenzuela
 * add name
 
 ## Questions
