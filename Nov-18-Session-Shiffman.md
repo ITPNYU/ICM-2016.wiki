@@ -8,7 +8,8 @@ This session will be open work time and I'll be floating around helping with que
 
 ## RSVP
 * Rushali Paratey
-* add name
+* Ji Young Chun 
+add name
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
