@@ -9,6 +9,7 @@ This session will be open work time and I'll be floating around helping with que
 ## RSVP
 * Rushali Paratey
 * Ji Young Chun
+* Or Fleisher
 * add name
 
 ## Questions
