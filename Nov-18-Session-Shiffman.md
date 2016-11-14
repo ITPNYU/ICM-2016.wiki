@@ -12,6 +12,7 @@ This session will be open work time and I'll be floating around helping with que
 * Or Fleisher
 * Stephanie Koltun
 * Cristóbal Valenzuela
+* Amanda Lee
 * add name
 
 ## Questions
