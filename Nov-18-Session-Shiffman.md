@@ -13,7 +13,7 @@ This session will be open work time and I'll be floating around helping with que
 * Stephanie Koltun
 * Cristóbal Valenzuela
 * Amanda Lee
-* add name
+* Shivanku Kumar
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
