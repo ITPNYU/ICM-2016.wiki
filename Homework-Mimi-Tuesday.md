@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [How the Kinect Depth Sensor Works](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
    * [Kinectron Library](https://github.com/lisajamhoury/kinectron)
    * [Kinectron Cheatsheet from Dano](https://itp.nyu.edu/classes/dance-f16/kinect/)
+   * [Microsoft Kinect SDK](https://msdn.microsoft.com/en-us/library/hh855348.aspx)
    * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
    * [Open Issues with WEBGL in p5](https://github.com/processing/p5.js/issues?page=1&q=webgl&utf8=%E2%9C%93)
    * [More in-depth tutorial on 3D for Processing](https://processing.org/tutorials/p3d/)
