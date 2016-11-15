@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Group B
    * Ziyu -- [Link to Presentation](Link) -- any other comments
    * Quiao -- [Link to Presentation](Link) -- any other comments
-   * Younho -- [Link to Presentation](Link) -- any other comments
+   * Younho -- [Conversation amplifier](https://docs.google.com/presentation/d/1Lkw3e1JqAZfYRLYEi_Dwuw_rQuDAazCCXQn_1eFTTg4/edit?usp=sharing) -- any other comments
    * Yihan -- [Link to Presentation](Link) -- any other comments
    * Tiri -- [Link to Presentation](Link) -- any other comments
    * Sean -- [Link to Presentation](Link) -- any other comments
