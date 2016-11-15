@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Quiao -- [Link to Presentation](Link) -- any other comments
    * Younho -- [Conversation amplifier](https://docs.google.com/presentation/d/1Lkw3e1JqAZfYRLYEi_Dwuw_rQuDAazCCXQn_1eFTTg4/edit?usp=sharing) -- any other comments
    * Yihan -- [Link to Presentation](Link) -- any other comments
-   * Tiri -- [Link to Presentation](Link) -- any other comments
+   * Tiri -- [Algo-Rhythms](https://drive.google.com/a/nyu.edu/file/d/0B1Bax0-_UGYYbFBkTHE1b3hBRDg/view?usp=sharing) -- Video file is too big. I didn't put it in the slide. 
    * Sean -- [Link to Presentation](Link) -- any other comments
    * Samantha -- [Link to Presentation](Link) -- any other comments
 
