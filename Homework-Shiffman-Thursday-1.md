@@ -110,7 +110,7 @@ Note that those of you who did not present last week will present this week as i
   - stephanie - [blog post-idea](http://anotheridea.co/2016/11/02/bird-sounds-in-c/), [blog post-interface](http://anotheridea.co/2016/11/02/sound-notation/), [code](https://alpha.editor.p5js.org/projects/B1eO_1_lg);
 * Non-presenters
   * rushali
-  - teresa
+  - teresa [blog](http://www.tianrandesign.com/2016/11/15/icm-week9video-and-sound/),[code](https://alpha.editor.p5js.org/projects/rJX-wNIbe)
   * miao [blog](http://www.miao-tian.net/2016/11/03/layers-of-sound/),[code](https://alpha.editor.p5js.org/projects/rJOnhGule)
   - cris [live](http://3laab.com/blur/), [code](https://github.com/cvalenzuela/15stepsinthecity)
   - sebastian
