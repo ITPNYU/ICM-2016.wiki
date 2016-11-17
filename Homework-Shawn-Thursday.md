@@ -279,7 +279,7 @@ function draw() {
 
 * 
 * Manning Qu [Synthesis:Sun by horizon]( http://www.manningqu.com/2016/10/13/synthesis/ );  [Night Sky](https://alpha.editor.p5js.org/projects/SyZuPx60)
-* Swapna --[Synthesis]http://www.swapna.net/2016/10/12/pcomp-icm-synthesis/ ; [arrays:heaven and hell](https://alpha.editor.p5js.org/projects/HknYyCrke);
+* Swapna --[Synthesis]http://www.swapna.net/blog/2016/10/12/pcomp-icm-synthesis/ ; [arrays:heaven and hell](https://alpha.editor.p5js.org/projects/HknYyCrke);
 * Ye Lu -- [Synthesis](http://www.lintanxi.com/2016/10/12/pcomp-week5/);[sun array](https://alpha.editor.p5js.org/projects/SJtPhazJg) - still debugging;
 
 
