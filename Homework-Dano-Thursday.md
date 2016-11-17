@@ -46,7 +46,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Vesna Djokic
    - Jingru Yin 
    - Roi Lev [Final Project Proposal](http://www.roilev.com/2016/11/16/pov-project-proposal/)
-   - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/10/icm-final-proposal/)
+   - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/17/icm-final-proposal-2/)
    - Alex Fast [Final Project Proposal] (http://www.alexfast.net/2016/11/10/the-virtual-batting-cage-d/) and [mobile code] (http://alpha.editor.p5js.org/projects/HJJZOfRxe)
    - Zhuoxi Song 
    - Sharif Al-hadidi 
