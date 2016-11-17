@@ -19,6 +19,7 @@ This session will be open work time and I'll be floating around helping with que
 * Teresa Tian
 * Luqian Chen
 * Diana Na
+* Annie Kim
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
