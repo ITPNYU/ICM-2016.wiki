@@ -38,7 +38,7 @@ Homework:
 - Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
 - Regina --[Soundscapes] (https://regina-cantu.squarespace.com/lola-does-itp/2016/11/10/icm-the-final-i)
 - Scott --[Backdrop] (http://www.electricsleep.net/icm/2016/11/10/-final-project-proposal)
-- Swapna --
+- Swapna -- data visualisation (http://www.swapna.net/blog/category/introduction-to-computational-media/)
 - Stanlyn --
 
 # Week 9
