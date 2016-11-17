@@ -39,10 +39,9 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Patrick --
 * Alexia --
 * Or --
-* Roxanne --
+* Roxanne, Yun -- [Show me the Beatbox] (https://docs.google.com/presentation/d/1GRws2-AfTXtkX-_C750QB6cuJjkANCkbmdgwwWU6j84/edit#slide=id.g13b2a8f746_0_0) [Yun's Blog] (http://www.seetheunseen.xyz/2016/10/30/design-for-the-real-world-tech-research/)
 * Hayley --
 * Mint --
-* Yun --
 * Jenny -- [Go Yang Yi] (http://jlimetc.tumblr.com/post/153280152037/goyangyi-evolves)
 
 ## Week 9
