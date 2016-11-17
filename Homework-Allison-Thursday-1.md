@@ -812,7 +812,7 @@ Add a link to your final project proposal below.
 * Jacquelyn
 * Yueping
 * Siman
-* Laura
+* Laura [Final Proposal] (http://www.laurakerry.com/2016/11/17/final-project-proposal/)
 * Lindsey D. [Final] (http://www.lindseydoes.com/2016/11/17/icm-final-project-proposal/)
 
 ## Week 11
