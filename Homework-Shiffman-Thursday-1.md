@@ -42,7 +42,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - ellen -- [Blog](http://ellenileun.com/itpblog/?category=ICM)
 - miao -- [Blog](http://www.miao-tian.net/2016/11/10/organic-pattern-interaction/)
 - tong, lin -- [Blog](http://www.linyang.info/2016/11/10/icm-final-proposal/)
-- shivanku --
+- shivanku -- [Blog](http://blog.shivanku.com/2016/11/17/final-project-proposal/)
 - stephanie -- [Blog-older post](http://anotheridea.co/2016/11/02/bird-sounds-in-c/), [updated keynote presentation](https://www.dropbox.com/s/opvjhpa6rth51ps/ProposalPresentation.key?dl=0)
 
 
