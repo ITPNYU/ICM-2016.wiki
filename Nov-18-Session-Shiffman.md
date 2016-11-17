@@ -20,10 +20,13 @@ This session will be open work time and I'll be floating around helping with que
 * Luqian Chen
 * Diana Na
 * Annie Kim
+* Lin Yang
+
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
    * add your name if interested in this question
+* How to use iOS accelerometer?
+   * Lin Yang
 * Another question
    * your name
-
