@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Shelley Hu [proposal](http://www.shelleyhu.com/2016/11/10/final-icm-project-proposal-in-progress/)
    - Jixuan Sun [final project proposal](http://www.jixuansun.com/2016/11/09/final-project-proposal/)
    - Dror Ayalon: [final project proposal](http://www.itp.drorayalon.com/2016/11/09/final-project-proposal-the-soundsystem/)
-   - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media/class-9), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-computational-media/final) 
+   - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media/class-9), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-physical-computing/final) 
 
 #### Presenters    11/17
    - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)
@@ -609,5 +609,4 @@ function draw() {
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
 16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/B1QKCFWp)
-
 
