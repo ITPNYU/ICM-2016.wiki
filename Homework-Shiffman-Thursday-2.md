@@ -43,7 +43,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Hayley --
 * Mint --
 * Yun --
-* Jenny --
+* Jenny -- [Go Yang Yi] (http://jlimetc.tumblr.com/post/153280152037/goyangyi-evolves)
 
 ## Week 9
 
