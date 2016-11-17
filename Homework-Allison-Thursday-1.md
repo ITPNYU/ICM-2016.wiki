@@ -811,7 +811,7 @@ Add a link to your final project proposal below.
 * Lindsey P. [Final Proposal] (http://www.lindseypiscitell.com/2016/11/17/its-finals-time-making-sense-of-work-in-a-post-trump-america/)
 * Jacquelyn [final Proposal] (http://alpha.editor.p5js.org/projects/ryTyEGNZl) [blog] (http://jackiezen.com/PComp/)
 * Yueping
-* Siman
+* Siman [final Proposal] (http://www.simanly.com/2016/11/17/final-proposal/)
 * Laura [Final Proposal] (http://www.laurakerry.com/2016/11/17/final-project-proposal/)
 * Lindsey D. [Final] (http://www.lindseydoes.com/2016/11/17/icm-final-project-proposal/)
 
