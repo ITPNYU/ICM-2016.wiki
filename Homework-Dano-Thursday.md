@@ -44,7 +44,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters    11/17
    - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)
    - Vesna Djokic [Iris] (http://vgdjokic.dreamhosters.com/ITP/2016/11/17/iris/)
-   - Jingru Yin 
+   - Jingru Yin [final](http://www.jingruyin.net/2016/11/16/pcom-final-future-of-eating/)
    - Roi Lev [Final Project Proposal](http://www.roilev.com/2016/11/16/pov-project-proposal/)
    - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/17/icm-final-proposal-2/)
    - Alex Fast [Final Project Proposal] (http://www.alexfast.net/2016/11/10/the-virtual-batting-cage-d/) and [mobile code] (http://alpha.editor.p5js.org/projects/HJJZOfRxe)
