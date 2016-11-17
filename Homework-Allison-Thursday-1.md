@@ -808,7 +808,7 @@ Add a link to your final project proposal below.
 
 * Richard
 * Anne-Michelle [Final Proposal] (http://www.a-m-gallero.com/2016/11/17/icm-week-10-final-proposal-the-protest-time-machine/)
-* Lindsey P.
+* Lindsey P. [Final Proposal] (http://www.lindseypiscitell.com/2016/11/17/its-finals-time-making-sense-of-work-in-a-post-trump-america/)
 * Jacquelyn
 * Yueping
 * Siman
