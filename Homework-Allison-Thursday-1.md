@@ -807,7 +807,7 @@ Add a link to your final project proposal below.
 #### Group 2: November 17th
 
 * Richard
-* Anne-Michelle
+* Anne-Michelle [Final Proposal] (http://www.a-m-gallero.com/2016/11/17/icm-week-10-final-proposal-the-protest-time-machine/)
 * Lindsey P.
 * Jacquelyn
 * Yueping
