@@ -21,14 +21,11 @@ This session will be open work time and I'll be floating around helping with que
 * Diana Na
 * Annie Kim
 * Lin Yang
-* Yeseul Song
 
 ## Questions
 * How to convert from lat/lon to XY pixels?
    * add your name if interested in this question
 * How to use iOS accelerometer?
    * Lin Yang
-* What would be the best way to detect and track only one person using a camera when there are many people in a room? I'm trying to find a way with Kinect or webcam(+openCV) and any information would be helpful.
-   * Yeseul Song
 * Another question
    * your name
