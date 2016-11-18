@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Alexia --
 * Or --
 * Roxanne, Yun -- [Show me the Beatbox] (https://docs.google.com/presentation/d/1GRws2-AfTXtkX-_C750QB6cuJjkANCkbmdgwwWU6j84/edit#slide=id.g13b2a8f746_0_0), [Yun's Blog] (http://www.seetheunseen.xyz/2016/10/30/design-for-the-real-world-tech-research/)
-* Hayley --
+* Hayley --[Text-to-Voice](http://www.hhayley.com/2016/11/17/icm-final/)
 * Mint -- [Blog Link](http://www.worayalab.com/blog/fall-2016/icm/)
 * Jenny -- [Go Yang Yi] (http://jlimetc.tumblr.com/post/153280152037/goyangyi-evolves)
 
