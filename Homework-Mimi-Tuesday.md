@@ -7,7 +7,20 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Book Office Hours](https://itp.nyu.edu/inwiki/Signup/Mimi)
 
-## Week 11
+## Week 13 Final Project Presentations!
+   * [Brackets Editor](http://brackets.io/)
+   * Guidelines for Final Project
+      * 5 minutes
+      * Title
+      * What is it?
+      * Context
+      * Process - What significant things happened since you presented your proposal to influence your project?
+      * Next steps?
+
+### Final Project Links  
+   * [Link to your presentation](http://examp.le) | [Link to code](http://examp.le)
+
+## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
    * **Collect source material**: Drawings, Images, Videos, Sounds, Text
