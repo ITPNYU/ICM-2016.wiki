@@ -1,6 +1,6 @@
 Cassie's office hours are held on Wednesdays in the resident's office. Walk ins also welcome. 
 
-## Wednesday, November 16, 2016
+## Wednesday, November 30, 2016
 add your name below
 * 11:00 AM - 11:30 AM:
 * 11:30 AM - 12:00 PM:
