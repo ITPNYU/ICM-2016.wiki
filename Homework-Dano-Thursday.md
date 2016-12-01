@@ -7,6 +7,34 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Web Editor Link] (https://alpha.editor.p5js.org/)
 
+## User Testing
+
+The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do four rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
+
+It's up to you to design your "user testing".  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
+
+### Group A Presenters: 3:30 - 4:00,  4:45- 5:15
+   - Oriana Neidecker 
+   - Daniella Garcia
+   - Kenzo Nakamura 
+   - Jina Jung 
+   - Shelley Hu 
+   - Jixuan Sun 
+   - Dror Ayalon
+   - Chetan Hasabnis
+
+### Group B Presenters: 4:00 - 4:30, 5:15 - 5:45
+   - Kar Rosen  
+   - Vesna Djokic 
+   - Jingru Yin 
+   - Roi Lev 
+   - Elizabeth White 
+   - Alex Fast 
+   - Zhuoxi Song 
+   - Sharif Al-hadidi 
+
 
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
