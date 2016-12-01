@@ -13,11 +13,11 @@ It's up to you to design your "user testing".  It can mean something different f
 
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
-### Group A Presenters: 9:00 - 10:00
+### Group A Presenters: 3:10 - 4:10
 Yanlin, Or, Ishaan, Dorothy, Hayley, Eric, Grant & Katie
 
 
-### Group B Presenters: 10:15 - 11:15
+### Group B Presenters: 4:30 - 5:30
 Jade, Patrick, Jenny, Roxanne & Yun, Mint, Ji Young
 
 ## Final Project Proposals
