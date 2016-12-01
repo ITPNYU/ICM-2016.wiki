@@ -14,10 +14,10 @@ It's up to you to design your "user testing".  It can mean something different f
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
 ### Group A Presenters: 9:00 - 10:00
-shivanku, teresa, rushali, yuan, melissa, yeseul, amanda & annie
+shivanku, teresa, rushali, yuan, melissa, yeseul, ariana & alexia, ellen
 
 ### Group B Presenters: 10:15 - 11:15
-ariana & alexia, miao, cris, tong & lin, diana, stephanie, sebastian, ellen
+amanda & annie, miao, cris, tong & lin, diana, stephanie, sebastian
 
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
