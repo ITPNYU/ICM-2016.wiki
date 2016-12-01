@@ -829,3 +829,14 @@ can be accessed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
 Review for next week: [Javascript at the command
 line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 [NodeJS](https://nodejs.org/en/) and [Brackets](http://brackets.io/).
+
+## Final Project Documentation
+
+* Final project presentations are **Thursday, December 8th**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 16**.
+* It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+    * Title
+    * Brief written description
+    * Visual Documentation: sketch running online, images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
