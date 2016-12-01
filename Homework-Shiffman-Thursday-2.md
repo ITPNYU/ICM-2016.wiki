@@ -5,6 +5,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## User Testing
+
+The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
+
+It's up to you to design your "user testing".  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
+
+### Group A Presenters: 9:00 - 10:00
+Yanlin, Or, Ishaan, Dorothy, Hayley, Eric, Grant & Katie
+
+
+### Group B Presenters: 10:15 - 11:15
+Jade, Patrick, Jenny, Roxanne & Yun, Mint, Ji Young
+
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
