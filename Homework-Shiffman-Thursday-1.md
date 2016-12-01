@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
-* If you are presenting outside of room 15, please indicate below.
+* If you are presenting outside of room 50, please indicate below.
 
 ## User Testing
 
