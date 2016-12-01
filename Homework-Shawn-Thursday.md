@@ -7,6 +7,20 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 Homework:
 
+# Week 13
+
+## User Testing
+
+The testing will follow a speed-dating format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will view or interact with or listen to your project for ~5-7 minutes.   We'll rotate so that all testers will try each project and provide feedback.
+
+It's up to you to design your user testing.  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The rule that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+### Group A Presenters: 12:25 - 1:25
+Ahmad, Alejandro, Danni, Jaycee, Jesal, Jinhee, Manning, Marco
+
+### Group B Presenters: 1:40 - 2:40
+Ari, Stanlyn, Swapna, Scott, Regina, Pan, Nitish, Akmyrat
+
 # Week 10
 
 ### What you need to do now:
