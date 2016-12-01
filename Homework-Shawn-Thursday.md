@@ -50,7 +50,7 @@ Ari, Stanlyn, Swapna, Scott, Regina, Pan, Nitish, Akmyrat
 - Marco --
 - Nitish -- [KoniBot app] (http://www.nitishitp.com/icm#icmassignmentfinal)
 - Pan -- [My Refrigerator](http://www.panpanstudio.com/2016/11/10/final-idea-icm/)
-- Regina --[Soundscapes] (https://regina-cantu.squarespace.com/lola-does-itp/2016/11/10/icm-the-final-i)
+- Regina --[Actually...Scratch that](http://www.reginacantu.com/lola-does-itp/2016/12/1/actuallyscratch-that-aka-the-final-ii)
 - Scott --[Backdrop] (http://www.electricsleep.net/icm/2016/11/10/-final-project-proposal)
 - Swapna -- data visualisation (http://www.swapna.net/blog/category/introduction-to-computational-media/)
 - Stanlyn --
