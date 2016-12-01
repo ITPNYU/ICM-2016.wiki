@@ -6,8 +6,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 ## Final Project Documentation
-* Final project presentations are **Wednesday, December 2nd**. In class presentations will be approximately 7 minutes each, I will be strict about the time to keep everything fair.  We also need 10 minutes at the end to do course evaluations.
-* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 18**.
+* Final project presentations are **Thursday, December 8th**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 16**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
     * Brief written description
