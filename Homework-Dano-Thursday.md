@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do four rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
 
-It's up to you to design your "user testing".  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The point here is to LISTEN and write down notes about the user's reaction.  The best case is that you do no explaining of the project until after the user has viewed/interacted.
+It's up to you to design your "user testing".  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The point here is to **LISTEN** and write down notes about the user's reaction.  The best case is that you do no explaining of the project until after the user has viewed/interacted.
 
 ### Group A Presenters: 3:30 - 4:00,  4:45- 5:15
    - Oriana Neidecker 
