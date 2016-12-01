@@ -633,3 +633,14 @@ Add a link to your final project proposal below.
 * Dols -- [Tamagotchi] (https://www.google.com/search?q=tamagotchi&biw=1280&bih=703&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjem-GHg5_QAhWK5IMKHTsCDhUQ_AUIBygC); [Boids](https://p5js.org/examples/simulate-flocking.html)
 * Kripchak -- [Final Project Title: Indecisiveness (aka Too Many Proposals) ] (http://www.kripchak.com/2016/11/10/icm-final-project-proposals/)
 * Dani --- [Final Project Proposal] (https://docs.google.com/presentation/d/16d6PtCCYJyAm5DISs71-wLMbjnGtj3Tl7j7oz8UT4r0/edit?usp=sharing)
+
+## Final Project Documentation
+
+* Final project presentations are **Thursday, December 8th**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 16**.
+* It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+    * Title
+    * Brief written description
+    * Visual Documentation: sketch running online, images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
