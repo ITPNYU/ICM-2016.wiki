@@ -40,7 +40,7 @@ Ari, Stanlyn, Swapna, Scott, Regina, Pan, Nitish, Akmyrat
 - Shawn -- [Proposal](http://www.walking-productions.com/notslop/)
 - Ahmad -- [ITP Projects] https://github.com/muji786/icm/tree/master
 - Akmyrat --
-- Alejandro --
+- Alejandro -- ['Composite';] (http://itp.matamala.info/blog/icm-and-pcomm-final-wip)
 - Ari -- [proposal] (http://www.ariciano.com/introduction-to-computational-media/)
 - Danni --
 - Jaycee -- [hello joe] (http://www.holmesjaycee.com/2016/11/10/icm-the-final/)
