@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Final Project Links  
    * [Link to your presentation](http://examp.le) | [Link to code](http://examp.le)
-   * [Algo-Rhythms - Tiri Kananuruk](https://docs.google.com/a/nyu.edu/presentation/d/1Dc87GyHxl_ME4VsaL0_kTNGwz2zvqyn1M3eTnOguPiQ/edit?usp=sharing) | [Link to code](http://examp.le)
+   * [Tiri Kananuruk - Algo-Rhythms](https://docs.google.com/a/nyu.edu/presentation/d/1Dc87GyHxl_ME4VsaL0_kTNGwz2zvqyn1M3eTnOguPiQ/edit?usp=sharing) | [Link to code](http://examp.le)
 
 ## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
