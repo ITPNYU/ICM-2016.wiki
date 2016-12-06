@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yihan&Yuqiao-Fast Breakfest[Link to Mobile]http://alpha.editor.p5js.org/full/BJc8V3QQx
              [Link to Mobile2]http://alpha.editor.p5js.org/full/Hym-8c7mg
    * [Brandon Kader] (http://alpha.editor.p5js.org/bkader/sketches/HkAlycEXl) 
+
 ## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
