@@ -847,3 +847,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 
 * Dominic Barrett [Final](http://alpha.editor.p5js.org/full/ry5CJHLQl)
 * Chris Hall [Slides] (https://docs.google.com/a/nyu.edu/presentation/d/143h-yXdh6EZkjznCxUirK32sWfTsQE03n3-JWBzsIWI/edit?usp=sharing)
+* Anne-Michelle Gallero [The Protest Time Machine] (<iframe src="https://alpha.editor.p5js.org/embed/ByFNMhU7x"></iframe>), [Code] (https://alpha.editor.p5js.org/amgalnyu/sketches/ByFNMhU7x)
