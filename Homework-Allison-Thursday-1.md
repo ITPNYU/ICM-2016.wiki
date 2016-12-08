@@ -846,3 +846,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 ## Final Links
 
 * Dominic Barrett [Final](http://alpha.editor.p5js.org/full/ry5CJHLQl)
+* Chris Hall [Slides] (https://docs.google.com/a/nyu.edu/presentation/d/143h-yXdh6EZkjznCxUirK32sWfTsQE03n3-JWBzsIWI/edit?usp=sharing)
