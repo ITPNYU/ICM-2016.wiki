@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alexia
 * Patrick
 * Hayley
-* Or
+* Or - [Forever](https://forever-music.herokuapp.com/), [Code](https://github.com/juniorxsound/Forever), [Documentation](http://itp.orfleisher.com/2016/12/07/forever-icm-final-project/)
 * Mint
 * Ishaan
 
