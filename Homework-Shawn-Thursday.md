@@ -19,7 +19,7 @@ It's up to you to design your user testing.  It can mean something different for
 Ahmad, Alejandro, Danni, Jaycee, Jesal, Jinhee, Manning, Marco
 
 ### Group B Presenters: 1:40 - 2:40
-Ari, Stanlyn, Swapna, Scott, Regina, Pan, Nitish, Akmyrat
+Ari, Stanlyn, Swapna, Scott, Regina(https://alpha.editor.p5js.org/RSofiaC/sketches/BJrw-aI7g), Pan, Nitish, Akmyrat
 
 # Week 10
 
