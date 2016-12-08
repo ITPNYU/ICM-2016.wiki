@@ -7,7 +7,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Web Editor Link] (https://alpha.editor.p5js.org/)
 
-## User Testing
+## FINAL PROJECT DOCUMENTATION
+
+   - Oriana Neidecker 
+   - Daniella Garcia
+   - Kenzo Nakamura 
+   - Jina Jung 
+   - Shelley Hu 
+   - Jixuan Sun 
+   - Dror Ayalon
+   - Chetan Hasabnis
+   - Kar Rosen  
+   - Vesna Djokic 
+   - Jingru Yin 
+   - Roi Lev 
+   - Elizabeth White 
+   - Alex Fast 
+   - Zhuoxi Song 
+   - Sharif Al-hadidi 
 
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do four rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
 
