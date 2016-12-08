@@ -850,3 +850,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Anne-Michelle Gallero [The Protest Time Machine] (https://alpha.editor.p5js.org/embed/ByFNMhU7x">) [Code] (https://alpha.editor.p5js.org/amgalnyu/sketches/ByFNMhU7x)
 * Yueping [Slides] (https://yuepingwang.wordpress.com/2016/12/08/atomu-final-presentation-intro-to-computational-media/)
 * Steven [Final](http://www.stevenraysimon.com/itp/compMedia.html)
+* Laura [Final] (http://familytrees.laurakerry.com/)
