@@ -20,7 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of room 50, please indicate below.
 * Grant & Katie
 * Roxanne & Yun
-* Eric
+* Eric [Alaska Dynamic Sculpture](https://www.wenqili.com/blog/2016/12/8/icm-final-alaska-aka-iceberg)
 * Yanlin
 * Dorothy
 * Jade,
