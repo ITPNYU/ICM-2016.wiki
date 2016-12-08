@@ -849,3 +849,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Chris Hall [Slides] (https://docs.google.com/a/nyu.edu/presentation/d/143h-yXdh6EZkjznCxUirK32sWfTsQE03n3-JWBzsIWI/edit?usp=sharing)
 * Anne-Michelle Gallero [The Protest Time Machine] (https://alpha.editor.p5js.org/embed/ByFNMhU7x">) [Code] (https://alpha.editor.p5js.org/amgalnyu/sketches/ByFNMhU7x)
 * Yueping [Slides] (https://yuepingwang.wordpress.com/2016/12/08/atomu-final-presentation-intro-to-computational-media/)
+* Steven [Final](http://www.stevenraysimon.com/itp/compMedia.html)
