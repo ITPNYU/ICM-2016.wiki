@@ -23,7 +23,7 @@ Homework:
 
 * Danni
 * Alejandro
-* Jaycee 
+* Nitish
 * Jesal 
 * Jinhee 
 * Manning 
@@ -37,7 +37,7 @@ Homework:
 * Scott
 * Regina
 * Pan 
-* Nitish
+* Jaycee 
 
 # Week 13
 
