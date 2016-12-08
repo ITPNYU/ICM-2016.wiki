@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Hayley
 * Or - [Forever](https://forever-music.herokuapp.com/), [Code](https://github.com/juniorxsound/Forever), [Documentation](http://itp.orfleisher.com/2016/12/07/forever-icm-final-project/)
 * Mint
-* Ishaan
+* Ishaan - [Villains & Coins](https://alpha.editor.p5js.org/full/rJaxQYLQl), [Code](https://alpha.editor.p5js.org/imc263/sketches/rJaxQYLQl), [Blog](http://ishaanchaudhary.com/2016/12/08/icm-final-interactive-music-visualizer/)
 
 ## User Testing
 
