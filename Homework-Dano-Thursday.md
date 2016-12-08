@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Vesna Djokic 
    - Jingru Yin 
    - Roi Lev 
-   - Elizabeth White 
+   - Elizabeth White [ITP BLOG] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/)
    - Alex Fast 
    - Zhuoxi Song 
    - Sharif Al-hadidi 
