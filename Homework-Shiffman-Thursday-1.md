@@ -18,6 +18,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
+* yeseul
+* stephanie
+* ellen
+* yuan
+* rushali
+* tong & lin
+* melissa
+* shivanku
+* miao
+* ariana
+* cris
+* teresa
+* sebastian
+* diana
+* amanda & annie
+* jenny
 
 ## User Testing
 
@@ -37,7 +53,7 @@ amanda & annie, miao, cris, tong & lin, diana, stephanie, sebastian
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
   2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
-  3. Final projects can be collaborations with anyone in any class. 
+  3. Final projects can be collaborations with anyone in any class.
   4. Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
 ### What you need to do now:
@@ -49,7 +65,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    * **Collect ideas for 1-sentence description?**
    * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
    * **Collect questions for your classmates.**
-      * What are you unsure of? Conceptually and technically. 
+      * What are you unsure of? Conceptually and technically.
 2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
@@ -83,8 +99,8 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
     - Make something responsive to microphone input.
-    - Create a "photobooth" with augmented snapshots from a camera. 
-    - Create a "painting" system that colors pixels according to camera input or a video. 
+    - Create a "photobooth" with augmented snapshots from a camera.
+    - Create a "painting" system that colors pixels according to camera input or a video.
 
 2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
@@ -133,7 +149,7 @@ Note that those of you who did not present last week will present this week as i
   - tong - [blog](http://www.xitongxu.com/2016/11/03/dancing-clocks/) , [sketch] (https://alpha.editor.p5js.org/projects/ryl2IZule)
   - annie - [blog](http://www.sseyyo.com/2016/11/03/week-9-video-and-sound/), [sketch](https://alpha.editor.p5js.org/projects/HksDUPLxg)
   - lin - [blog](http://www.linyang.info/2016/11/03/icm-week-9/), [sketch](https://alpha.editor.p5js.org/projects/SJ3Q2Lull)
-  - yeseul 
+  - yeseul
   - shivanku - [Error](https://alpha.editor.p5js.org/projects/SJ7LKFuee), [Other Stuff](https://alpha.editor.p5js.org/projects/SyYUm8dlx)
   - stephanie - [blog post-idea](http://anotheridea.co/2016/11/02/bird-sounds-in-c/), [blog post-interface](http://anotheridea.co/2016/11/02/sound-notation/), [code](https://alpha.editor.p5js.org/projects/B1eO_1_lg);
 * Non-presenters
@@ -165,7 +181,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - Getting Started with p5.js - chapter 12
   - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
   - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
-  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 #### Examples
@@ -182,7 +198,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   * [Wordnik](http://alpha.editor.p5js.org/projects/Bkb7WPU1l)
   * [Flipping](http://alpha.editor.p5js.org/projects/Bk0UbLUJx)
   * [Drag and Drop](http://alpha.editor.p5js.org/projects/rkwVCrIkl)
-  * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx) 
+  * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx)
 
 #### Questions ([example questions](Example-Questions))
 * "don't make functions within a loop"  (youtube channel 6.4 did so)
@@ -207,7 +223,7 @@ Note that half of you will present this week, the other half next. You should co
   - tong -[test](http://www.xitongxu.com/2016/10/27/test-for-json-data/)
   - annie - [sketch](http://alpha.editor.p5js.org/projects/Bk9q2lyge),[blog](http://www.sseyyo.com/2016/10/27/api/)
   - lin - [sketch](http://alpha.editor.p5js.org/embed/BynpgQ1ee),[blog](http://www.linyang.info/2016/10/27/icm-week-8/)
-  - yeseul 
+  - yeseul
   - shivanku [GuardianAPI](http://alpha.editor.p5js.org/embed/B1Rj2m1lg)
   - stephanie [Code](https://alpha.editor.p5js.org/projects/By_4D8I1e)
 
@@ -259,9 +275,9 @@ Note that half of you will present this week, the other half next. You should co
 
 #### Add Homework Here
 * stephanie -- [Blog: Reading Words] (http://anotheridea.co/2016/10/19/sketch-06-looking-at-words/), [Code - editor](https://alpha.editor.p5js.org/projects/Syai7qrkx), [Code - GitHub](https://github.com/stephkoltun/ICM-homework/tree/master/06_wordTypeHighlighting)
-- amanda 
+- amanda
 * rushali [editor](https://alpha.editor.p5js.org/projects/SyNr7qBJx)
-- yeseul 
+- yeseul
 * melissa [sketch](http://alpha.editor.p5js.org/projects/BkjH_aHyx)
 - teresa [Blog] (http://www.tianrandesign.com/2016/10/20/icm-week7-beyond-the-canvas-in-p5/), [Code-editor](https://alpha.editor.p5js.org/projects/H1FYY15C)
 - yuan
@@ -269,10 +285,10 @@ Note that half of you will present this week, the other half next. You should co
 - tong
 * miao [HW7 code](https://alpha.editor.p5js.org/projects/SkmIW2QJl)
 - cris [Blog](http://itp.3laab.com/2016/10/20/face-swap/), [Code](https://github.com/cvalenzuela/faceswapextension), [Bonus: Last HW with nlp](https://github.com/cvalenzuela/nutritionfacts)
-- annie 
+- annie
 - lin
 - ellen
-- shivanku 
+- shivanku
 - sebastian [blog](http://www.adorevolution.com/itp?tag=icm)
 * diana [blog](http://kyungana.com/category/intro-to-computer-meida/), [code](https://alpha.editor.p5js.org/projects/HkFaz5rJl)
 - ariana http://www.arianavassilopoulou.com/2016/10/20/week-7-dom-library/
@@ -302,12 +318,12 @@ In the end the goal is to have code in `draw()` that only makes calls to objects
 ```javascript
 function draw() {
   background(0);
-  
+
   // A single object
   apple.chop();
   // Another object
   orange.peel();
-  
+
   // Calling a function on all of the objects in an array
   for (var i = 0; i < grapes.length; i++) {
     grapes[i].pluck();
@@ -348,12 +364,12 @@ function draw() {
   - annie [sketch](https://alpha.editor.p5js.org/projects/SkiskGTR)
   - lin   [Bird in Rainy Day (Blog)](http://www.linyang.info/2016/10/11/bird-in-rainy-day/#more-363), [Bird in Rainy Day (Sketch)](https://alpha.editor.p5js.org/projects/S1QaLGTC)
   - ellen[Synthesis](http://ellenileun.com/itpblog/?category=ICM)
-  - shivanku 
+  - shivanku
   - sebastian
   * diana [Blog](http://kyungana.com/category/intro-to-computer-meida/)
 
 ## Week 4
-1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
      - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
@@ -382,7 +398,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * What's the best way to have multiple sketches running on the same window?
-   * How to make several elements rotate according to their own coordinate? 
+   * How to make several elements rotate according to their own coordinate?
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -443,12 +459,12 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * Can you have multiple canvas? Can part of your code run as 2D and the rest on 3D(WEBGL)?
- 
+
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   - amanda, yeseul, melissa - [Text Rain](http://codepen.io/pyeseul/pen/gwWvmL)
   - teresa, yuan-- [Wave] (https://alpha.editor.p5js.org/projects/BJTWQ9cp)
-  - ariana, tong 
+  - ariana, tong
  - Ariana and Tong - http://www.arianavassilopoulou.com/2016/09/29/week-3/ https://alpha.editor.p5js.org/projects/BkBRdoST
   - rushali, miao - Rushali - [alpha](https://alpha.editor.p5js.org/projects/HJSqOhtp), Miao - [waving circle](https://alpha.editor.p5js.org/projects/Hy8om-w6) -- we have two versions of the same movements.
   - cris, stephanie -- Cris: [Loom](http://itp.3laab.com/2016/09/28/loom/), [Digital Loom](http://3laab.com/digitalloom) and Steph: [Blog Post](http://anotheridea.co/2016/09/28/sketch-03-an-animated-loom/), [Loom Sketch](https://alpha.editor.p5js.org/projects/SJxJto8p)-- we made two codes based on the same idea.
@@ -462,7 +478,7 @@ function draw() {
 0. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * `map()` and `random()` videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-1. DO: 
+1. DO:
   * Create a sketch that includes (all of these):
     * One element controlled by the mouse.
     * One element that changes over time, independently of the mouse.
@@ -473,10 +489,10 @@ function draw() {
   * Videos
     * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
     * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-  * Getting Started with p5: 
+  * Getting Started with p5:
     * Read Chapters 5 (Response) and 8 (Motion).
     * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
-    * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+    * If you're interested, read Chapter 6 on Translate, Rotate and Scale.
 3. EXAMPLE CODE:
   - [random painting](https://alpha.editor.p5js.org/projects/HJg8jfcT3)
   - [mouse controlled painting](https://alpha.editor.p5js.org/projects/r1JeQqa3)
@@ -503,10 +519,10 @@ function draw() {
    * Stephanie -- [blog post](http://anotheridea.co/2016/09/21/sketch-02-slit-screen/), [sketch1](https://alpha.editor.p5js.org/projects/r1aLt9gp), [sketch2] (https://alpha.editor.p5js.org/projects/S1RWg3xp)
    * Cristóbal - [blog post](http://itp.3laab.com/2016/09/22/different-everytime/) , [sketch](https://alpha.editor.p5js.org/projects/H1s1EhxT)
    * Yeseul - [blog post](http://yeseul-itp.tumblr.com/post/150736604467/week2), [sketch](http://codepen.io/pyeseul/pen/rrLRRk)
-   * Ran Tian - [blog post](http://www.tianrandesign.com/2016/09/22/icm-week2-rainy-autumn/) , [Rainy Autumn](https://alpha.editor.p5js.org/projects/rkBAHA3h) 
-   * Tong - [blog post](http://www.xitongxu.com/2016/09/22/123/) , [NEW "PONG" GAME](https://alpha.editor.p5js.org/projects/rykwA2la) 
+   * Ran Tian - [blog post](http://www.tianrandesign.com/2016/09/22/icm-week2-rainy-autumn/) , [Rainy Autumn](https://alpha.editor.p5js.org/projects/rkBAHA3h)
+   * Tong - [blog post](http://www.xitongxu.com/2016/09/22/123/) , [NEW "PONG" GAME](https://alpha.editor.p5js.org/projects/rykwA2la)
    * Diana - [blog post](http://kyungana.com/2016/09/22/under-the-sea/), [sketch](https://alpha.editor.p5js.org/projects/SypPhog6)
-   * Rushali [blog](http://rushaliparatey.com/we-like-to-move-it-move-it/) 
+   * Rushali [blog](http://rushaliparatey.com/we-like-to-move-it-move-it/)
    * Yuan - [week 2](https://alpha.editor.p5js.org/projects/B1_P4ebp)
    * Ellen - [Blog post](http://ellenileun.com/itpblog/?category=ICM)[Week2](https://alpha.editor.p5js.org/projects/HkJoCA3n)
    * Shivanku -- [blog post](http://blog.shivanku.com/2016/09/22/a-basic-ball-bouncing-game-in-p5-js/), [sketch](https://alpha.editor.p5js.org/projects/SJmOWmR3)
@@ -554,10 +570,10 @@ function draw() {
 * Stephanie Koltun -- [sketch documentation](http://anotheridea.co/2016/09/14/sketch01/), [confetti](https://alpha.editor.p5js.org/projects/SyF8spVn), [Intro Blog Post](http://anotheridea.co/2016/09/14/on-computation/)
 * Seyoung Annie Kim - [What I'm Doing Now](https://alpha.editor.p5js.org/full/HJxrd8vn) , [documentation](http://www.sseyyo.com/category/computational-media/)
 * Xitong XU-- [Night Night] (https://alpha.editor.p5js.org/projects/rkmb0DP3) , [Blog post] (http://www.xitongxu.com/2016/09/15/night-night/)
-* Yuan Chen -- [documentation](http://www.yuan12.com/blog?category=ICM), [Yuan's monster](https://alpha.editor.p5js.org/projects/rkLEnLM2) 
+* Yuan Chen -- [documentation](http://www.yuan12.com/blog?category=ICM), [Yuan's monster](https://alpha.editor.p5js.org/projects/rkLEnLM2)
 * Amanda Lee -- [First week] (http://www.amandamj-lee.com/2016/09/11/icm-first-week/)
 * Rushali Paratey -- [documentation] (http://rushaliparatey.com/category/icm/)
-* Ran Tian -- [ICM: /Class1/](http://www.tianrandesign.com/2016/09/15/icm-class1-i-love-diving/) , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn) 
+* Ran Tian -- [ICM: /Class1/](http://www.tianrandesign.com/2016/09/15/icm-class1-i-love-diving/) , [I love diving](https://alpha.editor.p5js.org/projects/HJ1UAFvn)
 * Il Eun Ellen Kim -- [Week1](http://ellenileun.com/itpblog/?category=ICM) [Direct sketch URL](https://alpha.editor.p5js.org/full/SyQbYzwh)
 * Melissa Parker -- [Draw Something](http://www.mejiasparker.com/2016/09/14/draw-something/), [MMP self portrait](https://alpha.editor.p5js.org/projects/r1Pd_nv3)
 * Ariana Vassilopoulou - week1 (http://www.arianavassilopoulou.com/category/intro-to-computational-media/) (http://arianavassilopoulou.com/housefinal/)

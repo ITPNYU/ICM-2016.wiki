@@ -18,6 +18,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
+* Grant & Katie
+* Roxanne & Yun
+* Eric
+* Yanlin
+* Dorothy
+* Jade,
+* Ji Young
+* Alexia
+* Patrick
+* Hayley
+* Or
+* Mint
+* Ishaan
 
 ## User Testing
 
@@ -38,7 +51,7 @@ Jade, Patrick, Jenny, Roxanne & Yun, Mint, Ji Young
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
   2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
-  3. Final projects can be collaborations with anyone in any class. 
+  3. Final projects can be collaborations with anyone in any class.
   4. Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
 ### What you need to do now:
@@ -50,7 +63,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    * **Collect ideas for 1-sentence description?**
    * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
    * **Collect questions for your classmates.**
-      * What are you unsure of? Conceptually and technically. 
+      * What are you unsure of? Conceptually and technically.
 2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
 ### Final Project Proposals
@@ -79,8 +92,8 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
     - Make something responsive to microphone input.
-    - Create a "photobooth" with augmented snapshots from a camera. 
-    - Create a "painting" system that colors pixels according to camera input or a video. 
+    - Create a "photobooth" with augmented snapshots from a camera.
+    - Create a "painting" system that colors pixels according to camera input or a video.
 
 2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
@@ -122,7 +135,7 @@ Note that those of you who did not present last week will present this week as i
   * Jenny -- [Sketch in progress](http://alpha.editor.p5js.org/embed/HkZ-Iswgx), [Blog Post](http://jlimetc.tumblr.com/post/152658438097/agent-216)
   * Ishaan -- [Ritual Interactive Visualizer] (https://alpha.editor.p5js.org/full/BJ-tpQuxl)
   * Hayley -- [TypingPiano](https://alpha.editor.p5js.org/projects/Bkn-96Ogg), [Blog]
-  * Dorothy -- 
+  * Dorothy --
   * Grant -- [Code] (https://alpha.editor.p5js.org/projects/ry-gmnugg), [Blog] (http://www.grantalanhenry.com/2016/11/03/the-cubs-win/)
   * Or -- [Mask](https://juniorxsound.github.io/Mirror/)
   * Yanlin -- |||(https://alpha.editor.p5js.org/projects/rkCqilKgx)
@@ -130,11 +143,11 @@ Note that those of you who did not present last week will present this week as i
   * Alexia --pixelized (http://www.alexiak.com/2016/11/03/pixelized/)
   * Katie -- [Rains With Sound] (https://alpha.editor.p5js.org/projects/rydwdwbgl), [Cubs Photobooth] (https://alpha.editor.p5js.org/projects/S10dtGOgl), [Almost Immediately] (http://www.katattakacs.com/itp/2016/11/03/when-media-works-immediately/)
   * Yun -- [Particle Sound Visualizer] (https://alpha.editor.p5js.org/embed/SyC7uyFex), [Blog] (http://www.seetheunseen.xyz/2016/11/03/icm-w9_particle-music-visualizer/)
-  * Mint -- 
+  * Mint --
   * Roxanne --         
-  * Patrick -- 
+  * Patrick --
   * Ji Young -- [Music Visualizer] (https://alpha.editor.p5js.org/projects/SyjlNZKle)
-  * Jade -- 
+  * Jade --
   * Eric --[Trippy III](https://alpha.editor.p5js.org/projects/r1I2VGtlx), [Blog](http://www.wenqili.com/blog/2016/11/03/icm-week-8-trippy-iii/)
 
 
@@ -157,7 +170,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - Getting Started with p5.js - chapter 12
   - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
   - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
-  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 #### Examples
@@ -197,7 +210,7 @@ Note that half of you will present this week, the other half next. You should co
   * Alexia -- *Used offline editor [Blog] (http://www.alexiak.com/2016/10/27/world-map-itp/)
   * Dorothy -- [population visualisation] (http://alpha.editor.p5js.org/projects/BkIvRTyle)
   * Grant -- [Code] (https://alpha.editor.p5js.org/projects/B1t1z9Jgl), [Blog] (http://www.grantalanhenry.com/2016/10/27/lights-camera-api/)
-  * Yanlin -- 
+  * Yanlin --
 
 
 # Week 7
@@ -236,7 +249,7 @@ Note that half of you will present this week, the other half next. You should co
 
 
 #### Questions ([example questions](Example-Questions))
-* Hayley -- p5 web editor warned 'infinite loop', I am really not sure where it is, and how can I solve this problem? 
+* Hayley -- p5 web editor warned 'infinite loop', I am really not sure where it is, and how can I solve this problem?
 
 #### Add data set that interests you here
 * Sport Stats - [ESPN] (http://www.espn.com/static/apis/devcenter/docs/scores.html#using-the-api) - mostly baseball stats because they are so specific and sortable (I think that's a useful thing, right?) - Katie
@@ -266,7 +279,7 @@ Note that half of you will present this week, the other half next. You should co
 * Grant -- [Blog] (http://www.grantalanhenry.com/2016/10/20/traffic-lights/), [Code] (http://alpha.editor.p5js.org/projects/BywjXcSJg)
 * Jade --
 * Eric -- [Weather Space](http://alpha.editor.p5js.org/projects/rJlyrii1l), [Blog Post, integrated work with week 8 project](http://www.wenqili.com/blog/2016/10/27/icm-week-8-weather-space/)
-* Yanlin -- 
+* Yanlin --
 
 
 ## Week 5
@@ -292,12 +305,12 @@ In the end the goal is to have code in `draw()` that only makes calls to objects
 ```javascript
 function draw() {
   background(0);
-  
+
   // A single object
   apple.chop();
   // Another object
   orange.peel();
-  
+
   // Calling a function on all of the objects in an array
   for (var i = 0; i < grapes.length; i++) {
     grapes[i].pluck();
@@ -325,16 +338,16 @@ function draw() {
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Yun -- [Synthesis](http://www.seetheunseen.xyz/2016/10/07/phycompicm-synthesis-raindrop-with-a-moisture-sensor/), [Dot Movements using Math](https://alpha.editor.p5js.org/projects/r1PQTBTR)
-  * Katie -- [Branching Out: ICM PComp Synthesis] (http://www.katattakacs.com/itp/2016/10/12/branching-out-icm-and-pcomp-synthesis-workshop/), [Raining: The Re-Return] (http://www.katattakacs.com/itp/2016/10/12/raining-the-re-return/), [The Rains Sketch] (https://alpha.editor.p5js.org/projects/SJ5HJUE0) 
+  * Katie -- [Branching Out: ICM PComp Synthesis] (http://www.katattakacs.com/itp/2016/10/12/branching-out-icm-and-pcomp-synthesis-workshop/), [Raining: The Re-Return] (http://www.katattakacs.com/itp/2016/10/12/raining-the-re-return/), [The Rains Sketch] (https://alpha.editor.p5js.org/projects/SJ5HJUE0)
   * Jade -- [Synthesis blog] (http://www.jingfei-lin.com/2016/10/12/icm-synthesis/), [serial drawing] (https://alpha.editor.p5js.org/projects/rkBlxwBA)
   * Eric -- [Trippy 3rd](https://alpha.editor.p5js.org/projects/r1gZE7rEC),[Synthesis Blog:Trippy 2nd](http://www.wenqili.com/blog/2016/10/07/icm-synthesis/)
   * Jenny -- [Synthesis: Push-Button Mickeys] (https://alpha.editor.p5js.org/projects/Bkn53DFR), [Video of Mickeys] (https://www.youtube.com/watch?v=bW1l1A28Vxo&feature=youtu.be)
   * Alexia -- [under_the_sea] (https://alpha.editor.p5js.org/projects/ry77ro5C), [synthesis] (http://www.alexiak.com/2016/10/11/328/)
   * Ji Young -- [Synthesis Workshop](http://www.jiyoungchun.com/2016/10/08/synthesis-workshop-extended-mario-monster-game-project/), [Apple Pick](https://alpha.editor.p5js.org/projects/HyWDuSp0)
   * Dorothy --
-  * Yanlin -- 
+  * Yanlin --
   * Or [Synthesis](http://itp.orfleisher.com/2016/10/10/synthesis-icm-physcomp-%E2%99%A5/), [Serial Drum Machine](http://itp.orfleisher.com/2016/10/10/physical-computing-lesson6/), [leapo](http://itp.orfleisher.com/2016/10/13/icm-lesson-6/)
-  * Grant -- [rbSmoke] (https://alpha.editor.p5js.org/projects/SJcUVSTA), [Blog] (http://www.grantalanhenry.com/2016/10/13/rbsmoke/) 
+  * Grant -- [rbSmoke] (https://alpha.editor.p5js.org/projects/SJcUVSTA), [Blog] (http://www.grantalanhenry.com/2016/10/13/rbsmoke/)
   * Mint --
   * Patrick -- [Sketch] (https://alpha.editor.p5js.org/projects/BkKs2JnA)| [Blog] (http://www.letspresto.com/2016/10/13/visualizing-sleep-sound-by-jamie-xx/)
   * Hayley -- [Synthesis : backpack](https://alpha.editor.p5js.org/projects/rJ3QQNT0) ,[blog](http://www.hhayley.com/2016/10/13/icm-backpack-p5-js-arduino/),[weavingGenerator-smartphone](http://www.hhayley.com/2016/10/08/icm-weaving-generator-v03-with-a-smartphone-and-arduino/) , [Object : Pistachio] (https://alpha.editor.p5js.org/projects/Sy9GxUlJe)
@@ -342,7 +355,7 @@ function draw() {
   * Ishaan --  [Pizza Munch Game] (https://alpha.editor.p5js.org/projects/SyXj5U6A)
 
 ## Week 4
-1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
      - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
@@ -432,7 +445,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * your question here
- 
+
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
   * Alexia, Ji Young -- [Blog: Door to the other world] (http://www.jiyoungchun.com/2016/09/29/3-door-to-the-other-world/)  , [Sketch: Door to the Other World] (https://alpha.editor.p5js.org/projects/HyOqvkaT)
@@ -443,13 +456,13 @@ function draw() {
   * Patrick, Jenny [Kitties and Mice](https://alpha.editor.p5js.org/projects/HkLYjdY6) and [Mice Blog Post](http://jlimetc.tumblr.com/post/151105886962/of-mice-and-kitties) || [Patrick's Blog] (http://www.letspresto.com/2016/09/29/icm-lines-positions-buttons-rinse-repeat/) || [Lines,positions, buttons, rinse, repeat] (https://alpha.editor.p5js.org/projects/B1y-TCL6)
   * Haley, Eric [Hayley's Blog](http://www.hhayley.com/2016/09/29/icm-weaving-generator-v-02-with-eric/)||[Weaving Generator] (https://alpha.editor.p5js.org/projects/rJN7Uysa)
   * Roxanne, Ishaan - [bouncing banana] (https://alpha.editor.p5js.org/projects/HkfKO05a)
-  
+
 ## Week 2
 
 0. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * `map()` and `random()` videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-1. DO: 
+1. DO:
   * Create a sketch that includes (all of these):
     * One element controlled by the mouse.
     * One element that changes over time, independently of the mouse.
@@ -460,10 +473,10 @@ function draw() {
   * Videos
     * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
     * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-  * Getting Started with p5: 
+  * Getting Started with p5:
     * Read Chapters 5 (Response) and 8 (Motion).
     * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
-    * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+    * If you're interested, read Chapter 6 on Translate, Rotate and Scale.
 3. EXAMPLE CODE:
   - [random painting](https://alpha.editor.p5js.org/projects/HJg8jfcT3)
   - [mouse controlled painting](https://alpha.editor.p5js.org/projects/r1JeQqa3)
@@ -485,7 +498,7 @@ function draw() {
 
 #### Homework Links
    * Your Name -- [blog post](Link to Blog Post), [sketch](Link to Sketch) -- any other comments
-   * Or -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/) 
+   * Or -- [documentation](http://itp.orfleisher.com/?p=60&preview=true), [web audio visualiser](https://juniorxsound.github.io/music_visualiser/)
    * Katie -- [blog post](http://www.katattakacs.com/itp/2016/09/21/icm-week-2-this-star-needs-to-twinkle/), [sketch] (https://alpha.editor.p5js.org/projects/By7xK_nh) -- Still working on it...but here's a start...
    * Eric -- [blog post](http://www.wenqili.com/blog/2016/09/21/icm-week-2-the-small-bang/), [The Small Bang] (https://alpha.editor.p5js.org/projects/SJiEf3e6)
    * YUN -- [blog post](http://www.seetheunseen.xyz/2016/09/22/icm-w3_unexpected-fractal-code/), [Unexpected Fractal Code] (https://alpha.editor.p5js.org/projects/rykTNjZa)
@@ -522,7 +535,7 @@ function draw() {
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](Example-Questions)
-* Or Fleisher - While working with [P5.sound.js](https://p5js.org/reference/#/libraries/p5.sound) I wasn't able to run it on a local server due to _Navigator.getUserMedia()_ requiring an https server on Chrome. Is there anyway I can fix this issue? 
+* Or Fleisher - While working with [P5.sound.js](https://p5js.org/reference/#/libraries/p5.sound) I wasn't able to run it on a local server due to _Navigator.getUserMedia()_ requiring an https server on Chrome. Is there anyway I can fix this issue?
 * Katie Takacs - Can we talk about arcs? I think I get what each value is doing - but if we're being honest, it's a 50/50 chance that the value I change actually changes the thing I thought it would in the way I thought it would.
 * Dorothy Lam; ZiHong - How does P5.js as a library work with websites, or how do websites interpret the library? I remember from last class that P5 animations won't run if the site wasn't loaded with the library? Can you explain more how a library, a browser and javascript work together?
 * Kenzo - Is it possible to have the background change without having it "erase" the painting?
