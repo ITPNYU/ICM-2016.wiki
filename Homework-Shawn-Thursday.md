@@ -26,7 +26,7 @@ Homework:
 * Nitish
 * Jesal 
 * Jinhee 
-* Manning https://alpha.editor.p5js.org/horizonqu/sketches/Byg3Yw87e
+* Manning
 * Marco
 * Ahmad
 * BREAK
