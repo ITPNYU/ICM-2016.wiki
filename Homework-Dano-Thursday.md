@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Jixuan Sun 
    - Dror Ayalon
    - Chetan Hasabnis
-   - Kar Rosen  
+   - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
    - Vesna Djokic 
    - Jingru Yin 
    - Roi Lev 
@@ -88,7 +88,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
    - Chetan Hasabnis [Gestural Tracking] (http://www.chetanhasabnis.com/intro-to-computational-media/class-9), [Final Project Proposal](http://www.chetanhasabnis.com/intro-to-physical-computing/final) 
 
 #### Presenters    11/17
-   - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/)  // [Final Code] (https://alpha.editor.p5js.org/projects/ryx0_AxGe), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
+   - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/) 
    - Vesna Djokic [Iris] (http://vgdjokic.dreamhosters.com/ITP/2016/11/17/iris/)
    - Jingru Yin [final](http://www.jingruyin.net/2016/11/16/pcom-final-future-of-eating/)
    - Roi Lev [Final Project Proposal](http://www.roilev.com/2016/11/16/pov-project-proposal/)
