@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
              [Link to Mobile2]http://alpha.editor.p5js.org/full/Hym-8c7mg
    * [Brandon Kader] (http://alpha.editor.p5js.org/bkader/sketches/HkAlycEXl) 
    * Dong Chan Kim - [Final Project](http://chan.dreamhosters.com/2016/12/06/final-project/)/ [Link to code](https://alpha.editor.p5js.org/doulcks/sketches/Sk87CimQx)
-   Luqian Chen - http://www.chenluqian.com/2016/12/10/icm-final-2/ - code:https://alpha.editor.p5js.org/LuqianChen/sketches/SyMBScQ7g
+   * Luqian Chen - http://www.chenluqian.com/2016/12/10/icm-final-2/ - code:https://alpha.editor.p5js.org/LuqianChen/sketches/SyMBScQ7g
 
 ## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
