@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Final Project Links  
    * [Link to your presentation](http://examp.le) | [Link to code](http://examp.le)
-   * [Tiri Kananuruk - Algo-Rhythms](https://docs.google.com/a/nyu.edu/presentation/d/1Dc87GyHxl_ME4VsaL0_kTNGwz2zvqyn1M3eTnOguPiQ/edit?usp=sharing) | [Link to code](http://examp.le)
+   * [Tiri Kananuruk - Algo-Rhythms](http://xxx.tiri.xxx/algo-rhythms/) | [Link to code](http://examp.le)
    * [Younho Lee - Conversation Amplifier](https://drive.google.com/open?id=0Bw2i0Av-G4vxYnR2bXl0VEFqUjQ) | [Link to code] (https://drive.google.com/open?id=0Bw2i0Av-G4vxcF9XZ3dpZzZZaEk)
    * [Samantha Schulman - Rainbow Rain Coat]() | [P5 Sketch](https://alpha.editor.p5js.org/spschulman/sketches/S1aR6hXXl), [Arduino Code](http://www.samanthaschulman.com/2016/12/06/rainbow-rain-coat-neopixel-arduino-code/)
    
