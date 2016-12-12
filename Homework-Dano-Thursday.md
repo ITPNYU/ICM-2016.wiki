@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Shelley Hu 
    - Jixuan Sun [Final Code] (https://alpha.editor.p5js.org/jixuansun/sketches/HyFzOcdml), [Final Blog Post] (http://www.jixuansun.com/2016/12/08/icm-final-presentation/) 
    - Dror Ayalon
-   - Chetan Hasabnis
+   - Chetan Hasabnis [Final Blog Post][password: itp] (http://www.chetanhasabnis.com/intro-to-physical-computing/final)
    - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
    - Vesna Djokic 
    - Jingru Yin 
@@ -655,4 +655,3 @@ function draw() {
 1. Jingru Yin -- [Tarot] (https://alpha.editor.p5js.org/projects/BJztSD_3)
 1. Dror Ayalon -- [hello_itp: open on 2 screens, just tap/click](pale-blue-dot2.herokuapp.com), [the blog post] (http://www.itp.drorayalon.com/2016/09/15/hello_itp/)
 16. Chetan Hasabnis -- [Shooting Game](https://alpha.editor.p5js.org/projects/B1QKCFWp)
-
