@@ -34,6 +34,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nouf Aljowaysir [Multiverse] (http://www.multiverse-experience.com/) -- you can view source code in website (I just set up the hosting for it so it might be unstable due to propagation) [Multiverse_BlogPost] (http://www.noufaljo.com/?p=191)
 * Chloe Gao [Human In Mirror] (https://vimeo.com/195247394) |[CODE](https://github.com/chloechanggao/chloechanggao.github.io/tree/master/ICM_final_Human%20in%20mirror)
 
+* Alex Zimmer [form fitting film] (https://github.com/alexzimmer/changingmovie)
+
 ## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
