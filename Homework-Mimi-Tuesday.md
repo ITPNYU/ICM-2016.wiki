@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chloe Gao [Human In Mirror] (https://vimeo.com/195247394) |[CODE](https://github.com/chloechanggao/chloechanggao.github.io/tree/master/ICM_final_Human%20in%20mirror)
 
 * Alex Zimmer [form fitting film] (https://github.com/alexzimmer/changingmovie)
+* Ziyu He [I Will Love You Forever] (http://www.ziyuhe.info/icm/2016/12/5/final-project) [Code] (https://github.com/ziyuziyuziyu/iwillloveyouforever_code)
 
 ## Weeks 11
 1. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
