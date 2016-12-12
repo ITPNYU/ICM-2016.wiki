@@ -76,7 +76,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 - cris -- [Blog](http://itp.3laab.com/2016/11/08/tacto-firsts-drafts/)
 - teresa --[Blog](http://www.tianrandesign.com/2016/11/10/icm-finaldata-visualization-of-twitter/)
 - sebastian --[Blog](http://www.adorevolution.com/itp?tag=icm)
-- rushali --
+- rushali -- [Blog](http://rushaliparatey.com/icm-final-project-ideas/)
 - amanda, annie -- [Blog](http://www.amandamj-lee.com/2016/11/10/icm-final-project-proposals/) [blog](http://www.sseyyo.com/2016/11/10/final-project-phase-0-concept-brainstorming/)
 - yeseul --
 - melissa --
