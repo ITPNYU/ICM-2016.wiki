@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * sebastian
 * diana
 * amanda & annie
-* jenny -- (blog post)[http://jlimetc.tumblr.com/post/154431468127/laser-cats]
+* jenny -- [blog](http://jlimetc.tumblr.com/post/154431468127/laser-cats)
 
 ## User Testing
 
