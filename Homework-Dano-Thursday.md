@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Shelley Hu 
    - Jixuan Sun [Final Code] (https://alpha.editor.p5js.org/jixuansun/sketches/HyFzOcdml), [Final Blog Post] (http://www.jixuansun.com/2016/12/08/icm-final-presentation/) 
    - Dror Ayalon
-   - Chetan Hasabnis [Final Blog Post](http://www.chetanhasabnis.com/intro-to-physical-computing/final)[password: itp]
+   - Chetan Hasabnis [Final Blog Post/ inprogress](http://www.chetanhasabnis.com/intro-to-physical-computing/final)[password: itp]
    - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
    - Vesna Djokic 
    - Jingru Yin 
