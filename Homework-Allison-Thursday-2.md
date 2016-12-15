@@ -645,6 +645,7 @@ Add a link to your final project proposal below.
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 
+*Chester Dols(http://www.chesterdols.com/category/icm/) and Carlie Zhang(carlieyz.com)
 
 *David Temchulla Final Project - Final Project (http://alpha.editor.p5js.org/davidtemchulla/sketches/H1xWUdVDXg)
 
