@@ -845,7 +845,7 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 
 ## Final Links
 
-* Dominic Barrett [Final](http://alpha.editor.p5js.org/full/ry5CJHLQl)
+* Dominic Barrett [Final: The Impulse and The Response](https://alpha.editor.p5js.org/full/rynpqSe4e), [Blog Post](http://www.dominicbarrett.com/itpblog/?p=611)
 * Chris Hall [Slides] (https://docs.google.com/a/nyu.edu/presentation/d/143h-yXdh6EZkjznCxUirK32sWfTsQE03n3-JWBzsIWI/edit?usp=sharing)
 * Anne-Michelle Gallero - [Final] (http://www.a-m-gallero.com/2016/12/08/icm-week-14-final-project-the-protest-time-machine-in-lyrics/), [Code](https://alpha.editor.p5js.org/amgalnyu/sketches/ByFNMhU7x)
 * Yueping [Slides] (https://yuepingwang.wordpress.com/2016/12/08/atomu-final-presentation-intro-to-computational-media/)
