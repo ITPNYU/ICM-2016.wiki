@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
    - Alex Fast 
    - Zhuoxi Song 
-   - Sharif Al-hadidi [Final Project] (http://sharifhadidi.tumblr.com/post/154386880103/roommate-sanity-update)
+   - Sharif Al-hadidi [Final Project] (http://sharifhadidi.tumblr.com/post/154386880103/roommate-sanity-update)[Code for attempted Component](http://codepen.io/sharifh/pen/bBLOyX?editors=0010)[Code for failed components while learning](https://github.com/SharifH/Another-Atempt)[Working Version of a component](https://github.com/SharifH/component)
 
 
 ***
