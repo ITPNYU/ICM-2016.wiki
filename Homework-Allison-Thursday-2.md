@@ -651,3 +651,5 @@ Add a link to your final project proposal below.
 *David Temchulla Final Project - Final Project (http://alpha.editor.p5js.org/davidtemchulla/sketches/H1xWUdVDXg)
 
 *Dimos Markopoulos - Final Project (https://alpha.editor.p5js.org/dimosthenium1/sketches/B1_tUQvmg)
+
+*[Nate Padgett] (http://www.natepadgett.com/2016/12/16/icm-final-project-slingshot/) and Michael Kripchak - SlingShot
