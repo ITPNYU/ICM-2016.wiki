@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
    - Alex Fast 
    - Zhuoxi Song 
-   - Sharif Al-hadidi 
+   - Sharif Al-hadidi [Final Project] (http://sharifhadidi.tumblr.com/post/154386880103/roommate-sanity-update)
 
 
 ***
