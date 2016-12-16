@@ -853,3 +853,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Laura [Final] (http://familytrees.laurakerry.com/)
 * Jeff -  [Code] (https://github.com/jpark11/communicationdebt) [Blog] (http://www.jeff-park.com/2016/12/09/exploring-communication-debt-icm-final-project/) 
 * Pilar-Cova's Closet: a computational thinking toy for kids [P5 Sketch](https://alpha.editor.p5js.org/spacesloth/sketches/r1OgPf07x), [Blog post](http://itp.pilargomezruiz.com/2016/12/08/final-project-proposal-physical-computational-thinking-toy-for-kids/)
+* Jacquelyn Zen - [Turntable] (http://jackiezen.com/ICM/#final)
