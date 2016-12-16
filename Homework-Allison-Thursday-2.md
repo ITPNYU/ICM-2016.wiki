@@ -488,6 +488,7 @@ Add links to your homework (blog post and sketch) here.
 * Dani Kim --- [Blegh] (https://alpha.editor.p5js.org/projects/ByeKkgyel)
 * Yuhan--- [GifSeeker] (https://alpha.editor.p5js.org/projects/ry82YnJxl)
 * Kripchak -- [Game Review Data - GitHub](https://github.com/kripchak/Week08_HW_01), [blog](http://www.kripchak.com/2016/10/28/icm-week-08-data-analysis-and-vizualization/)
+* Nate -- [Police Violence] (https://alpha.editor.p5js.org/NateP/sketches/r15HOJWVe), [Blog] ( http://www.natepadgett.com/2016/11/15/icm-csv-test-map…-police-violence/)
 
 ## Week 9
 
