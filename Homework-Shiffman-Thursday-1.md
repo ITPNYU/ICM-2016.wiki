@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * stephanie
 * ellen
 * yuan -- [blog](http://www.yuan12.com/blog/2016/12/16/path-train-schedule) [code](https://alpha.editor.p5js.org/yc2521/sketches/r1obkrg4l)
-* rushali
+* rushali [blog] (http://rushaliparatey.com/memorybox-space/)
 * tong & lin
 * melissa
 * shivanku
