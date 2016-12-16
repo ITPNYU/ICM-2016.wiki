@@ -856,4 +856,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Jacquelyn Zen - [Turntable] (http://jackiezen.com/ICM/#final)
 * Bryan Hsu - [Drivr] (http://bryanhsu.com/drivr) Please go to the CODE portion of the Drivr page to view ICM documentation.
 * Mona Kim [Final] (http://www.hayeonkimdesigns.com/2016/12/16/icm-final-fungus/)
-* Lindsey D - [Code](https://alpha.editor.p5js.org/loulli/sketches/SJZrj-zXx) [Blog]
+* Lindsey D - [Code](https://alpha.editor.p5js.org/loulli/sketches/SJZrj-zXx) [Blog] (http://www.lindseydoes.com/2016/12/16/wrapping-up-icm-or-final-take-3/)
