@@ -655,3 +655,5 @@ Add a link to your final project proposal below.
 *[Nate Padgett] (http://www.natepadgett.com/2016/12/16/icm-final-project-slingshot/) and [Michael Kripchak] (http://www.kripchak.com/2016/12/16/icm-final-project-writeup/)- SlingShot
 
 *Yuhan Zhang-[Final Project] (http://yuhanzhang.space/2016/09/22/icm-week-2/)
+
+*Nanou -[Final Project] (http://www.nanoud.com/category/icm/)
