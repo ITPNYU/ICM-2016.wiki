@@ -36,7 +36,7 @@ Homework:
 * Swapna
 * Scott
 * Regina
-* Pan ---(http://www.panpanstudio.com/2016/12/16/icm-final-data/)
+* Pan ---[MindRider data vis](http://www.panpanstudio.com/2016/12/16/icm-final-data/)
 * Jaycee 
 
 # Week 13
