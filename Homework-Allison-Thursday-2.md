@@ -653,3 +653,5 @@ Add a link to your final project proposal below.
 *Dimos Markopoulos - Final Project (https://alpha.editor.p5js.org/dimosthenium1/sketches/B1_tUQvmg)
 
 *[Nate Padgett] (http://www.natepadgett.com/2016/12/16/icm-final-project-slingshot/) and Michael Kripchak - SlingShot
+
+*[Yuhan Zhang]- Final Project (http://yuhanzhang.space/2016/09/22/icm-week-2/)
