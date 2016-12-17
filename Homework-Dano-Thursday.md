@@ -20,7 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
    - Vesna Djokic 
    - Jingru Yin 
-   - Roi Lev 
+   - Roi Lev [PoV] (http://www.roilev.com/2016/12/17/pov-the-final-project/)
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
    - Alex Fast 
    - Zhuoxi Song 
