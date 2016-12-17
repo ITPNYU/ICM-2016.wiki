@@ -9,7 +9,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## FINAL PROJECT DOCUMENTATION
 
-   - Oriana Neidecker 
+   - Oriana Neidecker [Final Blog Post] (http://www.orianan.com/2016/12/14/words-that-stick/), [Final Code] (https://alpha.editor.p5js.org/full/ryFpfFIQe)
    - Daniella Garcia
    - Kenzo Nakamura 
    - Jina Jung 
