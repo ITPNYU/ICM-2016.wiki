@@ -859,3 +859,4 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Lindsey D - [Code](https://alpha.editor.p5js.org/loulli/sketches/SJZrj-zXx) [Blog]
 * Lindsey P - [Code] (https://alpha.editor.p5js.org/Lindsey.Piscitell/sketches/ryFpfFIQe) [Slides] (https://drive.google.com/drive/folders/0B4AmWDDckPM1WkpEVlZrQ0R0VFE?usp=sharing)
 * Grau Puche - [Final] (http://www.graupuche.info/blog/blog25_runner01)
+* Richard Lapham [Final] (http://www.richardlaphamblog.com/2016/12/08/360-in-2d/)
