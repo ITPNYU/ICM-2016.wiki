@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Patrick [Documentation (sorry for the slides, I'm having blog issues and will update over break)](https://docs.google.com/presentation/d/1EUJCq5t6oLnaqh05CCpLOS5bePVJNuppONveBagXeU8/edit#slide=id.g1a14c9bb77_0_0) [ITPodcast](https://letspresto.github.io/itpodcast/)
 * Hayley - [Blog](https://github.com/hhayley/TextToVoice_v1), [Code](https://github.com/hhayley/TextToVoice_v1)
 * Or - [Forever](https://forever-music.herokuapp.com/), [Code](https://github.com/juniorxsound/Forever), [Documentation](http://itp.orfleisher.com/2016/12/07/forever-icm-final-project/)
-* Mint - [Documentation](https://github.com/dodiku/the_video_machine_v2)
+* Mint - [Documentation](https://github.com/dodiku/the_video_machine_v2), [Blog](https://www.worayalab.com/blog/fall-2016/icm/)
 * Ishaan - [Villains & Coins](https://alpha.editor.p5js.org/full/rJaxQYLQl), [Code](https://alpha.editor.p5js.org/imc263/sketches/rJaxQYLQl), [Blog](http://ishaanchaudhary.com/2016/12/08/icm-final-interactive-music-visualizer/)
 
 ## User Testing
