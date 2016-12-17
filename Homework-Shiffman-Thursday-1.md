@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * miao
 * ariana
 * cris
-* teresa
+* teresa [blog] (http://www.tianrandesign.com/2016/12/08/icm-final/)
 * sebastian
 * diana
 * amanda & annie
