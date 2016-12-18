@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Oriana Neidecker [Final Blog Post] (http://www.orianan.com/2016/12/14/words-that-stick/), [Final Code] (https://alpha.editor.p5js.org/full/ryFpfFIQe)
    - Daniella Garcia
    - Kenzo Nakamura 
-   - Jina Jung 
+   - Jina Jung [Final Blog Post] (http://www.jinajungitp.com/category/com/)
    - Shelley Hu 
    - Jixuan Sun [Final Code] (https://alpha.editor.p5js.org/jixuansun/sketches/HyFzOcdml), [Final Blog Post] (http://www.jixuansun.com/2016/12/08/icm-final-presentation/) 
    - Dror Ayalon [Final project blog post](http://www.itp.drorayalon.com/2016/12/15/icm-final-nomnom-the-video-machine/) // [Final project repository](https://github.com/dodiku/the_video_machine_v2)
