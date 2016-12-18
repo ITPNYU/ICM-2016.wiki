@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ariana
 * cris
 * teresa [blog] (http://www.tianrandesign.com/2016/12/08/icm-final/) [code](https://github.com/tianrandesign/ICM/tree/master/node2)
-* sebastian
+* sebastian[blog](adorevolution.com/logicofsensation)
 * diana
 * amanda & annie
 * jenny -- [blog](http://jlimetc.tumblr.com/post/154431468127/laser-cats)
