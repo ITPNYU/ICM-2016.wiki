@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Dror Ayalon [Final project blog post](http://www.itp.drorayalon.com/2016/12/15/icm-final-nomnom-the-video-machine/) // [Final project repository](https://github.com/dodiku/the_video_machine_v2)
    - Chetan Hasabnis [Final Blog Post/ In Progress](http://www.chetanhasabnis.com/intro-to-physical-computing/final)[password: itp] [Project Site] (http://www.chetanhasabnis.com/disaster-recovery-system-extended.html)
    - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
-   - Vesna Djokic 
+   - Vesna Djokic [Blog for Iris.0-Iris.3 and Code for Iris.0, other vrs will be added to github] (http://vgdjokic.dreamhosters.com/ITP/)
    - Jingru Yin [final blog post](http://www.jingruyin.net/2016/11/16/future-of-eating/), [code](https://www.dropbox.com/s/tcqgcuqelz8l073/ICM-final.zip?dl=0)
    - Roi Lev [PoV] (http://www.roilev.com/2016/12/17/pov-the-final-project/)
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
