@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
-* Grant & Katie
+* Grant & Katie [Virtual Baseball Simulator Documentation...still in progress] (http://www.katattakacs.com/itp/2016/12/19/all-about-that-baseball/)
 * Roxanne & Yun
 * Eric [Blog](https://www.wenqili.com/blog/2016/12/8/icm-final-alaska-aka-iceberg),[Source code](https://github.com/wenqili/alaska),[Visual Documentation](https://vimeo.com/194891718/878b25ce84)
 * Yanlin
