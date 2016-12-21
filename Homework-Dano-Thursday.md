@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Roi Lev [PoV] (http://www.roilev.com/2016/12/17/pov-the-final-project/)
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
    - Alex Fast 
-   - Zhuoxi Song [Final Project] (http://sublime-sense.com/introduction-to-computational-media-icm/icm-final/494/)
+   - Zhuoxi Song [Final Blog] (http://sublime-sense.com/introduction-to-computational-media-icm/icm-final/494/), [repo] (https://github.com/zhuoxi/geometric-stage-5-ws)
    - Sharif Al-hadidi [Final Project] (http://sharifhadidi.tumblr.com/post/154386880103/roommate-sanity-update), [Code for attempted Component](http://codepen.io/sharifh/pen/bBLOyX?editors=0010), [Code for failed components while learning](https://github.com/SharifH/Another-Atempt), [Working Version of a component](https://github.com/SharifH/component)
 
 
