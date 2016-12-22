@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Jingru Yin [final blog post](http://www.jingruyin.net/2016/11/16/future-of-eating/), [code](https://www.dropbox.com/s/tcqgcuqelz8l073/ICM-final.zip?dl=0)
    - Roi Lev [PoV] (http://www.roilev.com/2016/12/17/pov-the-final-project/)
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
-   - Alex Fast 
+   - Alex Fast [blog post one] (http://www.alexfast.net/2016/12/08/icm-final/) and [blog post two](http://www.alexfast.net/2016/12/14/pcomp-final/)
    - Zhuoxi Song [blog] (http://sublime-sense.com/introduction-to-computational-media-icm/icm-final/494/), [repo] (https://github.com/zhuoxi/geometric-stage-5-ws) Thank you Dano! :)
    - Sharif Al-hadidi [Final Project] (http://sharifhadidi.tumblr.com/post/154386880103/roommate-sanity-update), [Code for attempted Component](http://codepen.io/sharifh/pen/bBLOyX?editors=0010), [Code for failed components while learning](https://github.com/SharifH/Another-Atempt), [Working Version of a component](https://github.com/SharifH/component)
 
