@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## FINAL PROJECT DOCUMENTATION
 
    - Oriana Neidecker [Final Blog Post] (http://www.orianan.com/2016/12/14/words-that-stick/), [Final Code] (https://alpha.editor.p5js.org/full/ryFpfFIQe)
-   - Daniella Garcia
+   - Daniella Garcia [Final Blog Post](http://www.0oda.com/ondas/)
    - Kenzo Nakamura [Final Blog Post] (http://www.mxkznk.com/2016/12/07/finals-presentation/)
    - Jina Jung [Final Blog Post] (http://www.jinajungitp.com/category/com/)
    - Shelley Hu [Final Blog Post] (http://www.shelleyhu.com/2016/12/21/daily-sketches-a-study-of-time-icm-final/)
