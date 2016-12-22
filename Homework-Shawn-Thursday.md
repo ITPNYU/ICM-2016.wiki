@@ -259,6 +259,7 @@ Note that half of you will present this week, the other half next. You should co
    * Danni -- [Pixel Mirror] (https://alpha.editor.p5js.org/projects/SyenTNUkl)
    * Akmyrat -- [Slow Cam] (https://alpha.editor.p5js.org/projects/ByY8r1Lyg) [blog] (https://atuyliyev.wordpress.com/2016/10/20/htmlcss-javascript-3/)
    * Ari -- [face slider] (https://alpha.editor.p5js.org/projects/Sk4w_S8Jg)
+   * Jaycee -- [the start of a new portfolio website] (http://www.holmesjaycee.com/wp-admin/post-new.php) 
    * Pan -- [Fall in NYC] (https://alpha.editor.p5js.org/projects/SkDslVB1e)
    * Jesal -- [Fortune Teller] (http://alpha.editor.p5js.org/projects/SkIChqrke)
    * Scott -- [My First Ambient Toy] (http://www.electricsleep.net/icm/2016/10/20/week-2)
