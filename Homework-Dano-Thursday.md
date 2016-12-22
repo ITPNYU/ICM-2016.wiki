@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    - Oriana Neidecker [Final Blog Post] (http://www.orianan.com/2016/12/14/words-that-stick/), [Final Code] (https://alpha.editor.p5js.org/full/ryFpfFIQe)
    - Daniella Garcia
-   - Kenzo Nakamura 
+   - Kenzo Nakamura [Final Blog Post] (http://www.mxkznk.com/2016/12/07/finals-presentation/)
    - Jina Jung [Final Blog Post] (http://www.jinajungitp.com/category/com/)
    - Shelley Hu [Final Blog Post] (http://www.shelleyhu.com/2016/12/21/daily-sketches-a-study-of-time-icm-final/)
    - Jixuan Sun [Final Code] (https://alpha.editor.p5js.org/jixuansun/sketches/HyFzOcdml), [Final Blog Post] (http://www.jixuansun.com/2016/12/08/icm-final-presentation/) 
