@@ -852,7 +852,7 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 * Steven [Final](http://www.stevenraysimon.com/itp/compMedia.html)
 * Laura [Final] (http://familytrees.laurakerry.com/)
 * Jeff -  [Code] (https://github.com/jpark11/communicationdebt) [Blog] (http://www.jeff-park.com/2016/12/09/exploring-communication-debt-icm-final-project/) 
-* Pilar-Cova's Closet: a computational thinking toy for kids [P5 Sketch](https://alpha.editor.p5js.org/spacesloth/sketches/r1OgPf07x), [Blog post](http://itp.pilargomezruiz.com/2016/12/08/final-project-proposal-physical-computational-thinking-toy-for-kids/)
+* Pilar-Cova's Closet: a computational thinking toy for kids [P5 Sketch](https://alpha.editor.p5js.org/spacesloth/sketches/r1OgPf07x), [Blog post](http://itp.pilargomezruiz.com/2016/12/08/covas-closet-icm-pcomp-final-computational-thinking-toy-for-kids/)
 * Jacquelyn Zen - [Turntable] (http://jackiezen.com/ICM/#final)
 * Bryan Hsu - [Drivr] (http://bryanhsu.com/drivr) Please go to the CODE portion of the Drivr page to view ICM documentation.
 * Mona Kim [Final] (http://www.hayeonkimdesigns.com/2016/12/16/icm-final-fungus/)
