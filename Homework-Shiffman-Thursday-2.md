@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yanlin
 * Dorothy
 * Jade,
-* Ji Young
+* Ji Young, [Shakit](http://www.jiyoungchun.com/2016/12/16/10-final-project-shakit/)
 * Alexia, [Blog Interactive News Map] (http://www.alexiak.com/2016/12/08/interactive-news-map/), [Blog Kinect Experimentation] (http://www.alexiak.com/2016/11/20/experimentations-with-movement-kinect/), [Map code] (https://github.com/alexiak24/itpmap), [Kinect code] (https://alpha.editor.p5js.org/alexiak/sketches/HJNWATvZe)
 * Patrick [Documentation (sorry for the slides, I'm having blog issues and will update over break)](https://docs.google.com/presentation/d/1EUJCq5t6oLnaqh05CCpLOS5bePVJNuppONveBagXeU8/edit#slide=id.g1a14c9bb77_0_0) [ITPodcast](https://letspresto.github.io/itpodcast/) [Code](https://github.com/letspresto/itpodcast)
 * Hayley - [Blog](https://github.com/hhayley/TextToVoice_v1), [Code](https://github.com/hhayley/TextToVoice_v1)
