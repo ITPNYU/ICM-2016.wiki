@@ -11,7 +11,7 @@
 * [Casey Reas](http://reas.com)
 * [Matthias Dörfelt](http://www.mokafolio.de/) - see [Weird Faces](http://www.mokafolio.de/works/Weird-Faces) and [Regurgitating](http://www.mokafolio.de/works/Regurgitating)
 * [Deep Dream](http://psychic-vr-lab.com/deepdream/)
-* [hamoid/aBe Pazos] (http://hamoid.com/)
+* [hamoid/aBe Pazos](http://hamoid.com/)
 * [Deep art](https://deepart.io/)
 * [Reza Ali](http://www.syedrezaali.com/)
 
@@ -81,12 +81,12 @@
 * [Hologram Desktop](http://www.tomsguide.com/us/Microsoft-Holodesk-Hologram-3D-Interaction,news-12963.html)
 
 ### Sound / Instruments
-* [Blokdust] (https://www.blokdust.com)
+* [Blokdust](https://www.blokdust.com)
 
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
 * [Office for Creative Research](http://o-c-r.org/), [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
-* [The Oblique Strategies] (http://www.rtqe.net/ObliqueStrategies/OSintro.html)
+* [The Oblique Strategies](http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [Font Walk](http://www.fontwalk.de/03/)
 
@@ -96,7 +96,7 @@
 
 ### Hypertext / early net.art
 * Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects).
-* [MTAA Simple Net Art Diagram](http://www.mteww.com/images/netartdiagram.gif) - [context] (http://www.mtaa.net/mtaaRR/off-line_art/snad.html) "Art made online exists solely if realized by both author and viewer, since an experience of the work is possible only once, or if, it is accessed. Until then, its location remains undefined and unmapped, without any physical manifestation." (Tribe/Jana, 2006)
+* [MTAA Simple Net Art Diagram](http://www.mteww.com/images/netartdiagram.gif) - [context](http://www.mtaa.net/mtaaRR/off-line_art/snad.html) "Art made online exists solely if realized by both author and viewer, since an experience of the work is possible only once, or if, it is accessed. Until then, its location remains undefined and unmapped, without any physical manifestation." (Tribe/Jana, 2006)
 * [Mouchette](http://www.mouchette.org/)
 * Olia Lialina, [My Boyfriend Came Back From The War](http://www.teleportacia.org/war/)
 * Olia Lialina, [Summer](http://jonaslund.biz/olia/summer/)
@@ -108,18 +108,18 @@
 
 ### More recent net art
 * Eva + Franco Mattes - http://0100101110101101.org/
-* [Image Atlas] (http://www.imageatlas.org/) by Aaron Swartz and Taryn Simon
-* [I'm Google] (http://dinakelberman.tumblr.com/) by Dina Kelberman
-* [We see in every direction] (http://ineverydirection.net/) by Jonas Lund
+* [Image Atlas](http://www.imageatlas.org/) by Aaron Swartz and Taryn Simon
+* [I'm Google](http://dinakelberman.tumblr.com/) by Dina Kelberman
+* [We see in every direction](http://ineverydirection.net/) by Jonas Lund
 * [Clement Valla](http://clementvalla.com/)
-* [Harm Van Den Dorpel] (http://harmvandendorpel.com/#websites), in particular [Ethereal Self] (http://etherealself.com/)
+* [Harm Van Den Dorpel](http://harmvandendorpel.com/#websites), in particular [Ethereal Self](http://etherealself.com/)
 * [Directions to Last Visitor](http://directionstolastvisitor.com/), Charles Broskowski
 * [David Horvitz](http://davidhorvitz.com/)
-* [Ann Hirsch] (http://therealannhirsch.com/)
-* [Claudia Maté] (http://claudiamate.com/)
-* [Bunny Rogers] (http://meryn.ru/)
-* [Beck Interactive 360 music show] (www.hello-again.com/beck360/main/beck360.html)
-* [3d Particles forming shapes] (http://codepen.io/gadgetgnome/pen/jbPxwQ)
+* [Ann Hirsch](http://therealannhirsch.com/)
+* [Claudia Maté](http://claudiamate.com/)
+* [Bunny Rogers](http://meryn.ru/)
+* [Beck Interactive 360 music show](www.hello-again.com/beck360/main/beck360.html)
+* [3d Particles forming shapes](http://codepen.io/gadgetgnome/pen/jbPxwQ)
 * [The Library of Babel](https://libraryofbabel.info/)
 * [The Library of Babel, image version](https://babelia.libraryofbabel.info/)
 * [Anna Anthropy](https://www.theguardian.com/technology/gamesblog/2013/apr/10/anna-anthropy-twine-revolution), maker of autobiographical game [Dys4ia](https://w.itch.io/dys4ia) and writer of [Rise of the Videogame Zinesters](https://www.amazon.com/Rise-Videogame-Zinesters-Drop-outs-Housewives/dp/1609803728)
@@ -130,12 +130,12 @@
 * [Jeremiah Johnson](http://www.datacorruption.org/)
 * Rafaël Rozendaal http://www.newrafael.com/websites
 * [Petra Cortright](http://www.petracortright.com/)
-* [Renaissance - 2006 animated film] (https://www.youtube.com/watch?v=oh7s32XRScQ)
-* [Animations for ITV2 British TV Channel] (http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
+* [Renaissance - 2006 animated film](https://www.youtube.com/watch?v=oh7s32XRScQ)
+* [Animations for ITV2 British TV Channel](http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
 * [Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
 * [A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
 * [Image Atlas](http://www.imageatlas.org/)
-* [Islands of Glass / Rob Clouth] (https://vimeo.com/119439725)
+* [Islands of Glass / Rob Clouth](https://vimeo.com/119439725)
 
 ### Early artists working with computers
 * [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
