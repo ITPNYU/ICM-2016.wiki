@@ -25,17 +25,17 @@
 * [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
 * [NYC Street Trees](http://jillhubley.com/project/nyctrees/)
 * [Urban Layers](http://io.morphocode.com/urban-layers/)
-* [Google Will Eat Itself] (http://www.gwei.org/pages/diagram/diagram.html)
-* [Future Water City] (http://futurewatercity.com/)
-* [Nine Point Five] (http://www.ninepointfive.org/)
-* [Art of Reproduction] (http://hint.fm/projects/reproduction/)
-* [Subway Deserts] (http://laughingsquid.com/subway-deserts-a-new-york-city-map-visualizing-areas-that-are-poorly-serviced-by-subways/)
+* [Google Will Eat Itself](http://www.gwei.org/pages/diagram/diagram.html)
+* [Future Water City](http://futurewatercity.com/)
+* [Nine Point Five](http://www.ninepointfive.org/)
+* [Art of Reproduction](http://hint.fm/projects/reproduction/)
+* [Subway Deserts](http://laughingsquid.com/subway-deserts-a-new-york-city-map-visualizing-areas-that-are-poorly-serviced-by-subways/)
 
 ### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
 * [Fleshmap](http://www.fleshmap.com/), Fernanda Viégas and Martin Wattenberg
 * [Picture the Sky Berlin – August 16 at 11:59](http://www.nephologies.com/PictureSky/), Karolina Sobecka
-* [REI 1440 Project] (http://www.rei1440project.com/)
+* [REI 1440 Project](http://www.rei1440project.com/)
 
 ### Installations
 * [Oasis](http://everyware.kr/portfolio/contents/09_oasis/) by Yunsil Heo, Hyunwoo Bang
