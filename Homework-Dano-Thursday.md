@@ -534,7 +534,7 @@ function draw() {
 - Zhuoxi , Karly
 - Oriana , Kenzo
 - Roi , Jina
-- Shelly , Vesna
+- Shelly 
 - Dror , Sharif
 - Daniella , Alex
 
