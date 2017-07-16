@@ -18,7 +18,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Dror Ayalon [Final project blog post](http://www.itp.drorayalon.com/2016/12/15/icm-final-nomnom-the-video-machine/) // [Final project repository](https://github.com/dodiku/the_video_machine_v2)
    - Chetan Hasabnis [Final Blog Post/ In Progress](http://www.chetanhasabnis.com/intro-to-physical-computing/final)[password: itp] [Project Site] (http://www.chetanhasabnis.com/disaster-recovery-system-extended.html)
    - Kar Rosen [Final Code] (https://alpha.editor.p5js.org/karlika/sketches/ByvB1PQ7e), [Final Blog Post] (http://www.karrosen.com/2016/11/30/icm-final-the-complete-deal/)
-   - Vesna Djokic [Blog for Iris.0-Iris.3 and Code for Iris.0, other vrs will be added to github] (http://vgdjokic.dreamhosters.com/ITP/)
    - Jingru Yin [final blog post](http://www.jingruyin.net/2016/11/16/future-of-eating/), [code](https://www.dropbox.com/s/tcqgcuqelz8l073/ICM-final.zip?dl=0)
    - Roi Lev [PoV] (http://www.roilev.com/2016/12/17/pov-the-final-project/)
    - Elizabeth White [Final Presentation] (http://www.elizabethwhiteitp.com/2016/12/08/icm-final-presentation/) Thank you Dano! :)
@@ -45,7 +44,6 @@ It's up to you to design your "user testing".  It can mean something different f
 
 ### Group B Presenters: 4:00 - 4:30, 5:15 - 5:45
    - Kar Rosen  
-   - Vesna Djokic 
    - Jingru Yin 
    - Roi Lev 
    - Elizabeth White 
@@ -89,7 +87,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters    11/17
    - Kar Rosen  [Final Project Proposal](http://www.karrosen.com/2016/11/06/icm-final-project-proposal/),[Mobile Sketch](https://alpha.editor.p5js.org/full/B1od2XFge), [Mobile Code](https://alpha.editor.p5js.org/projects/B1od2XFge), [Mobile Blog](http://www.karrosen.com/2016/11/05/icm-week-10-this-dot/) 
-   - Vesna Djokic [Iris] (http://vgdjokic.dreamhosters.com/ITP/2016/11/17/iris/)
    - Jingru Yin [final](http://www.jingruyin.net/2016/11/16/pcom-final-future-of-eating/)
    - Roi Lev [Final Project Proposal](http://www.roilev.com/2016/11/16/pov-project-proposal/)
    - Elizabeth White [Final Project Proposal] (http://www.elizabethwhiteitp.com/2016/11/17/icm-final-proposal-2/)
@@ -156,7 +153,6 @@ Note that those of you who did not present last week will present this week as i
    - Kenzo Nakamura [Sketch] (https://alpha.editor.p5js.org/projects/S1gGWbuex)
    - Oriana Neidecker [Watcher sketch BW] (https://alpha.editor.p5js.org/projects/rJa5bJOxx)   [Watcher sketch](https://alpha.editor.p5js.org/projects/rJ8I-ADxg)  [Blog](http://www.orianan.com/2016/11/02/watcher/)
    - Roi Lev - [The Marionette](http://www.roilev.com/2016/11/03/the-marionette-working-with-the-kincet/) 
-   - Vesna Djokic - [Loss of reflective satellite](https://alpha.editor.p5js.org/projects/HJ-6mELle)
    - Shelley Hu" [sketch](https://alpha.editor.p5js.org/full/B1rCwGdgg)[blog post](http://www.shelleyhu.com/2016/11/08/pixel-wonderland-camera-capture/)
    - Zhuoxi Song [present](http://sublime-sense.com/special_icm_week9.html) [Sketch](https://alpha.editor.p5js.org/projects/SydM94Ogx)
 * Non-presenters
@@ -228,7 +224,6 @@ Note that half of you will present this week, the other half next. You should co
    - Kenzo Nakamura [Sketch](https://alpha.editor.p5js.org/projects/SkUjin0ke)[BLOG POST](http://www.mxkznk.com/2016/10/27/working-with-apis/)
    - Oriana Neidecker 
    - Roi Lev - [Food Trends in NYC](http://www.roilev.com/2016/11/03/food-trends-in-nyc-working-with-an-api/)
-   - Vesna Djokic [Soccer API] (https://alpha.editor.p5js.org/projects/SJ6pk-4lx), [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/31/playing-with-soccer-api-week-8/)
    - Shelley Hu" 
    - Zhuoxi Song 
 
@@ -277,7 +272,6 @@ Note that half of you will present this week, the other half next. You should co
 * Dror Ayalon - [NASA's APIs](https://api.nasa.gov/) | [DuckDuckGo Answers (is this a dataset?)](https://duckduckgo.com/api)
 * Roi Lev - [NYPL API](http://api.repo.nypl.org/#)
 * Jingru Yin - [Instagram API](https://www.instagram.com/developer/)
-* Vesna - [MNIST] (https://www.tensorflow.org/versions/r0.8/tutorials/mnist/download/index.html)
 * Chetan Hasabnis - [Google Awareness API] (https://developers.google.com/awareness/)
 
 #### Add Homework Here
@@ -294,7 +288,6 @@ Note that half of you will present this week, the other half next. You should co
    - Oriana Neidecker [Sketch] (https://alpha.editor.p5js.org/projects/SJmpH4Hyg)
    - Roi Lev [sketch](https://alpha.editor.p5js.org/projects/rkELl3mkl)
    - Sharif Al-hadidi 
-   - Vesna Djokic [Sketch] (https://alpha.editor.p5js.org/projects/r1kN-jLyg),[Blog](http://vgdjokic.dreamhosters.com/ITP/)
    - Shelley Hu" 
    - Zhuoxi Song (https://alpha.editor.p5js.org/projects/SkJyndTR)
 
@@ -358,7 +351,6 @@ function draw() {
    - Oriana Neidecker [sketch] (https://alpha.editor.p5js.org/projects/B1sdxKaC) [Sketch blog] (http://www.orianan.com/2016/10/13/the-breakup-lovers-pt-2/) [Synthesis blog](http://www.orianan.com/2016/10/13/synthesis/)
    - Roi Lev [Synthesis] (http://www.roilev.com/2016/10/12/synthesis-connecting-the-virtual-to-the-physical/) and [Starry Night] (http://www.roilev.com/2016/10/12/starry-night/)
    - Sharif Al-hadidi [Roommate Sanity pt. 2] (http://sharifhadidi.tumblr.com/post/151754874703/roommate-sanity-pt-2)
-   - Vesna Djokic [Blog] (http://vgdjokic.dreamhosters.com/ITP/2016/10/13/week-5/), [OOP Fractal] (https://alpha.editor.p5js.org/projects/r1XqVG2A)
    - Shelley Hu" 
    - Zhuoxi Song [Sketch](https://alpha.editor.p5js.org/projects/H1giyevpC)
 
@@ -403,7 +395,6 @@ function draw() {
 (https://alpha.editor.p5js.org/projects/rJVU2km0)
   * Kenzo Nakamura [Blog post] (http://www.mxkznk.com/2016/10/06/week-4/)
   * Jina Jung [Blog post] (http://www.jinajungitp.com/category/com/)
-  * Vesna Djokic [Blog post] (http://vgdjokic.dreamhosters.com/ITP/2016/10/06/week-34/)
   * Jingru Yin [Sketch] (https://alpha.editor.p5js.org/projects/SkfEWMVA)
   * Zhuoxi Song [Sketch] (https://alpha.editor.p5js.org/projects/SJgLBfV0)
   * Jixuan Sun [Sketch] (https://alpha.editor.p5js.org/projects/BJhX3SQR)
@@ -588,7 +579,6 @@ function draw() {
 * Dror Ayalon --[Blog post about the 'music canvas' project](http://www.itp.drorayalon.com/2016/09/22/music-canvas/), [music canvas](http://music-canvas.herokuapp.com/)
 * Sharif Al-Hadidi --[Blog post about the 'Music Canvas' project](http://sharifhadidi.tumblr.com/post/150759670053/musical-canvas), [Music Canvas](http://music-canvas.herokuapp.com/)
 * Roi Lev -- [The post](http://www.roilev.com/2016/09/22/the-mouse-work-in-progress/) and [the sketch](https://alpha.editor.p5js.org/full/Skp6IKl6)
-* Vesna Djokic -- [blog post about 'imploding star'](http://vgdjokic.dreamhosters.com/ITP/2016/09/22/week-2/), [the sketch](https://alpha.editor.p5js.org/projects/HJKcCkya) 
 * Alex Fast --[Stargate blog post] (http://www.alexfast.net/category/com/), [Stargate] (https://alpha.editor.p5js.org/projects/Hyn22K-T)
 * Jixuan Sun --[blog post] (http://www.jixuansun.com/2016/09/20/week-2-homework/), [the sketch] (https://alpha.editor.p5js.org/projects/HkRZcO-6)
 * Zhuoxi Song -- [Mouse] (https://alpha.editor.p5js.org/projects/H1d79cWp)
@@ -648,7 +638,6 @@ function draw() {
 1. Jixuan Sun -- [my blog post](http://www.jixuansun.com/2016/09/13/week-1-icm-homework/), [A piece of landscape](https://alpha.editor.p5js.org/projects/BkQ9XYwh)
 1. Kenzo Nakamura [My blog post](http://www.mxkznk.com/category/icm/), [80's Rave](https://alpha.editor.p5js.org/projects/SyI8R8w3)
 1. Daniella Garcia [BLOG] http://www.0oda.com/icm/ , https://alpha.editor.p5js.org/projects/ryIdOBd2
-1. Vesna Djokic -- [blog post] (http://vgdjokic.dreamhosters.com/ITP/), [sketch] (http://vgdjokic.dreamhosters.com/ITP/P5_js_Projects/ICM_1/)
 1. Zhuoxi Song -- [Sketch of GitHub avatar] (https://alpha.editor.p5js.org/projects/rJXy3UOh)
 1. Shelley Hu -- project [Home](https://alpha.editor.p5js.org/full/BJRGfrO3) and [my blog] (http://shelleyhu.com/2016/09/15/project-home-and-some-rant/)
 1. Oriana Neidecker [The eye](http://www.orianan.com/2016/09/09/playing-with-colors/)
