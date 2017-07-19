@@ -40,7 +40,9 @@ It's up to you to design your "user testing".  It can mean something different f
    - Shelley Hu 
    - Jixuan Sun 
    - Dror Ayalon
+
    - Chetan Hasabnis
+
 
 ### Group B Presenters: 4:00 - 4:30, 5:15 - 5:45
    - Kar Rosen  
