@@ -1,6 +1,5 @@
 ### Processing / p5.js
 * [Processing Exhibition](http://processing.org/exhibition/)
-* [p5.js Gallery](http://p5js.org/gallery/)
 * [p5art.tumblr.com](http://p5art.tumblr.com/)
 
 ### Generative
