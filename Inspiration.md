@@ -82,6 +82,7 @@
 
 ### Sound / Instruments
 * [Blokdust](https://www.blokdust.com)
+* [Holly Herndon](http://hollyherndon.com/Video)
 
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
